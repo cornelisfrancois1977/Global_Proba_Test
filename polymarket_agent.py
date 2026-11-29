@@ -454,9 +454,10 @@ def get_gemini():
 
 _FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
 
+# Throttle Gemini Free Tier (5 req/min → ~13 s entre appels)
+GEMINI_MIN_INTERVAL_S = float(os.environ.get("GEMINI_MIN_INTERVAL_S", "13.0"))
 
 def _call_gemini(client, prompt, config_fn):
-    """Appelle _ACTIVE_MODEL, puis tente des modèles plus légers si l'API renvoie 503/429."""
     candidates = [_ACTIVE_MODEL] + [m for m in _FALLBACK_MODELS if m != _ACTIVE_MODEL]
     last_err = None
     for idx, model_name in enumerate(candidates):
@@ -466,7 +467,7 @@ def _call_gemini(client, prompt, config_fn):
             last_err = e
             msg = str(e)
             if any(code in msg for code in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")) and idx + 1 < len(candidates):
-                time.sleep(0.5)
+                time.sleep(min(2 ** idx, 8))  # 1s, 2s, 4s
                 continue
             raise
     raise last_err
@@ -480,13 +481,23 @@ def _ask_gemini(client, mk, today):
         f"Question: {mk['q']}\nResolution rules (may be truncated): {mk['desc'][:1200]}\nMarket closes: {mk['end_iso']}\n"
         'Reply with ONLY a JSON object: {"p_yes": <float between 0.02 and 0.98>, '
         '"confidence": "low|medium|high", "reason": "<max 25 words>"}')
-    resp = None
+
+    def cfg_with_search():
+        return types.GenerateContentConfig(
+            temperature=0.0,
+            tools=[types.Tool(google_search=types.GoogleSearch())],
+        )
+
+    def cfg_plain():
+        return types.GenerateContentConfig(temperature=0.0)
+
+    # 1) Tentative avec Google Search (profite du fallback _call_gemini)
     try:
-        cfg = types.GenerateContentConfig(temperature=0.0, tools=[types.Tool(google_search=types.GoogleSearch())])
-        resp = client.models.generate_content(model=_ACTIVE_MODEL, contents=prompt, config=cfg)
+        resp = _call_gemini(client, prompt, cfg_with_search)
     except Exception:
-        resp = client.models.generate_content(model=_ACTIVE_MODEL, contents=prompt,
-                                              config=types.GenerateContentConfig(temperature=0.0))
+        # 2) Repli sans search grounding (certains modèles Lite ne le supportent pas)
+        resp = _call_gemini(client, prompt, cfg_plain)
+
     m = re.search(r"\{.*\}", resp.text or "", re.S)
     d = json.loads(m.group(0))
     return float(np.clip(float(d["p_yes"]), 0.02, 0.98)), str(d.get("confidence", ""))
@@ -498,21 +509,28 @@ def gemini_probs(state, mks, today):
         return {}
     cache, out = state.setdefault("gemini_cache", {}), {}
     t = datetime.fromisoformat(today)
+    _last_call = [0.0]  # dernier appel API (monotonic)
+
+    def _throttle():
+        elapsed = time.monotonic() - _last_call[0]
+        if elapsed < GEMINI_MIN_INTERVAL_S:
+            time.sleep(GEMINI_MIN_INTERVAL_S - elapsed)
+        _last_call[0] = time.monotonic()
+
     for mk in mks:
         c = cache.get(mk["id"])
         if c and (t - datetime.fromisoformat(c["date"])).days < GEMINI_TTL_DAYS and c.get("q", mk["q"]) == mk["q"]:
             out[mk["id"]] = c["p"]
             continue
         try:
+            _throttle()
             p, conf = _ask_gemini(client, mk, today)
             cache[mk["id"]] = {"date": today, "p": p, "conf": conf, "q": mk["q"]}
             out[mk["id"]] = p
         except Exception as e:
             print(f"[GEMINI] {mk['id']} ignoré ({e})")
-        time.sleep(1.0)
     state["gemini_cache"] = {k: v for k, v in cache.items() if (t - datetime.fromisoformat(v["date"])).days < 30}
     return out
-
 
 # ==========================================
 # 5. POIDS APPRIS, BLEND, EDGE, SIZING
