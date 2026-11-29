@@ -111,7 +111,7 @@ GEMINI_MODE = os.environ.get("GEMINI_MODE", "shadow")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "auto")
 GEMINI_N, GEMINI_EXPLORE, GEMINI_TTL_DAYS = 12, 4, 3
 GEMINI_AUDIT = os.environ.get("GEMINI_AUDIT", "1") == "1"   # Gemini peut OPPOSER SON VETO à un pari (jamais en ajouter)
-AUDIT_MAX_PER_CYCLE = 15
+AUDIT_MAX_PER_CYCLE = int(os.environ.get("AUDIT_MAX_PER_CYCLE", "4"))
 AUDIT_FAIL_CLOSED = os.environ.get("AUDIT_FAIL_CLOSED", "1") == "1"   # Gemini configuré mais audit indisponible: PAS de pari
 FAM_ML_ENABLED = os.environ.get("FAM_ML", "1") == "1"                  # ML correcteur des familles météo/crypto/actions
 FAM_ML_FILE = "data/train_fam.csv"
