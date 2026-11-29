@@ -1,11 +1,9 @@
 name: Polymarket paper agent
 
 # Un cycle = règlement, scan, signaux, décisions, rapport. Paper trading uniquement (aucun ordre réel, aucune clé de portefeuille).
-# Fréquence par défaut: toutes les heures (à :07). Sur un dépôt PRIVÉ, 2000 min/mois gratuites: une exécution de ~2-3 min
-# toutes les 30 min dépasserait le quota. Pour 30 min: cron '7,37 * * * *' (dépôt public: gratuit).
 on:
   schedule:
-    - cron: '*/30 * * * *'   # Réveil toutes les 15 minutes
+    - cron: '*/30 * * * *'   # Réveil toutes les 15 minutes (filtré ensuite par RUN_EVERY_MINUTES)
   push:                      # un push de code lance seulement les tests internes (aucun cycle, aucun commit)
     paths: ['*.py', 'requirements.txt', '.github/workflows/polymarket.yml']
   workflow_dispatch:
@@ -35,14 +33,6 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-        # N'exécute le job que si lancement manuel, ou si la minute actuelle correspond à RUN_EVERY_MINUTES
-    if: >-
-      github.event_name != 'schedule' ||
-      (
-        (fromJSON(vars.RUN_EVERY_MINUTES || '60') == 15) ||
-        (fromJSON(vars.RUN_EVERY_MINUTES || '60') == 30 && contains(fromJSON('["00","15","30","45"]'), format('{0:02d}', github.event.schedule)) == false && (contains(github.event.schedule, ':00') || contains(github.event.schedule, ':30'))) ||
-        true
-      )
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -70,12 +60,14 @@ jobs:
       - name: Cycle de l'agent
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'cycle')
         env:
+          # --- Fréquence configurable via GitHub Variables (15, 30, 60, 120, etc.) ---
+          RUN_EVERY_MINUTES: ${{ vars.RUN_EVERY_MINUTES || '60' }}
           # --- Gemini (commente et peut OPPOSER SON VETO; sans clé: ancien filet de sécurité, mise réduite) ---
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODE: ${{ vars.GEMINI_MODE || 'shadow' }}
           GEMINI_AUDIT: ${{ vars.GEMINI_AUDIT || '1' }}
           AUDIT_FAIL_CLOSED: ${{ vars.AUDIT_FAIL_CLOSED || '1' }}
-          # --- Familles de marchés (crypto et actions: désactivées par défaut, à activer dans Settings > Variables) ---
+          # --- Familles de marchés (à activer/désactiver dans Settings > Variables) ---
           WEATHER: ${{ vars.WEATHER || '1' }}
           METAR: ${{ vars.METAR || '1' }}
           CRYPTO: ${{ vars.CRYPTO || '0' }}
@@ -92,7 +84,17 @@ jobs:
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
           EMAIL_RECIPIENT: ${{ secrets.EMAIL_RECIPIENT }}
           FORCE_EMAIL: ${{ inputs.force_email && '1' || '0' }}
-        run: python polymarket_agent.py
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            MIN=$(date -u +%M)
+            HOUR=$(date -u +%H)
+            TOTAL_MIN=$((10#$HOUR * 60 + 10#$MIN))
+            if [ $((TOTAL_MIN % RUN_EVERY_MINUTES)) -ne 0 ]; then
+              echo "Skip : fréquence réglée sur toutes les ${RUN_EVERY_MINUTES} min."
+              exit 0
+            fi
+          fi
+          python polymarket_agent.py
 
       - name: Commit de l'état et des données
         if: ${{ github.event_name != 'push' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
@@ -108,21 +110,3 @@ jobs:
             git pull --rebase --autostash
             git push
           fi
-          
-      - name: Cycle de l'agent
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'cycle')
-        env:
-          RUN_EVERY_MINUTES: ${{ vars.RUN_EVERY_MINUTES || '60' }}
-          # ... tes autres variables (WEATHER, CRYPTO, etc.) ...
-        run: |
-          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
-            MIN=$(date -u +%M)
-            HOUR=$(date -u +%H)
-            TOTAL_MIN=$((10#$HOUR * 60 + 10#$MIN))
-            if [ $((TOTAL_MIN % RUN_EVERY_MINUTES)) -ne 0 ]; then
-              echo "Skip : fréquence réglée sur toutes les ${RUN_EVERY_MINUTES} min."
-              exit 0
-            fi
-          fi
-          python polymarket_agent.py
-
