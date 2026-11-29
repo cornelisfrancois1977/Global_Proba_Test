@@ -91,8 +91,8 @@ KELLY_FRAC = 0.25
 MAX_POS_FRAC = 0.02            # par pari
 MAX_EVENT_FRAC = 0.05          # par événement (marchés corrélés)
 MAX_TOTAL_FRAC = 0.50          # exposition totale
-MAX_OPEN = 40
-MAX_NEW_PER_CYCLE = 5
+MAX_OPEN = int(os.environ.get("MAX_OPEN_BETS", "12"))
+MAX_NEW_PER_CYCLE = int(os.environ.get("MAX_NEW_BETS_PER_CYCLE", "3"))
 MIN_BET = 5.0
 COOLDOWN_DAYS = 7
 
