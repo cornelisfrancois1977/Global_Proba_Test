@@ -1,0 +1,101 @@
+name: Polymarket paper agent
+
+# Un cycle = règlement, scan, signaux, décisions, rapport. Paper trading uniquement (aucun ordre réel, aucune clé de portefeuille).
+# Fréquence par défaut: toutes les heures (à :07). Sur un dépôt PRIVÉ, 2000 min/mois gratuites: une exécution de ~2-3 min
+# toutes les 30 min dépasserait le quota. Pour 30 min: cron '7,37 * * * *' (dépôt public: gratuit).
+on:
+  schedule:
+    - cron: '7 * * * *'
+  push:                      # un push de code lance seulement les tests internes (aucun cycle, aucun commit)
+    paths: ['*.py', 'requirements.txt', '.github/workflows/polymarket.yml']
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "cycle | bootstrap (construit data/train.csv) | selftest"
+        type: choice
+        options: [cycle, bootstrap, selftest]
+        default: cycle
+      dry_run:
+        description: "DRY_RUN=1: calcule et affiche, n'écrit rien"
+        type: boolean
+        default: false
+      force_email:
+        description: "Forcer l'envoi de l'email du jour"
+        type: boolean
+        default: false
+
+# Un seul run à la fois: deux cycles simultanés se disputeraient l'état et le commit.
+concurrency:
+  group: polymarket-agent
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Installer les dépendances
+        run: pip install -r requirements.txt
+
+      # Garde-fou: les tests internes (sans réseau) tournent à chaque push et à la demande, pas à chaque cycle planifié.
+      - name: Tests internes
+        if: github.event_name != 'schedule' && (github.event_name == 'push' || inputs.mode == 'selftest')
+        run: python polymarket_agent.py --selftest
+
+      - name: Bootstrap (data/train.csv)
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'bootstrap'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python polymarket_agent.py --bootstrap
+
+      - name: Cycle de l'agent
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'cycle')
+        env:
+          # --- Gemini (commente et peut OPPOSER SON VETO; sans clé: ancien filet de sécurité, mise réduite) ---
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODE: ${{ vars.GEMINI_MODE || 'shadow' }}
+          GEMINI_AUDIT: ${{ vars.GEMINI_AUDIT || '1' }}
+          AUDIT_FAIL_CLOSED: ${{ vars.AUDIT_FAIL_CLOSED || '1' }}
+          # --- Familles de marchés (crypto et actions: désactivées par défaut, à activer dans Settings > Variables) ---
+          WEATHER: ${{ vars.WEATHER || '1' }}
+          METAR: ${{ vars.METAR || '1' }}
+          CRYPTO: ${{ vars.CRYPTO || '0' }}
+          EQUITY: ${{ vars.EQUITY || '0' }}
+          EQUITY_COMMODITIES: ${{ vars.EQUITY_COMMODITIES || '0' }}
+          GENERIC: ${{ vars.GENERIC || '1' }}
+          # --- ML correcteur des familles (apprend puis agit si validé hors échantillon) ---
+          FAM_ML: ${{ vars.FAM_ML || '1' }}
+          # --- Portefeuille papier ---
+          PAPER_BANKROLL: ${{ vars.PAPER_BANKROLL || '1000' }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          # --- Email quotidien (optionnel) ---
+          EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          EMAIL_RECIPIENT: ${{ secrets.EMAIL_RECIPIENT }}
+          FORCE_EMAIL: ${{ inputs.force_email && '1' || '0' }}
+        run: python polymarket_agent.py
+
+      - name: Commit de l'état et des données
+        if: ${{ github.event_name != 'push' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+        run: |
+          git config user.name "polymarket-bot"
+          git config user.email "polymarket-bot@users.noreply.github.com"
+          git add -A state data
+          if git diff --cached --quiet; then
+            echo "Rien à committer."
+          else
+            git commit -m "cycle $(date -u '+%Y-%m-%d %H:%M') UTC"
+            git pull --rebase --autostash
+            git push
+          fi
