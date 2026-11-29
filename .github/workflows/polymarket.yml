@@ -91,6 +91,7 @@ jobs:
         run: |
           git config user.name "polymarket-bot"
           git config user.email "polymarket-bot@users.noreply.github.com"
+          mkdir -p state data
           git add -A state data
           if git diff --cached --quiet; then
             echo "Rien à committer."
