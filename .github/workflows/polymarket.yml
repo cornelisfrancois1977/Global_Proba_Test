@@ -5,7 +5,7 @@ name: Polymarket paper agent
 # toutes les 30 min dépasserait le quota. Pour 30 min: cron '7,37 * * * *' (dépôt public: gratuit).
 on:
   schedule:
-    - cron: '7 * * * *'
+    - cron: '*/30 * * * *'   # Réveil toutes les 15 minutes
   push:                      # un push de code lance seulement les tests internes (aucun cycle, aucun commit)
     paths: ['*.py', 'requirements.txt', '.github/workflows/polymarket.yml']
   workflow_dispatch:
@@ -35,6 +35,14 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
+        # N'exécute le job que si lancement manuel, ou si la minute actuelle correspond à RUN_EVERY_MINUTES
+    if: >-
+      github.event_name != 'schedule' ||
+      (
+        (fromJSON(vars.RUN_EVERY_MINUTES || '60') == 15) ||
+        (fromJSON(vars.RUN_EVERY_MINUTES || '60') == 30 && contains(fromJSON('["00","15","30","45"]'), format('{0:02d}', github.event.schedule)) == false && (contains(github.event.schedule, ':00') || contains(github.event.schedule, ':30'))) ||
+        true
+      )
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -100,3 +108,21 @@ jobs:
             git pull --rebase --autostash
             git push
           fi
+          
+      - name: Cycle de l'agent
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'cycle')
+        env:
+          RUN_EVERY_MINUTES: ${{ vars.RUN_EVERY_MINUTES || '60' }}
+          # ... tes autres variables (WEATHER, CRYPTO, etc.) ...
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            MIN=$(date -u +%M)
+            HOUR=$(date -u +%H)
+            TOTAL_MIN=$((10#$HOUR * 60 + 10#$MIN))
+            if [ $((TOTAL_MIN % RUN_EVERY_MINUTES)) -ne 0 ]; then
+              echo "Skip : fréquence réglée sur toutes les ${RUN_EVERY_MINUTES} min."
+              exit 0
+            fi
+          fi
+          python polymarket_agent.py
+
