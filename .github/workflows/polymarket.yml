@@ -93,7 +93,7 @@ jobs:
             MIN=$(date -u +%M)
             HOUR=$(date -u +%H)
             TOTAL_MIN=$((10#$HOUR * 60 + 10#$MIN))
-            if [ $((TOTAL_MIN % RUN_EVERY_MINUTES)) -ne 0 ]; then
+            if [ $((TOTAL_MIN % RUN_EVERY_MINUTES)) -ge 15 ]; then
               echo "Skip : fréquence réglée sur toutes les ${RUN_EVERY_MINUTES} min."
               exit 0
             fi
