@@ -49,10 +49,14 @@ jobs:
           import os
           from datetime import datetime, timezone
 
+          def set_output(val):
+              with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                  f.write(f"should_run={val}\n")
+
           # Toujours exécuter si déclenché par un push (tests) ou manuellement
           if os.environ.get("GITHUB_EVENT_NAME") != "schedule":
               print("Événement non planifié : passage autorisé.")
-              print("should_run=true")
+              set_output("true")
               exit(0)
 
           start_day = int(os.environ["START_DAY"])
@@ -77,11 +81,11 @@ jobs:
 
           if mins_since_anchor % freq_mins == 0:
               print(f"GO: {mins_since_anchor} min depuis le départ (Jour {start_day} @ {start_hour}h UTC) correspond à {freq_hours}h.")
-              print("should_run=true")
+              set_output("true")
           else:
               print(f"SKIP: {mins_since_anchor} min depuis le départ ne correspond pas à {freq_hours}h ({freq_mins} min).")
-              print("should_run=false")
-          ' >> $GITHUB_OUTPUT
+              set_output("false")
+          '
 
       - uses: actions/checkout@v4
         if: steps.schedule_gate.outputs.should_run == 'true'
@@ -155,4 +159,3 @@ jobs:
             git pull --rebase --autostash
             git push
           fi
-
