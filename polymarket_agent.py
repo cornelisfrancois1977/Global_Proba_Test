@@ -73,8 +73,8 @@ REPORT_FILE = "data/report.md"
 
 # Univers (filtres de liquidité et d'horizon)
 GENERIC_ENABLED = os.environ.get("GENERIC", "1") == "1"
-SCAN_MAX = 300                 # marchés lus par cycle (triés par volume 24h)
-HIST_MAX = 80                  # marchés avec historique de prix (coûte 1 appel chacun)
+SCAN_MAX = int(os.environ.get("SCAN_MAX", "300"))   # marchés lus par cycle (triés par volume 24h)
+HIST_MAX = int(os.environ.get("HIST_MAX", "40"))    # marchés avec historique de prix (évite le timeout CLOB)
 MIN_LIQ, MIN_VOL = 5_000.0, 20_000.0
 DAYS_MIN, DAYS_MAX = 1.0, 45.0 # résolution rapide = apprentissage rapide, capital qui tourne
 PRICE_MIN, PRICE_MAX = 0.05, 0.95
