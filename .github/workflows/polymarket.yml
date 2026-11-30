@@ -62,6 +62,8 @@ jobs:
         env:
           # --- Fréquence configurable via GitHub Variables (15, 30, 60, 120, etc.) ---
           RUN_EVERY_MINUTES: ${{ vars.RUN_EVERY_MINUTES || '60' }}
+          SCAN_MAX: ${{ vars.SCAN_MAX || '300' }}
+          HIST_MAX: ${{ vars.HIST_MAX || '40' }}
           MAX_NEW_BETS_PER_CYCLE: ${{ vars.MAX_NEW_BETS_PER_CYCLE || '3' }}
           MAX_OPEN_BETS: ${{ vars.MAX_OPEN_BETS || '12' }}
           MAX_BETS_PER_EVENT: ${{ vars.MAX_BETS_PER_EVENT || '1' }}
