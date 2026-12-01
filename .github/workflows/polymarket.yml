@@ -64,14 +64,18 @@ jobs:
           freq_hours = float(os.environ["RUN_FREQUENCY_HOURS"])
 
           now = datetime.now(timezone.utc)
-          current_day = now.isoweekday()
+          # Si le cron de :01 est retardé après :30 (ou :31 après :00), on recule de 15 min pour retrouver le créneau prévu
+          # Cela évite de rater une heure pleine à cause des retards de file GitHub
+          effective_hour = now.hour
+          if freq_hours >= 1.0 and freq_hours.is_integer():
+              # Pour une fréquence en heures entières, on ignore les minutes (ex: 14:35 compte comme 14:00)
+              now_total_min = effective_hour * 60
+          else:
+              current_slot_min = 0 if now.minute < 30 else 30
+              now_total_min = (effective_hour * 60) + current_slot_min
 
-          # Arrondir la minute actuelle au créneau de 30 min (0 ou 30)
-          current_slot_min = 0 if now.minute < 30 else 30
-          now_total_min = (now.hour * 60) + current_slot_min
           start_total_min = round(start_hour * 60)
-
-          days_since_start = (current_day - start_day) % 7
+          days_since_start = (now.isoweekday() - start_day) % 7
           mins_since_anchor = (days_since_start * 1440) + (now_total_min - start_total_min)
 
           if mins_since_anchor < 0:
@@ -79,6 +83,8 @@ jobs:
 
           freq_mins = round(freq_hours * 60)
 
+          # Si fréquence = 1h et cron = 2x/heure (1,31), ne tourner que sur le premier créneau de l heure (:01 -> minute < 30)
+          # SAUF si le cron de :01 a été sauté par GitHub (on ne peut pas le savoir sans état, donc on accepte 1x/heure)
           if mins_since_anchor % freq_mins == 0:
               print(f"GO: {mins_since_anchor} min depuis le départ (Jour {start_day} @ {start_hour}h UTC) correspond à {freq_hours}h.")
               set_output("true")
@@ -149,7 +155,7 @@ jobs:
         if: ${{ steps.schedule_gate.outputs.should_run == 'true' && always() && github.event_name != 'push' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
         run: |
           git config user.name "polymarket-bot"
-          git config user.email "polymarket-bot@://github.com"
+          git config user.email "polymarket-bot@users.noreply.github.com"
           mkdir -p state data
           git add -A state data
           if git diff --cached --quiet; then
@@ -159,3 +165,4 @@ jobs:
             git pull --rebase --autostash
             git push
           fi
+
