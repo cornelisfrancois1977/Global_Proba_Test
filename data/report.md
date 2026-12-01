@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-01 06:23 UTC
+## Polymarket paper — 2026-12-01 23:39 UTC
 
-Equity $992.72 (départ $1,000, -0.7%) | cash $952.67 | 4 paris ouverts | exposition $47.33
+Equity $998.36 (départ $1,000, -0.2%) | cash $932.80 | 6 paris ouverts | exposition $67.20
 Paris clos: 0
 
 **Poids appris:** stat 0%, ml 48%, gemini 0% (le prix garde 52%)
@@ -12,7 +12,9 @@ Paris clos: 0
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will the highest temperature in Munich be 1°C on December 1? | NO | $16.88 | 0.43 | $16.88 | 12-01 | Observation actuelle à 0°C et max prévu à 2.3°C avec un écart-type de 1.01. La probabilité de rester exactement à 1°C est faible, le pari NO est cohérent. |
-| Will the highest temperature in London be 14°C on December 1? | NO | $10.79 | 0.29 | $10.79 | 12-01 | La température maximale observée est de 12°C avec peu de marge, rendant le pari 'NO' cohérent face au marché. |
+| Will the highest temperature in Munich be 1°C on December 1? | NO | $16.88 | 0.43 | $0.00 | 12-01 | Observation actuelle à 0°C et max prévu à 2.3°C avec un écart-type de 1.01. La probabilité de rester exactement à 1°C est faible, le pari NO est cohérent. |
+| Will the highest temperature in London be 14°C on December 2? | NO | $13.38 | 0.33 | $13.38 | 12-02 | Pari cohérent : probabilité du modèle inférieure au prix du marché pour le NO, avec un écart justifié par la prévision et l'horizon proche. |
+| Will the highest temperature in London be 14°C on December 1? | NO | $10.79 | 0.29 | $33.32 | 12-01 | La température maximale observée est de 12°C avec peu de marge, rendant le pari 'NO' cohérent face au marché. |
 | Will Ethereum dip to $1,600 in November? | YES | $9.90 | 0.49 | $6.40 | 12-01 | (audit Gemini indisponible - mise réduite 50%) |
 | Will Bitcoin reach $62,500 in November? | YES | $9.76 | 0.24 | $5.98 | 12-01 | Pari cohérent. Volatilité et spot coohérents avec le strike, liquidité suffisante et edge plausible pour un marché touch-up à court terme. |
+| Will the highest temperature in Warsaw be 0°C on December 2? | NO | $6.49 | 0.44 | $6.49 | 12-02 | Paris inécohérence mineure, mais modèle cohérent avec prévision météo (-0.5°C) et marché. L'edge et la taille du pari sont acceptables pour ce test papier. |
