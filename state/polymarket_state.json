@@ -89,7 +89,7 @@
    "opened": "2026-12-01",
    "p_final": 0.5554362379975513,
    "edge": 0.10956376200244877,
-   "mark": 0.19999999999999996,
+   "mark": 0.22999999999999998,
    "why": "Pari coh\u00e9rent : probabilit\u00e9 du mod\u00e8le inf\u00e9rieure au prix du march\u00e9 pour le NO, avec un \u00e9cart justifi\u00e9 par la pr\u00e9vision et l'horizon proche.",
    "family": "weather",
    "audit": "APPROVE",
@@ -108,7 +108,7 @@
    "opened": "2026-12-01",
    "p_final": 0.5017350018592766,
    "edge": 0.0632649981407234,
-   "mark": 0.29000000000000004,
+   "mark": 0.45999999999999996,
    "why": "Paris in\u00e9coh\u00e9rence mineure, mais mod\u00e8le coh\u00e9rent avec pr\u00e9vision m\u00e9t\u00e9o (-0.5\u00b0C) et march\u00e9. L'edge et la taille du pari sont acceptables pour ce test papier.",
    "family": "weather",
    "audit": "APPROVE",
@@ -127,7 +127,7 @@
    "opened": "2026-12-02",
    "p_final": 0.23247365796850705,
    "edge": 0.18252634203149287,
-   "mark": 0.61,
+   "mark": 0.45999999999999996,
    "why": "Observation maximale actuelle de -3\u00b0C contredit le 0\u00b0C vis\u00e9, rendant le pari 'NON' coh\u00e9rent malgr\u00e9 une liquidit\u00e9 faible.",
    "family": "weather",
    "audit": "APPROVE",
@@ -146,7 +146,7 @@
    "opened": "2026-12-02",
    "p_final": 0.9164350561908918,
    "edge": 0.10143505619089177,
-   "mark": 0.992,
+   "mark": 0.998,
    "why": "Donn\u00e9es coh\u00e9rentes : l'observation intraday enregistre d\u00e9j\u00e0 27\u00b0C au 2 d\u00e9cembre 2026, confirmant le pronostic YES de l'observatoire de Hong Kong.",
    "family": "weather",
    "audit": "APPROVE",
@@ -165,7 +165,7 @@
    "opened": "2026-12-02",
    "p_final": 0.0868203925374344,
    "edge": 0.058179607462565563,
-   "mark": 0.855,
+   "mark": 0.84,
    "why": "Donc\u00e9ments coh\u00e9rents : temp\u00e9rature observ\u00e9e max de 21\u00b0C d\u00e9j\u00e0 atteinte, rendant le seuil de 24\u00b0C tr\u00e8simprobable. Pari 'NO' valid\u00e9 avec un edge coh\u00e9rent et une liquidit\u00e9 suffisante.",
    "family": "weather",
    "audit": "APPROVE",
@@ -30953,12 +30953,499 @@
     "intraday": true,
     "obs_max_c": 29.0
    }
+  },
+  "7469336": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "singapore",
+    "icao": "WSSS",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 32,
+    "hi": 32,
+    "mu_c": 30.899999999999995,
+    "lead": 0,
+    "sigma_c": 0.4319016132906632,
+    "intraday": true,
+    "obs_max_c": 33.0
+   }
+  },
+  "7469337": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.994,
+   "weather": 0.995,
+   "gemini": null,
+   "final": 0.9943192545059845,
+   "x": null,
+   "wspec": {
+    "city": "singapore",
+    "icao": "WSSS",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 33,
+    "hi": 33,
+    "mu_c": 30.899999999999995,
+    "lead": 0,
+    "sigma_c": 0.4319016118137925,
+    "intraday": true,
+    "obs_max_c": 33.0
+   }
+  },
+  "7469555": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.037,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.02044447402273185,
+   "x": null,
+   "wspec": {
+    "city": "jeddah",
+    "icao": "OEJN",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 31,
+    "hi": null,
+    "mu_c": 27.900000000000002,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 29.0
+   }
+  },
+  "7469594": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "qingdao",
+    "icao": "ZSQD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": null,
+    "hi": 12,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.43182413197888264,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7469598": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "qingdao",
+    "icao": "ZSQD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 13,
+    "hi": 13,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.43182413074926096,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7469600": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "qingdao",
+    "icao": "ZSQD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 14,
+    "hi": 14,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.43182413004945835,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7469602": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "qingdao",
+    "icao": "ZSQD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 15,
+    "hi": 15,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.4318241293893921,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7469604": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.994,
+   "weather": 0.9921822208715292,
+   "gemini": null,
+   "final": 0.9935039019696085,
+   "x": null,
+   "wspec": {
+    "city": "qingdao",
+    "icao": "ZSQD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 16,
+    "hi": 16,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.43182412876023185,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7469606": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0045,
+   "weather": 0.007816672855259443,
+   "gemini": null,
+   "final": 0.005311728578483057,
+   "x": null,
+   "wspec": {
+    "city": "qingdao",
+    "icao": "ZSQD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 17,
+    "hi": 17,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.4318241281222414,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7469608": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "qingdao",
+    "icao": "ZSQD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 18,
+    "hi": 18,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.43182412750411925,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7469609": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "qingdao",
+    "icao": "ZSQD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 19,
+    "hi": 19,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.4318241268639212,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7469610": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "qingdao",
+    "icao": "ZSQD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 20,
+    "hi": 20,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.4318241262480065,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7469611": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "qingdao",
+    "icao": "ZSQD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 21,
+    "hi": 21,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.43182412561884637,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7469612": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "qingdao",
+    "icao": "ZSQD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 22,
+    "hi": null,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.4318241250029317,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7505455": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.986,
+   "crypto": 0.995,
+   "gemini": null,
+   "final": 0.9879955988127864,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "ETH",
+    "mode": "above",
+    "lo": 1200.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1796749200.0,
+    "date": "2026-12-08",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 1678.75,
+    "tau_h": 151.95,
+    "vol_ann": 0.555,
+    "iv_ann": 0.593
+   }
+  },
+  "7505457": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.9815,
+   "crypto": 0.995,
+   "gemini": null,
+   "final": 0.9847770380113673,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "ETH",
+    "mode": "above",
+    "lo": 1300.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1796749200.0,
+    "date": "2026-12-08",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 1678.75,
+    "tau_h": 151.95,
+    "vol_ann": 0.555,
+    "iv_ann": 0.593
+   }
+  },
+  "7505459": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.969,
+   "crypto": 0.9879791344691325,
+   "gemini": null,
+   "final": 0.9730719214704845,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "ETH",
+    "mode": "above",
+    "lo": 1400.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1796749200.0,
+    "date": "2026-12-08",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 1678.75,
+    "tau_h": 151.95,
+    "vol_ann": 0.555,
+    "iv_ann": 0.593
+   }
+  },
+  "7505461": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.915,
+   "crypto": 0.94250532260959,
+   "gemini": null,
+   "final": 0.919779824047803,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "ETH",
+    "mode": "above",
+    "lo": 1500.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1796749200.0,
+    "date": "2026-12-08",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 1678.75,
+    "tau_h": 151.95,
+    "vol_ann": 0.555,
+    "iv_ann": 0.593
+   }
+  },
+  "7505474": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.055,
+   "crypto": 0.039141910636137256,
+   "gemini": null,
+   "final": 0.05228377993001356,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "ETH",
+    "mode": "above",
+    "lo": 1900.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1796749200.0,
+    "date": "2026-12-08",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 1678.75,
+    "tau_h": 151.95,
+    "vol_ann": 0.555,
+    "iv_ann": 0.593
+   }
+  },
+  "7505478": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0225,
+   "crypto": 0.01232162007053661,
+   "gemini": null,
+   "final": 0.020565493233170876,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "ETH",
+    "mode": "above",
+    "lo": 2000.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1796749200.0,
+    "date": "2026-12-08",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 1678.75,
+    "tau_h": 151.95,
+    "vol_ann": 0.555,
+    "iv_ann": 0.593
+   }
+  },
+  "7505481": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.0195,
+   "crypto": 0.005,
+   "gemini": null,
+   "final": 0.015922104740615586,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "ETH",
+    "mode": "above",
+    "lo": 2100.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1796749200.0,
+    "date": "2026-12-08",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 1678.75,
+    "tau_h": 151.95,
+    "vol_ann": 0.555,
+    "iv_ann": 0.593
+   }
+  },
+  "7505485": {
+   "ts": 1796202052.174916,
+   "p_mkt": 0.016,
+   "crypto": 0.005,
+   "gemini": null,
+   "final": 0.013450764056946235,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "ETH",
+    "mode": "above",
+    "lo": 2200.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1796749200.0,
+    "date": "2026-12-08",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 1678.75,
+    "tau_h": 151.95,
+    "vol_ann": 0.555,
+    "iv_ann": 0.593
+   }
   }
  },
  "cooldown": {
   "7350617": "2026-11-30",
   "7469414": "2026-12-03",
-  "7469462": "2026-12-03"
+  "7469462": "2026-12-03",
+  "7469351": "2026-12-03"
  },
  "equity_log": [
   {
@@ -31036,6 +31523,12 @@
   {
    "date": "2026-12-02",
    "equity": 992.88,
+   "cash": 903.63,
+   "open": 9
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 992.2,
    "cash": 903.63,
    "open": 9
   }
@@ -31220,6 +31713,18 @@
    "edge": 0.0582,
    "comment": "Donc\u00e9ments coh\u00e9rents : temp\u00e9rature observ\u00e9e max de 21\u00b0C d\u00e9j\u00e0 atteinte, rendant le seuil de 24\u00b0C tr\u00e8simprobable. Pari 'NO' valid\u00e9 avec un edge coh\u00e9rent et une liquidit\u00e9 suffisante.",
    "family": "weather"
+  },
+  {
+   "ts": 1796202165.9439,
+   "kind": "veto",
+   "id": "7469351",
+   "q": "Will the highest temperature in Milan be 6\u00b0C on December 2?",
+   "side": "YES",
+   "stake": 6.19,
+   "price": 0.275,
+   "edge": 0.0503,
+   "comment": "Observed max temperature today is 1.0\u00b0C, which sharply contradicts the proposed YES bet on 6\u00b0C with intraday observations already underway.",
+   "family": "weather"
   }
  ],
  "vetoes_open": {
@@ -31239,6 +31744,12 @@
    "side": "NO",
    "cost": 0.5950000000000001,
    "q": "Will the highest temperature in Istanbul be 6\u00b0C on December 2?",
+   "date": "2026-12-02"
+  },
+  "7469351": {
+   "side": "YES",
+   "cost": 0.275,
+   "q": "Will the highest temperature in Milan be 6\u00b0C on December 2?",
    "date": "2026-12-02"
   }
  },
@@ -31332,7 +31843,7 @@
    }
   },
   "2026-12-02": {
-   "equity": 992.88,
+   "equity": 992.2,
    "skill": {
     "stat": null,
     "ml": null,
