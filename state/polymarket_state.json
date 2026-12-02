@@ -89,7 +89,7 @@
    "opened": "2026-12-01",
    "p_final": 0.5554362379975513,
    "edge": 0.10956376200244877,
-   "mark": 0.020000000000000018,
+   "mark": 0.0010000000000000009,
    "why": "Pari coh\u00e9rent : probabilit\u00e9 du mod\u00e8le inf\u00e9rieure au prix du march\u00e9 pour le NO, avec un \u00e9cart justifi\u00e9 par la pr\u00e9vision et l'horizon proche.",
    "family": "weather",
    "audit": "APPROVE",
@@ -108,7 +108,7 @@
    "opened": "2026-12-01",
    "p_final": 0.5017350018592766,
    "edge": 0.0632649981407234,
-   "mark": 0.18000000000000005,
+   "mark": 0.007000000000000006,
    "why": "Paris in\u00e9coh\u00e9rence mineure, mais mod\u00e8le coh\u00e9rent avec pr\u00e9vision m\u00e9t\u00e9o (-0.5\u00b0C) et march\u00e9. L'edge et la taille du pari sont acceptables pour ce test papier.",
    "family": "weather",
    "audit": "APPROVE",
@@ -127,7 +127,7 @@
    "opened": "2026-12-02",
    "p_final": 0.23247365796850705,
    "edge": 0.18252634203149287,
-   "mark": 0.22999999999999998,
+   "mark": 0.040000000000000036,
    "why": "Observation maximale actuelle de -3\u00b0C contredit le 0\u00b0C vis\u00e9, rendant le pari 'NON' coh\u00e9rent malgr\u00e9 une liquidit\u00e9 faible.",
    "family": "weather",
    "audit": "APPROVE",
@@ -165,7 +165,7 @@
    "opened": "2026-12-02",
    "p_final": 0.0868203925374344,
    "edge": 0.058179607462565563,
-   "mark": 0.991,
+   "mark": 0.998,
    "why": "Donc\u00e9ments coh\u00e9rents : temp\u00e9rature observ\u00e9e max de 21\u00b0C d\u00e9j\u00e0 atteinte, rendant le seuil de 24\u00b0C tr\u00e8simprobable. Pari 'NO' valid\u00e9 avec un edge coh\u00e9rent et une liquidit\u00e9 suffisante.",
    "family": "weather",
    "audit": "APPROVE",
@@ -184,7 +184,7 @@
    "opened": "2026-12-02",
    "p_final": 0.6215032353271437,
    "edge": 0.053496764672856356,
-   "mark": 0.31999999999999995,
+   "mark": 0.36,
    "why": "Donn\u00e9es coh\u00e9rentes. L'observation intrajournali\u00e8re max de 8\u00degC rend la cible de 10\u00degC peu probable, justifiant la position NO malgr\u00e9 la faible liquidit\u00e9.",
    "family": "weather",
    "audit": "APPROVE",
@@ -203,7 +203,7 @@
    "opened": "2026-12-02",
    "p_final": 0.7311323782174476,
    "edge": 0.07386762178255246,
-   "mark": 0.06000000000000005,
+   "mark": 0.0,
    "why": "Donn\u00e9es coh\u00e9rentes: la temp\u00e9rature maximale observ\u00e9e (5\u00b0C) et pr\u00e9vue (6.3\u00b0C) sous le seuil de 7\u00b0C justifient le pari NO malgr\u00e9 une liquidit\u00e9 faible.",
    "family": "weather",
    "audit": "APPROVE",
@@ -32475,6 +32475,12 @@
    "equity": 968.57,
    "cash": 888.86,
    "open": 11
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 958.28,
+   "cash": 888.86,
+   "open": 11
   }
  ],
  "eval": {
@@ -32815,7 +32821,7 @@
    }
   },
   "2026-12-02": {
-   "equity": 968.57,
+   "equity": 958.28,
    "skill": {
     "stat": null,
     "ml": null,
