@@ -1,5 +1,5 @@
 {
- "cash": 896.51,
+ "cash": 888.86,
  "bankroll0": 1000.0,
  "positions": {
   "7233749": {
@@ -89,7 +89,7 @@
    "opened": "2026-12-01",
    "p_final": 0.5554362379975513,
    "edge": 0.10956376200244877,
-   "mark": 0.24,
+   "mark": 0.06999999999999995,
    "why": "Pari coh\u00e9rent : probabilit\u00e9 du mod\u00e8le inf\u00e9rieure au prix du march\u00e9 pour le NO, avec un \u00e9cart justifi\u00e9 par la pr\u00e9vision et l'horizon proche.",
    "family": "weather",
    "audit": "APPROVE",
@@ -108,7 +108,7 @@
    "opened": "2026-12-01",
    "p_final": 0.5017350018592766,
    "edge": 0.0632649981407234,
-   "mark": 0.45999999999999996,
+   "mark": 0.27,
    "why": "Paris in\u00e9coh\u00e9rence mineure, mais mod\u00e8le coh\u00e9rent avec pr\u00e9vision m\u00e9t\u00e9o (-0.5\u00b0C) et march\u00e9. L'edge et la taille du pari sont acceptables pour ce test papier.",
    "family": "weather",
    "audit": "APPROVE",
@@ -127,7 +127,7 @@
    "opened": "2026-12-02",
    "p_final": 0.23247365796850705,
    "edge": 0.18252634203149287,
-   "mark": 0.52,
+   "mark": 0.4,
    "why": "Observation maximale actuelle de -3\u00b0C contredit le 0\u00b0C vis\u00e9, rendant le pari 'NON' coh\u00e9rent malgr\u00e9 une liquidit\u00e9 faible.",
    "family": "weather",
    "audit": "APPROVE",
@@ -146,7 +146,7 @@
    "opened": "2026-12-02",
    "p_final": 0.9164350561908918,
    "edge": 0.10143505619089177,
-   "mark": 0.998,
+   "mark": 0.995,
    "why": "Donn\u00e9es coh\u00e9rentes : l'observation intraday enregistre d\u00e9j\u00e0 27\u00b0C au 2 d\u00e9cembre 2026, confirmant le pronostic YES de l'observatoire de Hong Kong.",
    "family": "weather",
    "audit": "APPROVE",
@@ -165,7 +165,7 @@
    "opened": "2026-12-02",
    "p_final": 0.0868203925374344,
    "edge": 0.058179607462565563,
-   "mark": 0.962,
+   "mark": 0.987,
    "why": "Donc\u00e9ments coh\u00e9rents : temp\u00e9rature observ\u00e9e max de 21\u00b0C d\u00e9j\u00e0 atteinte, rendant le seuil de 24\u00b0C tr\u00e8simprobable. Pari 'NO' valid\u00e9 avec un edge coh\u00e9rent et une liquidit\u00e9 suffisante.",
    "family": "weather",
    "audit": "APPROVE",
@@ -184,12 +184,31 @@
    "opened": "2026-12-02",
    "p_final": 0.6215032353271437,
    "edge": 0.053496764672856356,
-   "mark": 0.32499999999999996,
+   "mark": 0.26,
    "why": "Donn\u00e9es coh\u00e9rentes. L'observation intrajournali\u00e8re max de 8\u00degC rend la cible de 10\u00degC peu probable, justifiant la position NO malgr\u00e9 la faible liquidit\u00e9.",
    "family": "weather",
    "audit": "APPROVE",
    "srcs": {
     "weather": 0.4062
+   }
+  },
+  "7469352": {
+   "side": "NO",
+   "shares": 39.23076923076924,
+   "cost": 7.65,
+   "entry_price": 0.19499999999999995,
+   "q": "Will the highest temperature in Milan be 7\u00b0C or higher on December 2?",
+   "event": "1482399",
+   "end_ts": 1796212800.0,
+   "opened": "2026-12-02",
+   "p_final": 0.7311323782174476,
+   "edge": 0.07386762178255246,
+   "mark": 0.19499999999999995,
+   "why": "Donn\u00e9es coh\u00e9rentes: la temp\u00e9rature maximale observ\u00e9e (5\u00b0C) et pr\u00e9vue (6.3\u00b0C) sous le seuil de 7\u00b0C justifient le pari NO malgr\u00e9 une liquidit\u00e9 faible.",
+   "family": "weather",
+   "audit": "APPROVE",
+   "srcs": {
+    "weather": 0.3694
    }
   }
  },
@@ -32232,6 +32251,96 @@
     "vol_ann": 0.555,
     "iv_ann": 0.588
    }
+  },
+  "7469551": {
+   "ts": 1796209241.220991,
+   "p_mkt": 0.965,
+   "weather": 0.995,
+   "gemini": null,
+   "final": 0.9803481729858377,
+   "x": null,
+   "wspec": {
+    "city": "jeddah",
+    "icao": "OEJN",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 29,
+    "hi": 29,
+    "mu_c": 28.0,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 29.0
+   }
+  },
+  "7469553": {
+   "ts": 1796209241.220991,
+   "p_mkt": 0.045,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.023510298541584103,
+   "x": null,
+   "wspec": {
+    "city": "jeddah",
+    "icao": "OEJN",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 30,
+    "hi": 30,
+    "mu_c": 28.0,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 29.0
+   }
+  },
+  "7505480": {
+   "ts": 1796209241.220991,
+   "p_mkt": 0.033,
+   "crypto": 0.009965861365891837,
+   "gemini": null,
+   "final": 0.027630291560296616,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "between",
+    "lo": 68000.0,
+    "hi": 70000.0,
+    "strike": null,
+    "end_ts": 1796749200.0,
+    "date": "2026-12-08",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 59700.0,
+    "tau_h": 149.96,
+    "vol_ann": 0.465,
+    "iv_ann": 0.473
+   }
+  },
+  "7505535": {
+   "ts": 1796209241.220991,
+   "p_mkt": 0.04,
+   "crypto": 0.02233063758172893,
+   "gemini": null,
+   "final": 0.036677401597963864,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "ETH",
+    "mode": "between",
+    "lo": 1900.0,
+    "hi": 2000.0,
+    "strike": null,
+    "end_ts": 1796749200.0,
+    "date": "2026-12-08",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 1667.04,
+    "tau_h": 149.96,
+    "vol_ann": 0.555,
+    "iv_ann": 0.592
+   }
   }
  },
  "cooldown": {
@@ -32330,6 +32439,12 @@
    "equity": 995.19,
    "cash": 896.51,
    "open": 10
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 980.81,
+   "cash": 888.86,
+   "open": 11
   }
  ],
  "eval": {
@@ -32538,6 +32653,20 @@
    "edge": 0.0535,
    "comment": "Donn\u00e9es coh\u00e9rentes. L'observation intrajournali\u00e8re max de 8\u00degC rend la cible de 10\u00degC peu probable, justifiant la position NO malgr\u00e9 la faible liquidit\u00e9.",
    "family": "weather"
+  },
+  {
+   "ts": 1796209341.582962,
+   "kind": "open",
+   "id": "7469352",
+   "q": "Will the highest temperature in Milan be 7\u00b0C or higher on December 2?",
+   "side": "NO",
+   "stake": 7.65,
+   "price": 0.195,
+   "p_side": 0.2689,
+   "p_mkt_side": 0.16,
+   "edge": 0.0739,
+   "comment": "Donn\u00e9es coh\u00e9rentes: la temp\u00e9rature maximale observ\u00e9e (5\u00b0C) et pr\u00e9vue (6.3\u00b0C) sous le seuil de 7\u00b0C justifient le pari NO malgr\u00e9 une liquidit\u00e9 faible.",
+   "family": "weather"
   }
  ],
  "vetoes_open": {
@@ -32656,7 +32785,7 @@
    }
   },
   "2026-12-02": {
-   "equity": 995.19,
+   "equity": 980.81,
    "skill": {
     "stat": null,
     "ml": null,
