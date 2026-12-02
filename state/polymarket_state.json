@@ -146,7 +146,7 @@
    "opened": "2026-12-02",
    "p_final": 0.9164350561908918,
    "edge": 0.10143505619089177,
-   "mark": 0.998,
+   "mark": 0.997,
    "why": "Donn\u00e9es coh\u00e9rentes : l'observation intraday enregistre d\u00e9j\u00e0 27\u00b0C au 2 d\u00e9cembre 2026, confirmant le pronostic YES de l'observatoire de Hong Kong.",
    "family": "weather",
    "audit": "APPROVE",
@@ -165,7 +165,7 @@
    "opened": "2026-12-02",
    "p_final": 0.0868203925374344,
    "edge": 0.058179607462565563,
-   "mark": 0.995,
+   "mark": 0.999,
    "why": "Donc\u00e9ments coh\u00e9rents : temp\u00e9rature observ\u00e9e max de 21\u00b0C d\u00e9j\u00e0 atteinte, rendant le seuil de 24\u00b0C tr\u00e8simprobable. Pari 'NO' valid\u00e9 avec un edge coh\u00e9rent et une liquidit\u00e9 suffisante.",
    "family": "weather",
    "audit": "APPROVE",
@@ -184,7 +184,7 @@
    "opened": "2026-12-02",
    "p_final": 0.6215032353271437,
    "edge": 0.053496764672856356,
-   "mark": 0.94,
+   "mark": 0.9410000000000001,
    "why": "Donn\u00e9es coh\u00e9rentes. L'observation intrajournali\u00e8re max de 8\u00degC rend la cible de 10\u00degC peu probable, justifiant la position NO malgr\u00e9 la faible liquidit\u00e9.",
    "family": "weather",
    "audit": "APPROVE",
@@ -222,7 +222,7 @@
    "opened": "2026-12-02",
    "p_final": 0.10531384114828,
    "edge": 0.07968615885171992,
-   "mark": 0.79,
+   "mark": 0.73,
    "why": "Pari coh\u00e9rent : la date cible est pass\u00e9e (2026-12-02), l'observation journali\u00e8re d\u00e9passe la bande (21.1C = 70F, mais la station enregistre d'autres valeurs), mod\u00e8le et liquidit\u00e9 align\u00e9s.",
    "family": "weather",
    "audit": "APPROVE",
@@ -35048,6 +35048,153 @@
     "intraday": true,
     "obs_max_c": 19.4
    }
+  },
+  "7471105": {
+   "ts": 1796245255.686301,
+   "p_mkt": 0.9585,
+   "weather": 0.9249647367265537,
+   "gemini": null,
+   "final": 0.9503254853866557,
+   "x": null,
+   "wspec": {
+    "city": "atlanta",
+    "icao": "KATL",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 62,
+    "hi": 63,
+    "mu_c": 16.633333333333336,
+    "lead": 0,
+    "sigma_c": 0.46522070005646454,
+    "intraday": true,
+    "obs_max_c": 17.2
+   }
+  },
+  "7471142": {
+   "ts": 1796245255.686301,
+   "p_mkt": 0.065,
+   "weather": 0.286021761292106,
+   "gemini": null,
+   "final": 0.10519906540292291,
+   "x": null,
+   "wspec": {
+    "city": "austin",
+    "icao": "KAUS",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 78,
+    "hi": 79,
+    "mu_c": 25.0,
+    "lead": 0,
+    "sigma_c": 0.4985080188292045,
+    "intraday": true,
+    "obs_max_c": 25.0
+   }
+  },
+  "7472560": {
+   "ts": 1796245255.686301,
+   "p_mkt": 0.885,
+   "weather": 0.995,
+   "gemini": null,
+   "final": 0.9533117883244505,
+   "x": null,
+   "wspec": {
+    "city": "seattle",
+    "icao": "KSEA",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 48,
+    "hi": 49,
+    "mu_c": 8.4,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 9.4
+   }
+  },
+  "7472568": {
+   "ts": 1796245255.686301,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "denver",
+    "icao": "KDEN",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 52,
+    "hi": 53,
+    "mu_c": 13.333333333333334,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 12.2
+   }
+  },
+  "7472569": {
+   "ts": 1796245255.686301,
+   "p_mkt": 0.865,
+   "weather": 0.289257360753972,
+   "gemini": null,
+   "final": 0.7370167419510754,
+   "x": null,
+   "wspec": {
+    "city": "denver",
+    "icao": "KDEN",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 54,
+    "hi": 55,
+    "mu_c": 13.333333333333334,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 12.2
+   }
+  },
+  "7472580": {
+   "ts": 1796245255.686301,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "los angeles",
+    "icao": "KLAX",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 66,
+    "hi": 67,
+    "mu_c": 19.733333333333334,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 20.6
+   }
+  },
+  "7472581": {
+   "ts": 1796245255.686301,
+   "p_mkt": 0.95,
+   "weather": 0.986096552486501,
+   "gemini": null,
+   "final": 0.9657623712970854,
+   "x": null,
+   "wspec": {
+    "city": "los angeles",
+    "icao": "KLAX",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 68,
+    "hi": 69,
+    "mu_c": 19.733333333333334,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 20.6
+   }
   }
  },
  "cooldown": {
@@ -35207,6 +35354,12 @@
   {
    "date": "2026-12-02",
    "equity": 998.31,
+   "cash": 875.75,
+   "open": 12
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 997.38,
    "cash": 875.75,
    "open": 12
   }
@@ -35617,7 +35770,7 @@
    }
   },
   "2026-12-02": {
-   "equity": 998.31,
+   "equity": 997.38,
    "skill": {
     "stat": null,
     "ml": null,
