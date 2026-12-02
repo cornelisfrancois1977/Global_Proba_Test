@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-02 14:03 UTC
+## Polymarket paper — 2026-12-02 15:02 UTC
 
-Equity $984.98 (départ $1,000, -1.5%) | cash $888.86 | 11 paris ouverts | exposition $111.14
+Equity $987.54 (départ $1,000, -1.2%) | cash $888.86 | 11 paris ouverts | exposition $111.14
 Paris clos: 0
 
 **Poids appris:** stat 0%, ml 48%, gemini 0% (le prix garde 52%)
@@ -19,7 +19,7 @@ Paris clos: 0
 | Will Ethereum dip to $1,600 in November? | YES | $9.90 | 0.49 | $6.40 | 12-01 | (audit Gemini indisponible - mise réduite 50%) |
 | Will Bitcoin reach $62,500 in November? | YES | $9.76 | 0.24 | $5.98 | 12-01 | Pari cohérent. Volatilité et spot coohérents avec le strike, liquidité suffisante et edge plausible pour un marché touch-up à court terme. |
 | Will the highest temperature in Milan be 7°C or higher on December 2? | NO | $7.65 | 0.19 | $0.00 | 12-02 | Données cohérentes: la température maximale observée (5°C) et prévue (6.3°C) sous le seuil de 7°C justifient le pari NO malgré une liquidité faible. |
-| Will the highest temperature in Amsterdam be 10°C on December 2? | NO | $7.12 | 0.32 | $6.79 | 12-02 | Données cohérentes. L'observation intrajournalière max de 8ÞgC rend la cible de 10ÞgC peu probable, justifiant la position NO malgré la faible liquidité. |
-| Will the highest temperature in Warsaw be 0°C on December 2? | NO | $6.49 | 0.44 | $0.06 | 12-02 | Paris inécohérence mineure, mais modèle cohérent avec prévision météo (-0.5°C) et marché. L'edge et la taille du pari sont acceptables pour ce test papier. |
+| Will the highest temperature in Amsterdam be 10°C on December 2? | NO | $7.12 | 0.32 | $9.42 | 12-02 | Données cohérentes. L'observation intrajournalière max de 8ÞgC rend la cible de 10ÞgC peu probable, justifiant la position NO malgré la faible liquidité. |
+| Will the highest temperature in Warsaw be 0°C on December 2? | NO | $6.49 | 0.44 | $0.00 | 12-02 | Paris inécohérence mineure, mais modèle cohérent avec prévision météo (-0.5°C) et marché. L'edge et la taille du pari sont acceptables pour ce test papier. |
 | Will the highest temperature in Hong Kong be 27°C on December 2? | YES | $6.19 | 0.82 | $7.54 | 12-02 | Données cohérentes : l'observation intraday enregistre déjà 27°C au 2 décembre 2026, confirmant le pronostic YES de l'observatoire de Hong Kong. |
-| Will the highest temperature in Cape Town be 24°C on December 2? | NO | $5.99 | 0.85 | $6.98 | 12-02 | Doncéments cohérents : température observée max de 21°C déjà atteinte, rendant le seuil de 24°C trèsimprobable. Pari 'NO' validé avec un edge cohérent et une liquidité suffisante. |
+| Will the highest temperature in Cape Town be 24°C on December 2? | NO | $5.99 | 0.85 | $6.97 | 12-02 | Doncéments cohérents : température observée max de 21°C déjà atteinte, rendant le seuil de 24°C trèsimprobable. Pari 'NO' validé avec un edge cohérent et une liquidité suffisante. |
