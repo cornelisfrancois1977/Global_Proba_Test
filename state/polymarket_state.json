@@ -1,5 +1,5 @@
 {
- "cash": 888.86,
+ "cash": 875.75,
  "bankroll0": 1000.0,
  "positions": {
   "7233749": {
@@ -184,7 +184,7 @@
    "opened": "2026-12-02",
    "p_final": 0.6215032353271437,
    "edge": 0.053496764672856356,
-   "mark": 0.986,
+   "mark": 0.987,
    "why": "Donn\u00e9es coh\u00e9rentes. L'observation intrajournali\u00e8re max de 8\u00degC rend la cible de 10\u00degC peu probable, justifiant la position NO malgr\u00e9 la faible liquidit\u00e9.",
    "family": "weather",
    "audit": "APPROVE",
@@ -209,6 +209,25 @@
    "audit": "APPROVE",
    "srcs": {
     "weather": 0.3694
+   }
+  },
+  "7471095": {
+   "side": "NO",
+   "shares": 16.085889570552144,
+   "cost": 13.11,
+   "entry_price": 0.8150000000000001,
+   "q": "Will the highest temperature in Dallas be between 74-75\u00b0F on December 2?",
+   "event": "1482741",
+   "end_ts": 1796212800.0,
+   "opened": "2026-12-02",
+   "p_final": 0.10531384114828,
+   "edge": 0.07968615885171992,
+   "mark": 0.8150000000000001,
+   "why": "Pari coh\u00e9rent : la date cible est pass\u00e9e (2026-12-02), l'observation journali\u00e8re d\u00e9passe la bande (21.1C = 70F, mais la station enregistre d'autres valeurs), mod\u00e8le et liquidit\u00e9 align\u00e9s.",
+   "family": "weather",
+   "audit": "APPROVE",
+   "srcs": {
+    "weather": 0.0124
    }
   }
  },
@@ -34462,6 +34481,216 @@
     "vol_ann": 0.552,
     "iv_ann": 0.598
    }
+  },
+  "7472554": {
+   "ts": 1796238053.162243,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "seattle",
+    "icao": "KSEA",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": null,
+    "hi": 37,
+    "mu_c": 8.299999999999999,
+    "lead": 0,
+    "sigma_c": 0.5285844110029714,
+    "intraday": true,
+    "obs_max_c": 8.9
+   }
+  },
+  "7472555": {
+   "ts": 1796238053.162243,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "seattle",
+    "icao": "KSEA",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 38,
+    "hi": 39,
+    "mu_c": 8.299999999999999,
+    "lead": 0,
+    "sigma_c": 0.528584406737928,
+    "intraday": true,
+    "obs_max_c": 8.9
+   }
+  },
+  "7472556": {
+   "ts": 1796238053.162243,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "seattle",
+    "icao": "KSEA",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 40,
+    "hi": 41,
+    "mu_c": 8.299999999999999,
+    "lead": 0,
+    "sigma_c": 0.5285844033647467,
+    "intraday": true,
+    "obs_max_c": 8.9
+   }
+  },
+  "7472557": {
+   "ts": 1796238053.162243,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "seattle",
+    "icao": "KSEA",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 42,
+    "hi": 43,
+    "mu_c": 8.299999999999999,
+    "lead": 0,
+    "sigma_c": 0.5285844000710381,
+    "intraday": true,
+    "obs_max_c": 8.9
+   }
+  },
+  "7472558": {
+   "ts": 1796238053.162243,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "seattle",
+    "icao": "KSEA",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 44,
+    "hi": 45,
+    "mu_c": 8.299999999999999,
+    "lead": 0,
+    "sigma_c": 0.5285843968744631,
+    "intraday": true,
+    "obs_max_c": 8.9
+   }
+  },
+  "7472559": {
+   "ts": 1796238053.162243,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "seattle",
+    "icao": "KSEA",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 46,
+    "hi": 47,
+    "mu_c": 8.299999999999999,
+    "lead": 0,
+    "sigma_c": 0.5285843937220397,
+    "intraday": true,
+    "obs_max_c": 8.9
+   }
+  },
+  "7472561": {
+   "ts": 1796238053.162243,
+   "p_mkt": 0.376,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.1253642181181937,
+   "x": null,
+   "wspec": {
+    "city": "seattle",
+    "icao": "KSEA",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 50,
+    "hi": 51,
+    "mu_c": 8.299999999999999,
+    "lead": 0,
+    "sigma_c": 0.5285843905431252,
+    "intraday": true,
+    "obs_max_c": 8.9
+   }
+  },
+  "7472562": {
+   "ts": 1796238053.162243,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "seattle",
+    "icao": "KSEA",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 52,
+    "hi": 53,
+    "mu_c": 8.299999999999999,
+    "lead": 0,
+    "sigma_c": 0.5285843873907019,
+    "intraday": true,
+    "obs_max_c": 8.9
+   }
+  },
+  "7472563": {
+   "ts": 1796238053.162243,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "seattle",
+    "icao": "KSEA",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 54,
+    "hi": 55,
+    "mu_c": 8.299999999999999,
+    "lead": 0,
+    "sigma_c": 0.5285843842912603,
+    "intraday": true,
+    "obs_max_c": 8.9
+   }
+  },
+  "7472564": {
+   "ts": 1796238053.162243,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "seattle",
+    "icao": "KSEA",
+    "unit": "F",
+    "date": "2026-12-02",
+    "lo": 56,
+    "hi": null,
+    "mu_c": 8.299999999999999,
+    "lead": 0,
+    "sigma_c": 0.5285843811829884,
+    "intraday": true,
+    "obs_max_c": 8.9
+   }
   }
  },
  "cooldown": {
@@ -34611,6 +34840,12 @@
    "equity": 999.75,
    "cash": 888.86,
    "open": 11
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 999.77,
+   "cash": 875.75,
+   "open": 12
   }
  ],
  "eval": {
@@ -34869,6 +35104,20 @@
    "edge": 0.0731,
    "comment": "Date incoh\u00e9rente : days_left est n\u00e9gatif (-0.2) alors que la date cible est fix\u00e9e au 2 d\u00e9cembre 2026. Risque de donn\u00e9es obsol\u00e8tes ou d'erreur temporelle.",
    "family": "weather"
+  },
+  {
+   "ts": 1796238133.643527,
+   "kind": "open",
+   "id": "7471095",
+   "q": "Will the highest temperature in Dallas be between 74-75\u00b0F on December 2?",
+   "side": "NO",
+   "stake": 13.11,
+   "price": 0.815,
+   "p_side": 0.8947,
+   "p_mkt_side": 0.765,
+   "edge": 0.0797,
+   "comment": "Pari coh\u00e9rent : la date cible est pass\u00e9e (2026-12-02), l'observation journali\u00e8re d\u00e9passe la bande (21.1C = 70F, mais la station enregistre d'autres valeurs), mod\u00e8le et liquidit\u00e9 align\u00e9s.",
+   "family": "weather"
   }
  ],
  "vetoes_open": {
@@ -35005,7 +35254,7 @@
    }
   },
   "2026-12-02": {
-   "equity": 999.75,
+   "equity": 999.77,
    "skill": {
     "stat": null,
     "ml": null,
