@@ -89,7 +89,7 @@
    "opened": "2026-12-01",
    "p_final": 0.5554362379975513,
    "edge": 0.10956376200244877,
-   "mark": 0.25,
+   "mark": 0.19999999999999996,
    "why": "Pari coh\u00e9rent : probabilit\u00e9 du mod\u00e8le inf\u00e9rieure au prix du march\u00e9 pour le NO, avec un \u00e9cart justifi\u00e9 par la pr\u00e9vision et l'horizon proche.",
    "family": "weather",
    "audit": "APPROVE",
@@ -108,7 +108,7 @@
    "opened": "2026-12-01",
    "p_final": 0.5017350018592766,
    "edge": 0.0632649981407234,
-   "mark": 0.33999999999999997,
+   "mark": 0.35,
    "why": "Paris in\u00e9coh\u00e9rence mineure, mais mod\u00e8le coh\u00e9rent avec pr\u00e9vision m\u00e9t\u00e9o (-0.5\u00b0C) et march\u00e9. L'edge et la taille du pari sont acceptables pour ce test papier.",
    "family": "weather",
    "audit": "APPROVE",
@@ -127,7 +127,7 @@
    "opened": "2026-12-02",
    "p_final": 0.23247365796850705,
    "edge": 0.18252634203149287,
-   "mark": 0.54,
+   "mark": 0.52,
    "why": "Observation maximale actuelle de -3\u00b0C contredit le 0\u00b0C vis\u00e9, rendant le pari 'NON' coh\u00e9rent malgr\u00e9 une liquidit\u00e9 faible.",
    "family": "weather",
    "audit": "APPROVE",
@@ -146,7 +146,7 @@
    "opened": "2026-12-02",
    "p_final": 0.9164350561908918,
    "edge": 0.10143505619089177,
-   "mark": 0.77,
+   "mark": 0.966,
    "why": "Donn\u00e9es coh\u00e9rentes : l'observation intraday enregistre d\u00e9j\u00e0 27\u00b0C au 2 d\u00e9cembre 2026, confirmant le pronostic YES de l'observatoire de Hong Kong.",
    "family": "weather",
    "audit": "APPROVE",
@@ -28393,6 +28393,447 @@
     "intraday": true,
     "obs_max_c": 18.0
    }
+  },
+  "7469305": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0245,
+   "weather": 0.01603655647562796,
+   "gemini": null,
+   "final": 0.02158343727975204,
+   "x": null,
+   "wspec": {
+    "city": "tokyo",
+    "icao": "RJTT",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 18,
+    "hi": 18,
+    "mu_c": 16.433333333333334,
+    "lead": 0,
+    "sigma_c": 0.49924777352147637,
+    "intraday": true,
+    "obs_max_c": 16.0
+   }
+  },
+  "7469356": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.1985,
+   "weather": 0.25295812043121985,
+   "gemini": null,
+   "final": 0.21385277020813004,
+   "x": null,
+   "wspec": {
+    "city": "madrid",
+    "icao": "LEMD",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 9,
+    "hi": 9,
+    "mu_c": 9.933333333333332,
+    "lead": 0,
+    "sigma_c": 1.0636245638352853,
+    "intraday": true,
+    "obs_max_c": 5.0
+   }
+  },
+  "7469424": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "chengdu",
+    "icao": "ZUUU",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": null,
+    "hi": 16,
+    "mu_c": 20.099999999999998,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 19.0
+   }
+  },
+  "7469425": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "chengdu",
+    "icao": "ZUUU",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 17,
+    "hi": 17,
+    "mu_c": 20.099999999999998,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 19.0
+   }
+  },
+  "7469427": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "chengdu",
+    "icao": "ZUUU",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 18,
+    "hi": 18,
+    "mu_c": 20.099999999999998,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 19.0
+   }
+  },
+  "7469428": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.002,
+   "weather": 0.11506967022170911,
+   "gemini": null,
+   "final": 0.006958451015648775,
+   "x": null,
+   "wspec": {
+    "city": "chengdu",
+    "icao": "ZUUU",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 19,
+    "hi": 19,
+    "mu_c": 20.099999999999998,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 19.0
+   }
+  },
+  "7469429": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.29,
+   "weather": 0.6730749311948954,
+   "gemini": null,
+   "final": 0.3988806782489252,
+   "x": null,
+   "wspec": {
+    "city": "chengdu",
+    "icao": "ZUUU",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 20,
+    "hi": 20,
+    "mu_c": 20.099999999999998,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 19.0
+   }
+  },
+  "7469433": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.025,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.01548184030431815,
+   "x": null,
+   "wspec": {
+    "city": "chengdu",
+    "icao": "ZUUU",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 23,
+    "hi": 23,
+    "mu_c": 20.099999999999998,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 19.0
+   }
+  },
+  "7469434": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.001,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "chengdu",
+    "icao": "ZUUU",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 24,
+    "hi": 24,
+    "mu_c": 20.099999999999998,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 19.0
+   }
+  },
+  "7469435": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0015,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0021534167388035015,
+   "x": null,
+   "wspec": {
+    "city": "chengdu",
+    "icao": "ZUUU",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 25,
+    "hi": 25,
+    "mu_c": 20.099999999999998,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 19.0
+   }
+  },
+  "7469436": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "chengdu",
+    "icao": "ZUUU",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 26,
+    "hi": null,
+    "mu_c": 20.099999999999998,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 19.0
+   }
+  },
+  "7469437": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "shenzhen",
+    "icao": "ZGSZ",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": null,
+    "hi": 21,
+    "mu_c": 26.8,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 27.0
+   }
+  },
+  "7469438": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "shenzhen",
+    "icao": "ZGSZ",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 22,
+    "hi": 22,
+    "mu_c": 26.8,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 27.0
+   }
+  },
+  "7469439": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "shenzhen",
+    "icao": "ZGSZ",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 23,
+    "hi": 23,
+    "mu_c": 26.8,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 27.0
+   }
+  },
+  "7469440": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "shenzhen",
+    "icao": "ZGSZ",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 24,
+    "hi": 24,
+    "mu_c": 26.8,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 27.0
+   }
+  },
+  "7469441": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "shenzhen",
+    "icao": "ZGSZ",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 25,
+    "hi": 25,
+    "mu_c": 26.8,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 27.0
+   }
+  },
+  "7469442": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "shenzhen",
+    "icao": "ZGSZ",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 26,
+    "hi": 26,
+    "mu_c": 26.8,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 27.0
+   }
+  },
+  "7469443": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.78,
+   "weather": 0.9192433407662287,
+   "gemini": null,
+   "final": 0.8341873659667605,
+   "x": null,
+   "wspec": {
+    "city": "shenzhen",
+    "icao": "ZGSZ",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 27,
+    "hi": 27,
+    "mu_c": 26.8,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 27.0
+   }
+  },
+  "7469445": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.009,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.007546963341276885,
+   "x": null,
+   "wspec": {
+    "city": "shenzhen",
+    "icao": "ZGSZ",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 29,
+    "hi": 29,
+    "mu_c": 26.8,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 27.0
+   }
+  },
+  "7469446": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "shenzhen",
+    "icao": "ZGSZ",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 30,
+    "hi": 30,
+    "mu_c": 26.8,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 27.0
+   }
+  },
+  "7469447": {
+   "ts": 1796191249.106113,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "shenzhen",
+    "icao": "ZGSZ",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 31,
+    "hi": null,
+    "mu_c": 26.8,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 27.0
+   }
   }
  },
  "cooldown": {
@@ -28457,6 +28898,12 @@
   {
    "date": "2026-12-02",
    "equity": 991.9,
+   "cash": 909.62,
+   "open": 8
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 990.96,
    "cash": 909.62,
    "open": 8
   }
@@ -28721,7 +29168,7 @@
    }
   },
   "2026-12-02": {
-   "equity": 991.9,
+   "equity": 990.96,
    "skill": {
     "stat": null,
     "ml": null,
