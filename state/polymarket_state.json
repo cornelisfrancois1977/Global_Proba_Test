@@ -89,7 +89,7 @@
    "opened": "2026-12-01",
    "p_final": 0.5554362379975513,
    "edge": 0.10956376200244877,
-   "mark": 0.33499999999999996,
+   "mark": 0.24,
    "why": "Pari coh\u00e9rent : probabilit\u00e9 du mod\u00e8le inf\u00e9rieure au prix du march\u00e9 pour le NO, avec un \u00e9cart justifi\u00e9 par la pr\u00e9vision et l'horizon proche.",
    "family": "weather",
    "audit": "APPROVE",
@@ -108,7 +108,7 @@
    "opened": "2026-12-01",
    "p_final": 0.5017350018592766,
    "edge": 0.0632649981407234,
-   "mark": 0.43500000000000005,
+   "mark": 0.35,
    "why": "Paris in\u00e9coh\u00e9rence mineure, mais mod\u00e8le coh\u00e9rent avec pr\u00e9vision m\u00e9t\u00e9o (-0.5\u00b0C) et march\u00e9. L'edge et la taille du pari sont acceptables pour ce test papier.",
    "family": "weather",
    "audit": "APPROVE",
@@ -25471,6 +25471,12 @@
    "equity": 998.36,
    "cash": 932.8,
    "open": 6
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 993.3,
+   "cash": 932.8,
+   "open": 6
   }
  ],
  "eval": {
@@ -25489,7 +25495,7 @@
   "ml": "logit",
   "n_rows": 641,
   "n_markets": 250,
-  "date": "2026-12-01"
+  "date": "2026-12-02"
  },
  "journal": [
   {
@@ -25659,6 +25665,35 @@
   },
   "2026-12-01": {
    "equity": 998.36,
+   "skill": {
+    "stat": null,
+    "ml": null,
+    "weather": null,
+    "crypto": null,
+    "equity": null,
+    "gemini": null,
+    "final": null
+   },
+   "n": {
+    "stat": 0,
+    "ml": 0,
+    "weather": 0,
+    "crypto": 0,
+    "equity": 0,
+    "gemini": 0,
+    "final": 0
+   },
+   "w": {
+    "stat": 0.0,
+    "ml": 0.477,
+    "gemini": 0.0,
+    "weather": 0.3,
+    "crypto": 0.15,
+    "equity": 0.15
+   }
+  },
+  "2026-12-02": {
+   "equity": 993.3,
    "skill": {
     "stat": null,
     "ml": null,
