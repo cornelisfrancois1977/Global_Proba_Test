@@ -146,7 +146,7 @@
    "opened": "2026-12-02",
    "p_final": 0.9164350561908918,
    "edge": 0.10143505619089177,
-   "mark": 0.991,
+   "mark": 0.999,
    "why": "Donn\u00e9es coh\u00e9rentes : l'observation intraday enregistre d\u00e9j\u00e0 27\u00b0C au 2 d\u00e9cembre 2026, confirmant le pronostic YES de l'observatoire de Hong Kong.",
    "family": "weather",
    "audit": "APPROVE",
@@ -222,7 +222,7 @@
    "opened": "2026-12-02",
    "p_final": 0.10531384114828,
    "edge": 0.07968615885171992,
-   "mark": 0.992,
+   "mark": 0.998,
    "why": "Pari coh\u00e9rent : la date cible est pass\u00e9e (2026-12-02), l'observation journali\u00e8re d\u00e9passe la bande (21.1C = 70F, mais la station enregistre d'autres valeurs), mod\u00e8le et liquidit\u00e9 align\u00e9s.",
    "family": "weather",
    "audit": "APPROVE",
@@ -36791,6 +36791,48 @@
     "intraday": true,
     "obs_max_c": 12.0
    }
+  },
+  "7472823": {
+   "ts": 1796256056.306288,
+   "p_mkt": 0.997,
+   "weather": 0.995,
+   "gemini": null,
+   "final": 0.9965027968048537,
+   "x": null,
+   "wspec": {
+    "city": "mexico city",
+    "icao": "MMMX",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 23,
+    "hi": 23,
+    "mu_c": 22.833333333333332,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 23.0
+   }
+  },
+  "7472824": {
+   "ts": 1796256056.306288,
+   "p_mkt": 0.003,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0034972031951462186,
+   "x": null,
+   "wspec": {
+    "city": "mexico city",
+    "icao": "MMMX",
+    "unit": "C",
+    "date": "2026-12-02",
+    "lo": 24,
+    "hi": 24,
+    "mu_c": 22.833333333333332,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 23.0
+   }
   }
  },
  "cooldown": {
@@ -36970,6 +37012,12 @@
    "equity": 1001.53,
    "cash": 875.75,
    "open": 12
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 1001.69,
+   "cash": 875.75,
+   "open": 12
   }
  ],
  "eval": {
@@ -36988,7 +37036,7 @@
   "ml": "logit",
   "n_rows": 641,
   "n_markets": 250,
-  "date": "2026-12-02"
+  "date": "2026-12-03"
  },
  "journal": [
   {
@@ -37379,6 +37427,35 @@
   },
   "2026-12-02": {
    "equity": 1001.53,
+   "skill": {
+    "stat": null,
+    "ml": null,
+    "weather": null,
+    "crypto": null,
+    "equity": null,
+    "gemini": null,
+    "final": null
+   },
+   "n": {
+    "stat": 0,
+    "ml": 0,
+    "weather": 0,
+    "crypto": 0,
+    "equity": 0,
+    "gemini": 0,
+    "final": 0
+   },
+   "w": {
+    "stat": 0.0,
+    "ml": 0.477,
+    "gemini": 0.0,
+    "weather": 0.3,
+    "crypto": 0.15,
+    "equity": 0.15
+   }
+  },
+  "2026-12-03": {
+   "equity": 1001.69,
    "skill": {
     "stat": null,
     "ml": null,
