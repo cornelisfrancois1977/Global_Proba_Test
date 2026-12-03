@@ -43667,6 +43667,219 @@
     "vol_ann": 0.916,
     "iv_ann": 0.782
    }
+  },
+  "7495229": {
+   "ts": 1796295652.269803,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 16,
+    "hi": 16,
+    "mu_c": 16.9,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 17.0
+   }
+  },
+  "7537865": {
+   "ts": 1796295652.269803,
+   "p_mkt": 0.15,
+   "crypto": 0.15457429065768985,
+   "gemini": null,
+   "final": 0.15067896706083886,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "between",
+    "lo": 52000.0,
+    "hi": 54000.0,
+    "strike": null,
+    "end_ts": 1796835600.0,
+    "date": "2026-12-09",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 53063.59,
+    "tau_h": 149.96,
+    "vol_ann": 0.866,
+    "iv_ann": 0.72
+   }
+  },
+  "7537873": {
+   "ts": 1796295652.269803,
+   "p_mkt": 0.055,
+   "crypto": 0.040725001646795045,
+   "gemini": null,
+   "final": 0.052591576362679256,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "between",
+    "lo": 60000.0,
+    "hi": 62000.0,
+    "strike": null,
+    "end_ts": 1796835600.0,
+    "date": "2026-12-09",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 53063.59,
+    "tau_h": 149.96,
+    "vol_ann": 0.866,
+    "iv_ann": 0.72
+   }
+  },
+  "7537875": {
+   "ts": 1796295652.269803,
+   "p_mkt": 0.035,
+   "crypto": 0.024675390034733846,
+   "gemini": null,
+   "final": 0.033220360676946364,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "between",
+    "lo": 62000.0,
+    "hi": 64000.0,
+    "strike": null,
+    "end_ts": 1796835600.0,
+    "date": "2026-12-09",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 53063.59,
+    "tau_h": 149.96,
+    "vol_ann": 0.866,
+    "iv_ann": 0.72
+   }
+  },
+  "7537877": {
+   "ts": 1796295652.269803,
+   "p_mkt": 0.023,
+   "crypto": 0.014863773076422726,
+   "gemini": null,
+   "final": 0.021547308524619932,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "between",
+    "lo": 64000.0,
+    "hi": 66000.0,
+    "strike": null,
+    "end_ts": 1796835600.0,
+    "date": "2026-12-09",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 53063.59,
+    "tau_h": 149.96,
+    "vol_ann": 0.866,
+    "iv_ann": 0.72
+   }
+  },
+  "7537879": {
+   "ts": 1796295652.269803,
+   "p_mkt": 0.014,
+   "crypto": 0.009032444354721836,
+   "gemini": null,
+   "final": 0.013111233056576676,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "between",
+    "lo": 66000.0,
+    "hi": 68000.0,
+    "strike": null,
+    "end_ts": 1796835600.0,
+    "date": "2026-12-09",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 53063.59,
+    "tau_h": 149.96,
+    "vol_ann": 0.866,
+    "iv_ann": 0.72
+   }
+  },
+  "7537881": {
+   "ts": 1796295652.269803,
+   "p_mkt": 0.0175,
+   "crypto": 0.016657521400748054,
+   "gemini": null,
+   "final": 0.017371010219699095,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "above",
+    "lo": 68000.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1796835600.0,
+    "date": "2026-12-09",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 53063.59,
+    "tau_h": 149.96,
+    "vol_ann": 0.866,
+    "iv_ann": 0.72
+   }
+  },
+  "7537893": {
+   "ts": 1796295652.269803,
+   "p_mkt": 0.693,
+   "crypto": 0.7063349510514159,
+   "gemini": null,
+   "final": 0.695021685586106,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "above",
+    "lo": 50000.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1796835600.0,
+    "date": "2026-12-09",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 53063.59,
+    "tau_h": 149.96,
+    "vol_ann": 0.866,
+    "iv_ann": 0.72
+   }
+  },
+  "7537908": {
+   "ts": 1796295652.269803,
+   "p_mkt": 0.105,
+   "crypto": 0.10595413032414513,
+   "gemini": null,
+   "final": 0.10514263451796475,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "above",
+    "lo": 60000.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1796835600.0,
+    "date": "2026-12-09",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 53063.59,
+    "tau_h": 149.96,
+    "vol_ann": 0.866,
+    "iv_ann": 0.72
+   }
   }
  },
  "cooldown": {
@@ -43850,6 +44063,12 @@
   {
    "date": "2026-12-03",
    "equity": 1001.69,
+   "cash": 875.75,
+   "open": 12
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 1001.71,
    "cash": 875.75,
    "open": 12
   },
