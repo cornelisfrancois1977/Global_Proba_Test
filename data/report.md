@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-03 00:02 UTC
+## Polymarket paper — 2026-12-03 01:01 UTC
 
-Equity $1,001.69 (départ $1,000, +0.2%) | cash $875.75 | 12 paris ouverts | exposition $124.25
+Equity $1,001.71 (départ $1,000, +0.2%) | cash $875.75 | 12 paris ouverts | exposition $124.25
 Paris clos: 0
 
 **Poids appris:** stat 0%, ml 48%, gemini 0% (le prix garde 52%)
@@ -15,7 +15,7 @@ Paris clos: 0
 | Will the highest temperature in Munich be 0°C on December 2? | NO | $16.99 | 0.59 | $29.01 | 12-02 | Observation maximale actuelle de -3°C contredit le 0°C visé, rendant le pari 'NON' cohérent malgré une liquidité faible. |
 | Will the highest temperature in Munich be 1°C on December 1? | NO | $16.88 | 0.43 | $0.00 | 12-01 | Observation actuelle à 0°C et max prévu à 2.3°C avec un écart-type de 1.01. La probabilité de rester exactement à 1°C est faible, le pari NO est cohérent. |
 | Will the highest temperature in London be 14°C on December 2? | NO | $13.38 | 0.33 | $0.00 | 12-02 | Pari cohérent : probabilité du modèle inférieure au prix du marché pour le NO, avec un écart justifié par la prévision et l'horizon proche. |
-| Will the highest temperature in Dallas be between 74-75°F on December 2? | NO | $13.11 | 0.82 | $16.05 | 12-02 | Pari cohérent : la date cible est passée (2026-12-02), l'observation journalière dépasse la bande (21.1C = 70F, mais la station enregistre d'autres valeurs), modèle et liquidité alignés. |
+| Will the highest temperature in Dallas be between 74-75°F on December 2? | NO | $13.11 | 0.82 | $16.07 | 12-02 | Pari cohérent : la date cible est passée (2026-12-02), l'observation journalière dépasse la bande (21.1C = 70F, mais la station enregistre d'autres valeurs), modèle et liquidité alignés. |
 | Will the highest temperature in London be 14°C on December 1? | NO | $10.79 | 0.29 | $33.32 | 12-01 | La température maximale observée est de 12°C avec peu de marge, rendant le pari 'NO' cohérent face au marché. |
 | Will Ethereum dip to $1,600 in November? | YES | $9.90 | 0.49 | $6.40 | 12-01 | (audit Gemini indisponible - mise réduite 50%) |
 | Will Bitcoin reach $62,500 in November? | YES | $9.76 | 0.24 | $5.98 | 12-01 | Pari cohérent. Volatilité et spot coohérents avec le strike, liquidité suffisante et edge plausible pour un marché touch-up à court terme. |

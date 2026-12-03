@@ -222,7 +222,7 @@
    "opened": "2026-12-02",
    "p_final": 0.10531384114828,
    "edge": 0.07968615885171992,
-   "mark": 0.998,
+   "mark": 0.999,
    "why": "Pari coh\u00e9rent : la date cible est pass\u00e9e (2026-12-02), l'observation journali\u00e8re d\u00e9passe la bande (21.1C = 70F, mais la station enregistre d'autres valeurs), mod\u00e8le et liquidit\u00e9 align\u00e9s.",
    "family": "weather",
    "audit": "APPROVE",
@@ -36833,6 +36833,468 @@
     "intraday": true,
     "obs_max_c": 23.0
    }
+  },
+  "7494863": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.001,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": null,
+    "hi": -3,
+    "mu_c": 1.4333333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": true,
+    "obs_max_c": -7.0
+   }
+  },
+  "7494864": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0005,
+   "weather": 0.006730632478865128,
+   "gemini": null,
+   "final": 0.001773494744835713,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": -2,
+    "hi": -2,
+    "mu_c": 1.4333333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": true,
+    "obs_max_c": -7.0
+   }
+  },
+  "7494865": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0035,
+   "weather": 0.04632398239126845,
+   "gemini": null,
+   "final": 0.007664670340389294,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": -1,
+    "hi": -1,
+    "mu_c": 1.4333333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": true,
+    "obs_max_c": -7.0
+   }
+  },
+  "7494866": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.025,
+   "weather": 0.16477226184524263,
+   "gemini": null,
+   "final": 0.04515555249360849,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 0,
+    "hi": 0,
+    "mu_c": 1.4333333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": true,
+    "obs_max_c": -7.0
+   }
+  },
+  "7494867": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.22,
+   "weather": 0.3038020489804033,
+   "gemini": null,
+   "final": 0.24328671766758436,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 1,
+    "hi": 1,
+    "mu_c": 1.4333333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": true,
+    "obs_max_c": -7.0
+   }
+  },
+  "7494868": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.54,
+   "weather": 0.29081653691277654,
+   "gemini": null,
+   "final": 0.4612810146308569,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 2,
+    "hi": 2,
+    "mu_c": 1.4333333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": true,
+    "obs_max_c": -7.0
+   }
+  },
+  "7494869": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.215,
+   "weather": 0.1445167633550013,
+   "gemini": null,
+   "final": 0.19154329220989103,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 3,
+    "hi": 3,
+    "mu_c": 1.4333333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": true,
+    "obs_max_c": -7.0
+   }
+  },
+  "7494870": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0225,
+   "weather": 0.03721371360619674,
+   "gemini": null,
+   "final": 0.026186282507831584,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 4,
+    "hi": 4,
+    "mu_c": 1.4333333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": true,
+    "obs_max_c": -7.0
+   }
+  },
+  "7494871": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0025,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0030783929728872656,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 5,
+    "hi": 5,
+    "mu_c": 1.4333333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": true,
+    "obs_max_c": -7.0
+   }
+  },
+  "7494872": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 6,
+    "hi": 6,
+    "mu_c": 1.4333333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": true,
+    "obs_max_c": -7.0
+   }
+  },
+  "7494873": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 7,
+    "hi": null,
+    "mu_c": 1.4333333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": true,
+    "obs_max_c": -7.0
+   }
+  },
+  "7495139": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "london",
+    "icao": "EGLC",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": null,
+    "hi": 5,
+    "mu_c": 10.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7495140": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "london",
+    "icao": "EGLC",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 6,
+    "hi": 6,
+    "mu_c": 10.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7495141": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "london",
+    "icao": "EGLC",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 7,
+    "hi": 7,
+    "mu_c": 10.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7495142": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0005,
+   "weather": 0.02466038305795587,
+   "gemini": null,
+   "final": 0.0026303497114975576,
+   "x": null,
+   "wspec": {
+    "city": "london",
+    "icao": "EGLC",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 8,
+    "hi": 8,
+    "mu_c": 10.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7495143": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0125,
+   "weather": 0.11169010115661188,
+   "gemini": null,
+   "final": 0.02458584529014773,
+   "x": null,
+   "wspec": {
+    "city": "london",
+    "icao": "EGLC",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 9,
+    "hi": 9,
+    "mu_c": 10.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7495144": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.135,
+   "weather": 0.26196342686745433,
+   "gemini": null,
+   "final": 0.16645608692528163,
+   "x": null,
+   "wspec": {
+    "city": "london",
+    "icao": "EGLC",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 10,
+    "hi": 10,
+    "mu_c": 10.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7495145": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.7,
+   "weather": 0.31887186208321794,
+   "gemini": null,
+   "final": 0.5903518677769172,
+   "x": null,
+   "wspec": {
+    "city": "london",
+    "icao": "EGLC",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 11,
+    "hi": 11,
+    "mu_c": 10.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7495146": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.165,
+   "weather": 0.20154426005488812,
+   "gemini": null,
+   "final": 0.1753693115520314,
+   "x": null,
+   "wspec": {
+    "city": "london",
+    "icao": "EGLC",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 12,
+    "hi": 12,
+    "mu_c": 10.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7495147": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0135,
+   "weather": 0.06606573088977263,
+   "gemini": null,
+   "final": 0.021910004744578396,
+   "x": null,
+   "wspec": {
+    "city": "london",
+    "icao": "EGLC",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 13,
+    "hi": 13,
+    "mu_c": 10.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7495148": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0005,
+   "weather": 0.011200993990752028,
+   "gemini": null,
+   "final": 0.0020684711368821034,
+   "x": null,
+   "wspec": {
+    "city": "london",
+    "icao": "EGLC",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 14,
+    "hi": 14,
+    "mu_c": 10.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7495149": {
+   "ts": 1796259657.308865,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.001621598792473166,
+   "x": null,
+   "wspec": {
+    "city": "london",
+    "icao": "EGLC",
+    "unit": "C",
+    "date": "2026-12-03",
+    "lo": 15,
+    "hi": null,
+    "mu_c": 10.799999999999999,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
   }
  },
  "cooldown": {
@@ -37016,6 +37478,12 @@
   {
    "date": "2026-12-03",
    "equity": 1001.69,
+   "cash": 875.75,
+   "open": 12
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 1001.71,
    "cash": 875.75,
    "open": 12
   }
@@ -37455,7 +37923,7 @@
    }
   },
   "2026-12-03": {
-   "equity": 1001.69,
+   "equity": 1001.71,
    "skill": {
     "stat": null,
     "ml": null,
