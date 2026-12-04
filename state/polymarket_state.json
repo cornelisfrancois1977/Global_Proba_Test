@@ -55910,6 +55910,114 @@
     "vol_ann": 0.822,
     "iv_ann": 0.778
    }
+  },
+  "7525998": {
+   "ts": 1796392852.781953,
+   "p_mkt": 0.974,
+   "weather": 0.15963137937867317,
+   "gemini": null,
+   "final": 0.884732347566732,
+   "x": null,
+   "wspec": {
+    "city": "moscow",
+    "icao": "UUWW",
+    "unit": "C",
+    "date": "2026-12-04",
+    "lo": -4,
+    "hi": -4,
+    "mu_c": -2.533333333333333,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7526052": {
+   "ts": 1796392852.781953,
+   "p_mkt": 0.985,
+   "weather": 0.3156384454815315,
+   "gemini": null,
+   "final": 0.9368521879242524,
+   "x": null,
+   "wspec": {
+    "city": "amsterdam",
+    "icao": "EHAM",
+    "unit": "C",
+    "date": "2026-12-04",
+    "lo": 8,
+    "hi": 8,
+    "mu_c": 8.266666666666666,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7526053": {
+   "ts": 1796392852.781953,
+   "p_mkt": 0.0125,
+   "weather": 0.27088676027406444,
+   "gemini": null,
+   "final": 0.033710570563408836,
+   "x": null,
+   "wspec": {
+    "city": "amsterdam",
+    "icao": "EHAM",
+    "unit": "C",
+    "date": "2026-12-04",
+    "lo": 9,
+    "hi": 9,
+    "mu_c": 8.266666666666666,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7526117": {
+   "ts": 1796392852.781953,
+   "p_mkt": 0.005,
+   "weather": 0.26648479024828864,
+   "gemini": null,
+   "final": 0.017826659897420452,
+   "x": null,
+   "wspec": {
+    "city": "cape town",
+    "icao": "FACT",
+    "unit": "C",
+    "date": "2026-12-04",
+    "lo": 21,
+    "hi": 21,
+    "mu_c": 21.766666666666666,
+    "lead": 0,
+    "sigma_c": 1.2,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7561353": {
+   "ts": 1796392852.781953,
+   "p_mkt": 0.115,
+   "crypto": 0.11549718288603683,
+   "gemini": null,
+   "final": 0.1150744585438641,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "between",
+    "lo": 54000.0,
+    "hi": 56000.0,
+    "strike": null,
+    "end_ts": 1796922000.0,
+    "date": "2026-12-10",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 51975.71,
+    "tau_h": 146.96,
+    "vol_ann": 0.879,
+    "iv_ann": 0.769
+   }
   }
  },
  "cooldown": {
@@ -56230,6 +56338,12 @@
   },
   {
    "date": "2026-12-03",
+   "equity": 1001.71,
+   "cash": 875.75,
+   "open": 12
+  },
+  {
+   "date": "2026-12-04",
    "equity": 1001.71,
    "cash": 875.75,
    "open": 12
