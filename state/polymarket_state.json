@@ -61128,6 +61128,52 @@
     "intraday": true,
     "obs_max_c": 9.0
    }
+  },
+  "7574805": {
+   "ts": 1796446843.967568,
+   "p_mkt": 0.045,
+   "equity": 0.995,
+   "gemini": null,
+   "final": 0.14151107474242003,
+   "x": null,
+   "wspec": {
+    "kind": "equity",
+    "asset": "SPX",
+    "atype": "index",
+    "mode": "above",
+    "lo": 755.0,
+    "hi": null,
+    "end_ts": 1796677200.0,
+    "date": "2026-12-07",
+    "src": "s&p",
+    "spot": 7297.07,
+    "n_days": 1.0,
+    "sigma_d": 0.01451,
+    "px_source": "yahoo"
+   }
+  },
+  "7574806": {
+   "ts": 1796446843.967568,
+   "p_mkt": 0.0465,
+   "equity": 0.995,
+   "gemini": null,
+   "final": 0.14509665342884923,
+   "x": null,
+   "wspec": {
+    "kind": "equity",
+    "asset": "SPX",
+    "atype": "index",
+    "mode": "above",
+    "lo": 750.0,
+    "hi": null,
+    "end_ts": 1796677200.0,
+    "date": "2026-12-07",
+    "src": "s&p",
+    "spot": 7297.07,
+    "n_days": 1.0,
+    "sigma_d": 0.01451,
+    "px_source": "yahoo"
+   }
   }
  },
  "cooldown": {
@@ -61604,6 +61650,12 @@
   },
   {
    "date": "2026-12-04",
+   "equity": 1001.71,
+   "cash": 875.75,
+   "open": 12
+  },
+  {
+   "date": "2026-12-05",
    "equity": 1001.71,
    "cash": 875.75,
    "open": 12
