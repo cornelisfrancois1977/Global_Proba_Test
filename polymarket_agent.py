@@ -85,16 +85,17 @@ SLIPPAGE = 0.005               # ajouté au prix d'achat / retiré au prix de ve
 FEE = 0.0                      # frais par part; la plupart des marchés n'en ont pas, à régler si besoin
 
 # Décision et risque
-EDGE_MIN = 0.05                # avantage minimal APRÈS slippage, en probabilité
+EDGE_MIN = 0.03                # avantage minimal APRÈS slippage, en probabilité
 EXIT_MARGIN = 0.03             # vend si la valeur estimée de la position < prix de sortie - marge
 KELLY_FRAC = 0.25
 MAX_POS_FRAC = 0.02            # par pari
 MAX_EVENT_FRAC = 0.05          # par événement (marchés corrélés)
 MAX_TOTAL_FRAC = 0.50          # exposition totale
-MAX_OPEN = int(os.environ.get("MAX_OPEN_BETS", "12"))
-MAX_NEW_PER_CYCLE = int(os.environ.get("MAX_NEW_BETS_PER_CYCLE", "3"))
+MAX_OPEN = int(os.environ.get("MAX_OPEN_BETS", "30"))
+MAX_NEW_PER_CYCLE = int(os.environ.get("MAX_NEW_BETS_PER_CYCLE", "6"))
 MIN_BET = 5.0
 COOLDOWN_DAYS = 7
+
 
 # Apprentissage
 FEATURES = ["logit_p", "chg_1d", "chg_7d", "std_7d", "log_days"]   # uniquement des variables reconstruisibles à l'identique en historique
@@ -107,12 +108,13 @@ W_TOTAL_MAX = 0.70             # le prix du marché garde toujours >= 30% du poi
 EVAL_KEEP = 500
 
 # Gemini
-GEMINI_MODE = os.environ.get("GEMINI_MODE", "shadow")
+GEMINI_MODE = os.environ.get("GEMINI_MODE", "blend")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "auto")
 GEMINI_N, GEMINI_EXPLORE, GEMINI_TTL_DAYS = 12, 4, 3
 GEMINI_AUDIT = os.environ.get("GEMINI_AUDIT", "1") == "1"   # Gemini peut OPPOSER SON VETO à un pari (jamais en ajouter)
-AUDIT_MAX_PER_CYCLE = int(os.environ.get("AUDIT_MAX_PER_CYCLE", "4"))
-AUDIT_FAIL_CLOSED = os.environ.get("AUDIT_FAIL_CLOSED", "1") == "1"   # Gemini configuré mais audit indisponible: PAS de pari
+AUDIT_MAX_PER_CYCLE = int(os.environ.get("AUDIT_MAX_PER_CYCLE", "8"))
+AUDIT_FAIL_CLOSED = os.environ.get("AUDIT_FAIL_CLOSED", "0") == "1"   # Gemini configuré mais audit indisponible: filet à 50% de mise
+
 FAM_ML_ENABLED = os.environ.get("FAM_ML", "1") == "1"                  # ML correcteur des familles météo/crypto/actions
 FAM_ML_FILE = "data/train_fam.csv"
 EMAIL_HOUR_UTC = int(os.environ.get("EMAIL_HOUR_UTC", "23"))     # 23h UTC = 18h EST
@@ -131,17 +133,16 @@ METAR_ENABLED = os.environ.get("METAR", "1") == "1"     # marchés météo du jo
 
 # Crypto (marchés de prix BTC/ETH/SOL/XRP/DOGE) — OPT-IN: CRYPTO=1. Les marchés les plus arbitrés: poids bas au départ.
 CRYPTO_ENABLED = os.environ.get("CRYPTO", "0") == "1"
-CRYPTO_MIN_LIQ = 300.0
-CRYPTO_MAX_SPREAD = 0.06
-CRYPTO_EXPLORE_W = float(os.environ.get("CRYPTO_EXPLORE_W", "0.15"))
+CRYPTO_MIN_LIQ = 150.0
+CRYPTO_MAX_SPREAD = 0.08
+CRYPTO_EXPLORE_W = float(os.environ.get("CRYPTO_EXPLORE_W", "0.30"))
 W_CRYPTO_MAX = 0.50
 
 # Actions / indices (clôtures à une date) — OPT-IN: EQUITY=1 (matières premières: en plus EQUITY_COMMODITIES=1, approximatif)
 EQUITY_ENABLED = os.environ.get("EQUITY", "0") == "1"
-EQUITY_MIN_LIQ = 300.0
-EQUITY_MAX_SPREAD = 0.06
-EQUITY_EXPLORE_W = float(os.environ.get("EQUITY_EXPLORE_W", "0.15"))
-W_EQUITY_MAX = 0.50
+EQUITY_MIN_LIQ = 100.0
+EQUITY_MAX_SPREAD = 0.10
+EQUITY_EXPLORE_W = float(os.environ.get("EQUITY_EXPLORE_W", "0.30"))
 
 
 # ==========================================
@@ -287,16 +288,24 @@ def fetch_open_markets(n=SCAN_MAX):
 def fetch_markets_by_ids(ids):
     out = {}
     ids = list(ids)
-    for i in range(0, len(ids), 40):
+    if not ids:
+        return out
+
+    def _one(mid):
         try:
-            for m in http_get(f"{GAMMA}/markets", {"id": ids[i:i + 40], "limit": 100}) or []:
-                mk = parse_market(m)
-                if mk:
-                    out[mk["id"]] = mk
-        except Exception as e:
-            print(f"[WARN] Lecture marchés par id échouée ({e})")
-        time.sleep(0.2)
+            m = http_get(f"{GAMMA}/markets/{mid}", retries=1, timeout=10)
+            if isinstance(m, list):
+                m = m[0] if m else None
+            return parse_market(m) if m else None
+        except Exception:
+            return None
+
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for mk in ex.map(_one, ids):
+            if mk:
+                out[mk["id"]] = mk
     return out
+
 
 
 def fetch_history(token, start_ts, end_ts, fidelity=60):
@@ -665,7 +674,9 @@ def source_weights(state, models):
             w["ml"] = base
     if GEMINI_MODE == "blend":
         sk, n = live_skill(state, "gemini")
-        if n >= LIVE_MIN_N and sk is not None and sk > 0:
+        if n < LIVE_MIN_N:
+            w["gemini"] = 0.10
+        elif sk is not None and sk > 0:
             w["gemini"] = W_GEM_MAX * min(1.0, sk / SKILL_FULL)
     tot = sum(w.values())
     if tot > W_TOTAL_MAX:
@@ -738,12 +749,12 @@ def exposure(state, key=None, val=None):
     return sum(p["cost"] for p in state["positions"].values() if key is None or p.get(key) == val)
 
 
-MIN_SIDE_PROB = 0.18           # pas de pari si notre modèle estime < 25% de chance de gagner
+MIN_SIDE_PROB = 0.12           # pas de pari si notre modèle estime < 12% de chance de gagner
 
 def stake_for(state, mk, side_info, equity):
     side, cost, q, edge = side_info
-    # Anti-loterie : évite les cotes extrêmes (< 12 centimes)
-    if q < MIN_SIDE_PROB or cost < 0.12:
+    # Anti-loterie : évite les cotes extrêmes (< 8 centimes)
+    if q < MIN_SIDE_PROB or cost < 0.08:
         return 0.0
 
     f = kelly_fraction(q, cost) * KELLY_FRAC
