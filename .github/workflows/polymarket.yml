@@ -135,8 +135,8 @@ jobs:
           # --- Familles de marchés (à activer/désactiver dans Settings > Variables) ---
           WEATHER: ${{ vars.WEATHER || '1' }}
           METAR: ${{ vars.METAR || '1' }}
-          CRYPTO: ${{ vars.CRYPTO || '0' }}
-          EQUITY: ${{ vars.EQUITY || '0' }}
+          CRYPTO: ${{ vars.CRYPTO || '1' }}
+          EQUITY: ${{ vars.EQUITY || '1' }}
           EQUITY_COMMODITIES: ${{ vars.EQUITY_COMMODITIES || '0' }}
           GENERIC: ${{ vars.GENERIC || '1' }}
           # --- ML correcteur des familles (apprend puis agit si validé hors échantillon) ---
