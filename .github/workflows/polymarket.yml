@@ -64,11 +64,8 @@ jobs:
           freq_hours = float(os.environ["RUN_FREQUENCY_HOURS"])
 
           now = datetime.now(timezone.utc)
-          # Si le cron de :01 est retardé après :30 (ou :31 après :00), on recule de 15 min pour retrouver le créneau prévu
-          # Cela évite de rater une heure pleine à cause des retards de file GitHub
           effective_hour = now.hour
           if freq_hours >= 1.0 and freq_hours.is_integer():
-              # Pour une fréquence en heures entières, on ignore les minutes (ex: 14:35 compte comme 14:00)
               now_total_min = effective_hour * 60
           else:
               current_slot_min = 0 if now.minute < 30 else 30
@@ -83,8 +80,6 @@ jobs:
 
           freq_mins = round(freq_hours * 60)
 
-          # Si fréquence = 1h et cron = 2x/heure (1,31), ne tourner que sur le premier créneau de l heure (:01 -> minute < 30)
-          # SAUF si le cron de :01 a été sauté par GitHub (on ne peut pas le savoir sans état, donc on accepte 1x/heure)
           if mins_since_anchor % freq_mins == 0:
               print(f"GO: {mins_since_anchor} min depuis le départ (Jour {start_day} @ {start_hour}h UTC) correspond à {freq_hours}h.")
               set_output("true")
@@ -153,7 +148,6 @@ jobs:
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
           EMAIL_RECIPIENT: ${{ secrets.EMAIL_RECIPIENT }}
           FORCE_EMAIL: ${{ inputs.force_email && '1' || '0' }}
-
         run: python polymarket_agent.py
 
       - name: Commit de l'état et des données
@@ -179,5 +173,3 @@ jobs:
               sleep 2
             done
           fi
-
-
