@@ -1,26 +1,12 @@
-## Polymarket paper — 2026-12-05 13:02 UTC
+## Polymarket paper — 2026-12-05 13:56 UTC
 
-Equity $1,001.71 (départ $1,000, +0.2%) | cash $875.75 | 12 paris ouverts | exposition $124.25
-Paris clos: 0
+Equity $995.25 (départ $1,000, -0.5%) | cash $995.25 | 0 paris ouverts | exposition $0.00
+Paris clos: 12 | taux de réussite 50% | ROI sur mises -3.8%
 
-**Poids appris:** stat 0%, ml 48%, gemini 0% (le prix garde 52%)
+**Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
 **Skill backtest vs prix (Brier):** {'platt': -0.0129, 'logit': 0.0286, 'hgb': -0.0269} sur 250 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: n=0, trop tôt | ml: n=0, trop tôt | gemini: n=0, trop tôt | weather: n=0, trop tôt | crypto: n=0, trop tôt | equity: n=0, trop tôt | final: n=0, trop tôt | weather_raw: n=0, trop tôt | weather_ml: n=0, trop tôt | crypto_raw: n=0, trop tôt | crypto_ml: n=0, trop tôt | equity_raw: n=0, trop tôt | equity_ml: n=0, trop tôt
-**Météo:** poids 30% | 0 événements résolus (preuve requise: 25)
-**Crypto:** poids 15% | 0 jours d'échéance résolus (preuve requise: 25)
-**Actions/indices:** poids 15% | 0 jours d'échéance résolus (preuve requise: 25)
-
-| Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
-|---|---|---|---|---|---|---|
-| Will the highest temperature in Munich be 0°C on December 2? | NO | $16.99 | 0.59 | $29.01 | 12-02 | Observation maximale actuelle de -3°C contredit le 0°C visé, rendant le pari 'NON' cohérent malgré une liquidité faible. |
-| Will the highest temperature in Munich be 1°C on December 1? | NO | $16.88 | 0.43 | $0.00 | 12-01 | Observation actuelle à 0°C et max prévu à 2.3°C avec un écart-type de 1.01. La probabilité de rester exactement à 1°C est faible, le pari NO est cohérent. |
-| Will the highest temperature in London be 14°C on December 2? | NO | $13.38 | 0.33 | $0.00 | 12-02 | Pari cohérent : probabilité du modèle inférieure au prix du marché pour le NO, avec un écart justifié par la prévision et l'horizon proche. |
-| Will the highest temperature in Dallas be between 74-75°F on December 2? | NO | $13.11 | 0.82 | $16.07 | 12-02 | Pari cohérent : la date cible est passée (2026-12-02), l'observation journalière dépasse la bande (21.1C = 70F, mais la station enregistre d'autres valeurs), modèle et liquidité alignés. |
-| Will the highest temperature in London be 14°C on December 1? | NO | $10.79 | 0.29 | $33.32 | 12-01 | La température maximale observée est de 12°C avec peu de marge, rendant le pari 'NO' cohérent face au marché. |
-| Will Ethereum dip to $1,600 in November? | YES | $9.90 | 0.49 | $6.40 | 12-01 | (audit Gemini indisponible - mise réduite 50%) |
-| Will Bitcoin reach $62,500 in November? | YES | $9.76 | 0.24 | $5.98 | 12-01 | Pari cohérent. Volatilité et spot coohérents avec le strike, liquidité suffisante et edge plausible pour un marché touch-up à court terme. |
-| Will the highest temperature in Milan be 7°C or higher on December 2? | NO | $7.65 | 0.19 | $0.00 | 12-02 | Données cohérentes: la température maximale observée (5°C) et prévue (6.3°C) sous le seuil de 7°C justifient le pari NO malgré une liquidité faible. |
-| Will the highest temperature in Amsterdam be 10°C on December 2? | NO | $7.12 | 0.32 | $20.59 | 12-02 | Données cohérentes. L'observation intrajournalière max de 8ÞgC rend la cible de 10ÞgC peu probable, justifiant la position NO malgré la faible liquidité. |
-| Will the highest temperature in Warsaw be 0°C on December 2? | NO | $6.49 | 0.44 | $0.00 | 12-02 | Paris inécohérence mineure, mais modèle cohérent avec prévision météo (-0.5°C) et marché. L'edge et la taille du pari sont acceptables pour ce test papier. |
-| Will the highest temperature in Hong Kong be 27°C on December 2? | YES | $6.19 | 0.82 | $7.59 | 12-02 | Données cohérentes : l'observation intraday enregistre déjà 27°C au 2 décembre 2026, confirmant le pronostic YES de l'observatoire de Hong Kong. |
-| Will the highest temperature in Cape Town be 24°C on December 2? | NO | $5.99 | 0.85 | $7.00 | 12-02 | Doncéments cohérents : température observée max de 21°C déjà atteinte, rendant le seuil de 24°C trèsimprobable. Pari 'NO' validé avec un edge cohérent et une liquidité suffisante. |
+**Skill LIVE vs prix (résolutions réelles):** stat: n=0, trop tôt | ml: n=0, trop tôt | gemini: n=0, trop tôt | weather: -222.2% (n=500) | crypto: -99.7% (n=308) | equity: +4.6% (n=8) | final: -12.5% (n=500) | weather_raw: n=0, trop tôt | weather_ml: n=0, trop tôt | crypto_raw: n=0, trop tôt | crypto_ml: n=0, trop tôt | equity_raw: n=0, trop tôt | equity_ml: n=0, trop tôt
+**Météo:** poids 0% | 195 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.2/x0.83, ZSQD -0.0/x0.95, EHAM -0.0/x0.83, EFHK +0.1/x0.84, KDAL +0.1/x0.96, RJTT +0.2/x0.86, EPWA +0.2/x0.84, WSSS +0.5/x1.00, WMKK +0.2/x0.91, NZWN +0.8/x1.10, VILK -0.1/x0.82, LTAC +0.1/x0.86, MPMG +0.2/x0.93, KORD +0.1/x0.97, LLBG +0.2/x0.86, RCSS +0.5/x1.01, KSFO +0.0/x0.86, KHOU +0.4/x1.08, ZGSZ +0.2/x0.91, ZSPD +0.2/x0.99, KAUS +0.2/x0.89, KMIA +0.5/x0.97, KDEN +0.0/x1.02, EGLC +0.1/x0.81, OEJN +0.3/x0.88, ZUUU -0.0/x1.14, ZUCK +0.0/x0.96, SAEZ +0.2/x0.98, ZGGG +0.2/x1.07, ZHHH -0.1/x1.10, RKPK +0.3/x0.92, VHHH +0.2/x0.93, KSEA +0.2/x0.87, LFPB +0.2/x1.08, OPKC +0.2/x0.90, SBGR +0.0/x0.84, RKSI +0.2/x0.90, ZBAA +0.5/x0.96, EDDM -0.6/x0.94, LTFM -0.1/x0.88, CYYZ +0.2/x0.91, KLGA +0.2/x0.88, UUWW -0.1/x0.93, FACT +0.1/x0.85, MMMX +0.1/x0.86, LIMC +0.3/x0.93, KATL +0.1/x0.92, LEMD -0.3/x0.93, RPLL +0.2/x1.02
+**ML familles (apprend puis agit si validé hors échantillon):** weather: ombre (2179 marchés, 7 dates) | crypto: ombre (308 marchés, 6 dates) | equity: ombre (8 marchés, 1 dates)
+**Crypto:** poids 30% | 6 jours d'échéance résolus (preuve requise: 25)
+**Actions/indices:** poids 30% | 1 jours d'échéance résolus (preuve requise: 25)
