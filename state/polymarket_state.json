@@ -66811,6 +66811,72 @@
     "vol_ann": 1.159,
     "iv_ann": 1.075
    }
+  },
+  "7552782": {
+   "ts": 1796475647.447343,
+   "p_mkt": 0.95,
+   "weather": 0.3445782583896757,
+   "gemini": null,
+   "final": 0.8662521801402325,
+   "x": null,
+   "wspec": {
+    "city": "amsterdam",
+    "icao": "EHAM",
+    "unit": "C",
+    "date": "2026-12-05",
+    "lo": 7,
+    "hi": 7,
+    "mu_c": 7.7,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 7.0
+   }
+  },
+  "7552783": {
+   "ts": 1796475647.447343,
+   "p_mkt": 0.045,
+   "weather": 0.6006224499107662,
+   "gemini": null,
+   "final": 0.11752116106943572,
+   "x": null,
+   "wspec": {
+    "city": "amsterdam",
+    "icao": "EHAM",
+    "unit": "C",
+    "date": "2026-12-05",
+    "lo": 8,
+    "hi": 8,
+    "mu_c": 7.7,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 7.0
+   }
+  },
+  "7580405": {
+   "ts": 1796475647.447343,
+   "p_mkt": 0.075,
+   "crypto": 0.031205494034486247,
+   "gemini": null,
+   "final": 0.0659410412379069,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "between",
+    "lo": 50000.0,
+    "hi": 52000.0,
+    "strike": null,
+    "end_ts": 1797008400.0,
+    "date": "2026-12-11",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 41391.04,
+    "tau_h": 147.95,
+    "vol_ann": 1.316,
+    "iv_ann": 1.245
+   }
   }
  },
  "cooldown": {
@@ -67287,6 +67353,12 @@
   },
   {
    "date": "2026-12-04",
+   "equity": 1001.71,
+   "cash": 875.75,
+   "open": 12
+  },
+  {
+   "date": "2026-12-05",
    "equity": 1001.71,
    "cash": 875.75,
    "open": 12
