@@ -11002,6 +11002,30 @@
     "vol_ann": 1.26,
     "iv_ann": 1.007
    }
+  },
+  "7580427": {
+   "ts": 1796497245.726417,
+   "p_mkt": 0.095,
+   "crypto": 0.0820786689225137,
+   "gemini": null,
+   "final": 0.09094334453171612,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "ETH",
+    "mode": "between",
+    "lo": 1500.0,
+    "hi": 1600.0,
+    "strike": null,
+    "end_ts": 1797008400.0,
+    "date": "2026-12-11",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 1326.57,
+    "tau_h": 141.98,
+    "vol_ann": 1.31,
+    "iv_ann": 1.094
+   }
   }
  },
  "cooldown": {
@@ -11611,6 +11635,12 @@
    "equity": 997.08,
    "cash": 975.35,
    "open": 1
+  },
+  {
+   "date": "2026-12-05",
+   "equity": 997.12,
+   "cash": 997.12,
+   "open": 0
   },
   {
    "date": "2026-12-05",
