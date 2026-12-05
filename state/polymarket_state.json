@@ -60372,6 +60372,27 @@
     "sigma_d": 0.01451,
     "px_source": "yahoo"
    }
+  },
+  "7529156": {
+   "ts": 1796440636.829507,
+   "p_mkt": 0.1,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.042045470406988354,
+   "x": null,
+   "wspec": {
+    "city": "toronto",
+    "icao": "CYYZ",
+    "unit": "C",
+    "date": "2026-12-04",
+    "lo": 11,
+    "hi": null,
+    "mu_c": 9.733333333333333,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 9.0
+   }
   }
  },
  "cooldown": {
@@ -60848,6 +60869,12 @@
   },
   {
    "date": "2026-12-04",
+   "equity": 1001.71,
+   "cash": 875.75,
+   "open": 12
+  },
+  {
+   "date": "2026-12-05",
    "equity": 1001.71,
    "cash": 875.75,
    "open": 12
