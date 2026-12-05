@@ -1,7 +1,27 @@
 {
- "cash": 995.2469060215427,
+ "cash": 975.3469060215427,
  "bankroll0": 1000.0,
- "positions": {},
+ "positions": {
+  "7425125": {
+   "side": "NO",
+   "shares": 21.772428884026255,
+   "cost": 19.9,
+   "entry_price": 0.914,
+   "q": "Will the price of Ethereum be above $1,400 on December 5?",
+   "event": "1473861",
+   "end_ts": 1796490000.0,
+   "opened": "2026-12-05",
+   "p_final": 0.04607513565896034,
+   "edge": 0.03992486434103959,
+   "mark": 0.914,
+   "why": "Spot \u00e0 1295 USD est inf\u00e9rieur au strike de 1400 USD avec tr\u00e8s peu de temps restant. Pari coh\u00e9rent pour le c\u00f4t\u00e9 NO.",
+   "family": "crypto",
+   "audit": "APPROVE",
+   "srcs": {
+    "crypto": 0.005
+   }
+  }
+ },
  "closed": [
   {
    "id": "7469038",
@@ -243,7 +263,7 @@
    },
    "why": "Donn\u00e9es coh\u00e9rentes. L'observation intrajournali\u00e8re max de 8\u00degC rend la cible de 10\u00degC peu probable, justifiant la position NO malgr\u00e9 la faible liquidit\u00e9.",
    "outcome": "NO",
-   "comment": null
+   "comment": "Bonne calibration m\u00e9t\u00e9o. L'observation intrajournali\u00e8re \u00e0 8\u00b0C rendait la cible irr\u00e9aliste. Le\u00e7on : exploiter rigoureusement les observations en temps r\u00e9el pour affiner les probabilit\u00e9s de temp\u00e9rature."
   },
   {
    "id": "7469565",
@@ -265,7 +285,7 @@
    },
    "why": "Donc\u00e9ments coh\u00e9rents : temp\u00e9rature observ\u00e9e max de 21\u00b0C d\u00e9j\u00e0 atteinte, rendant le seuil de 24\u00b0C tr\u00e8simprobable. Pari 'NO' valid\u00e9 avec un edge coh\u00e9rent et une liquidit\u00e9 suffisante.",
    "outcome": "NO",
-   "comment": null
+   "comment": "Bon trade : excellente calibration initiale et analyse correcte des donn\u00e9es m\u00e9t\u00e9o. La temp\u00e9rature observ\u00e9e (21\u00b0C) validait le 'NO'. Continuer \u00e0 exploiter les \u00e9carts de pr\u00e9vision thermique."
   }
  ],
  "pending_eval": {
@@ -13673,6 +13693,75 @@
     "sigma_d": 0.04079,
     "px_source": "yahoo"
    }
+  },
+  "7552767": {
+   "ts": 1796479248.038219,
+   "p_mkt": 0.02,
+   "weather": 0.00819883606133448,
+   "gemini": null,
+   "final": 0.020000000000000004,
+   "x": null,
+   "wspec": {
+    "city": "busan",
+    "icao": "RKPK",
+    "unit": "C",
+    "date": "2026-12-05",
+    "lo": 16,
+    "hi": 16,
+    "mu_c": 18.866666666666667,
+    "lead": 0,
+    "sigma_c": 1.107637245431946,
+    "intraday": false,
+    "obs_max_c": null
+   }
+  },
+  "7580417": {
+   "ts": 1796479248.038219,
+   "p_mkt": 0.026,
+   "crypto": 0.018968214966277763,
+   "gemini": null,
+   "final": 0.02365890596561414,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "above",
+    "lo": 60000.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1797008400.0,
+    "date": "2026-12-11",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 42403.41,
+    "tau_h": 146.98,
+    "vol_ann": 1.287,
+    "iv_ann": 1.185
+   }
+  },
+  "7580430": {
+   "ts": 1796479248.038219,
+   "p_mkt": 0.245,
+   "crypto": 0.17513569032252574,
+   "gemini": null,
+   "final": 0.2222298161085026,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "above",
+    "lo": 48000.0,
+    "hi": null,
+    "strike": null,
+    "end_ts": 1797008400.0,
+    "date": "2026-12-11",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 42403.41,
+    "tau_h": 146.98,
+    "vol_ann": 1.287,
+    "iv_ann": 1.185
+   }
   }
  },
  "cooldown": {
@@ -14256,6 +14345,12 @@
    "equity": 995.25,
    "cash": 995.25,
    "open": 0
+  },
+  {
+   "date": "2026-12-05",
+   "equity": 995.25,
+   "cash": 975.35,
+   "open": 1
   }
  ],
  "eval": {
@@ -19822,6 +19917,20 @@
    "price": 0.269,
    "edge": 0.0309,
    "comment": "Spot ETH est \u00e0 1297$, tr\u00e8s proche de la borne sup\u00e9rieure (1300$). Avec une volatilit\u00e9 extr\u00eamement forte, la probabilit\u00e9 de sortir de la fourchette est sous-estim\u00e9e par le mod\u00e8le.",
+   "family": "crypto"
+  },
+  {
+   "ts": 1796479287.101347,
+   "kind": "open",
+   "id": "7425125",
+   "q": "Will the price of Ethereum be above $1,400 on December 5?",
+   "side": "NO",
+   "stake": 19.9,
+   "price": 0.914,
+   "p_side": 0.9539,
+   "p_mkt_side": 0.887,
+   "edge": 0.0399,
+   "comment": "Spot \u00e0 1295 USD est inf\u00e9rieur au strike de 1400 USD avec tr\u00e8s peu de temps restant. Pari coh\u00e9rent pour le c\u00f4t\u00e9 NO.",
    "family": "crypto"
   }
  ],

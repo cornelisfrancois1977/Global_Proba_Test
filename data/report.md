@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-05 13:56 UTC
+## Polymarket paper — 2026-12-05 14:01 UTC
 
-Equity $995.25 (départ $1,000, -0.5%) | cash $995.25 | 0 paris ouverts | exposition $0.00
+Equity $995.25 (départ $1,000, -0.5%) | cash $975.35 | 1 paris ouverts | exposition $19.90
 Paris clos: 12 | taux de réussite 50% | ROI sur mises -3.8%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -10,3 +10,7 @@ Paris clos: 12 | taux de réussite 50% | ROI sur mises -3.8%
 **ML familles (apprend puis agit si validé hors échantillon):** weather: ombre (2179 marchés, 7 dates) | crypto: ombre (308 marchés, 6 dates) | equity: ombre (8 marchés, 1 dates)
 **Crypto:** poids 30% | 6 jours d'échéance résolus (preuve requise: 25)
 **Actions/indices:** poids 30% | 1 jours d'échéance résolus (preuve requise: 25)
+
+| Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
+|---|---|---|---|---|---|---|
+| Will the price of Ethereum be above $1,400 on December 5? | NO | $19.90 | 0.91 | $19.90 | 12-05 | Spot à 1295 USD est inférieur au strike de 1400 USD avec très peu de temps restant. Pari cohérent pour le côté NO. |
