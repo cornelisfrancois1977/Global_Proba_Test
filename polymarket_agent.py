@@ -143,6 +143,8 @@ EQUITY_ENABLED = os.environ.get("EQUITY", "0") == "1"
 EQUITY_MIN_LIQ = 100.0
 EQUITY_MAX_SPREAD = 0.10
 EQUITY_EXPLORE_W = float(os.environ.get("EQUITY_EXPLORE_W", "0.30"))
+W_EQUITY_MAX = 0.50
+
 
 
 # ==========================================
