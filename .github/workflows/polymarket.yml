@@ -129,7 +129,7 @@ jobs:
           # --- Gemini (commente et peut OPPOSER SON VETO; sans clé: ancien filet de sécurité, mise réduite) ---
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'auto' }}
-          GEMINI_MODE: ${{ vars.GEMINI_MODE || 'shadow' }}
+          GEMINI_MODE: ${{ vars.GEMINI_MODE || 'blend' }}
           GEMINI_AUDIT: ${{ vars.GEMINI_AUDIT || '1' }}
           AUDIT_FAIL_CLOSED: ${{ vars.AUDIT_FAIL_CLOSED || '1' }}
           # --- Familles de marchés (à activer/désactiver dans Settings > Variables) ---
