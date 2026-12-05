@@ -60097,6 +60097,48 @@
     "intraday": true,
     "obs_max_c": 33.0
    }
+  },
+  "7529183": {
+   "ts": 1796432450.421403,
+   "p_mkt": 0.9965,
+   "weather": 0.995,
+   "gemini": null,
+   "final": 0.9961045063492029,
+   "x": null,
+   "wspec": {
+    "city": "los angeles",
+    "icao": "KLAX",
+    "unit": "F",
+    "date": "2026-12-04",
+    "lo": 64,
+    "hi": 65,
+    "mu_c": 18.166666666666668,
+    "lead": 0,
+    "sigma_c": 0.43256127994811094,
+    "intraday": true,
+    "obs_max_c": 18.3
+   }
+  },
+  "7529184": {
+   "ts": 1796432450.421403,
+   "p_mkt": 0.0015,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0021534167388035015,
+   "x": null,
+   "wspec": {
+    "city": "los angeles",
+    "icao": "KLAX",
+    "unit": "F",
+    "date": "2026-12-04",
+    "lo": 66,
+    "hi": 67,
+    "mu_c": 18.166666666666668,
+    "lead": 0,
+    "sigma_c": 0.43256127941166916,
+    "intraday": true,
+    "obs_max_c": 18.3
+   }
   }
  },
  "cooldown": {
@@ -60573,6 +60615,12 @@
   },
   {
    "date": "2026-12-04",
+   "equity": 1001.71,
+   "cash": 875.75,
+   "open": 12
+  },
+  {
+   "date": "2026-12-05",
    "equity": 1001.71,
    "cash": 875.75,
    "open": 12
