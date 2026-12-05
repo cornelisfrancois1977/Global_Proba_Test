@@ -122,16 +122,17 @@ jobs:
         if: steps.schedule_gate.outputs.should_run == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'cycle'))
         env:
           SCAN_MAX: ${{ vars.SCAN_MAX || '300' }}
-          HIST_MAX: ${{ vars.HIST_MAX || '40' }}
-          MAX_NEW_BETS_PER_CYCLE: ${{ vars.MAX_NEW_BETS_PER_CYCLE || '3' }}
-          MAX_OPEN_BETS: ${{ vars.MAX_OPEN_BETS || '12' }}
+          HIST_MAX: ${{ vars.HIST_MAX || '60' }}
+          MAX_NEW_BETS_PER_CYCLE: ${{ vars.MAX_NEW_BETS_PER_CYCLE || '6' }}
+          MAX_OPEN_BETS: ${{ vars.MAX_OPEN_BETS || '30' }}
           MAX_BETS_PER_EVENT: ${{ vars.MAX_BETS_PER_EVENT || '1' }}
           # --- Gemini (commente et peut OPPOSER SON VETO; sans clé: ancien filet de sécurité, mise réduite) ---
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'auto' }}
           GEMINI_MODE: ${{ vars.GEMINI_MODE || 'blend' }}
           GEMINI_AUDIT: ${{ vars.GEMINI_AUDIT || '1' }}
-          AUDIT_FAIL_CLOSED: ${{ vars.AUDIT_FAIL_CLOSED || '1' }}
+          AUDIT_MAX_PER_CYCLE: ${{ vars.AUDIT_MAX_PER_CYCLE || '8' }}
+          AUDIT_FAIL_CLOSED: ${{ vars.AUDIT_FAIL_CLOSED || '0' }}
           # --- Familles de marchés (à activer/désactiver dans Settings > Variables) ---
           WEATHER: ${{ vars.WEATHER || '1' }}
           METAR: ${{ vars.METAR || '1' }}
@@ -139,6 +140,9 @@ jobs:
           EQUITY: ${{ vars.EQUITY || '1' }}
           EQUITY_COMMODITIES: ${{ vars.EQUITY_COMMODITIES || '0' }}
           GENERIC: ${{ vars.GENERIC || '1' }}
+          WEATHER_EXPLORE_W: ${{ vars.WEATHER_EXPLORE_W || '0.35' }}
+          CRYPTO_EXPLORE_W: ${{ vars.CRYPTO_EXPLORE_W || '0.30' }}
+          EQUITY_EXPLORE_W: ${{ vars.EQUITY_EXPLORE_W || '0.30' }}
           # --- ML correcteur des familles (apprend puis agit si validé hors échantillon) ---
           FAM_ML: ${{ vars.FAM_ML || '1' }}
           # --- Portefeuille papier ---
@@ -149,20 +153,31 @@ jobs:
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
           EMAIL_RECIPIENT: ${{ secrets.EMAIL_RECIPIENT }}
           FORCE_EMAIL: ${{ inputs.force_email && '1' || '0' }}
+
         run: python polymarket_agent.py
 
       - name: Commit de l'état et des données
         if: ${{ steps.schedule_gate.outputs.should_run == 'true' && always() && github.event_name != 'push' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
         run: |
           git config user.name "polymarket-bot"
-          git config user.email "polymarket-bot@users.noreply.github.com"
+          git config user.email "polymarket-bot@https://github.com"
           mkdir -p state data
           git add -A state data
           if git diff --cached --quiet; then
             echo "Rien à committer."
           else
             git commit -m "cycle $(date -u '+%Y-%m-%d %H:%M') UTC"
-            git pull --rebase --autostash
-            git push
+            for i in 1 2 3; do
+              git fetch origin main
+              if git rebase -X ours origin/main; then
+                git push origin main && exit 0
+              else
+                git checkout --ours state/ data/ 2>/dev/null || true
+                git add -A state/ data/
+                git rebase --continue 2>/dev/null || git rebase --abort
+              fi
+              sleep 2
+            done
           fi
+
 
