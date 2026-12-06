@@ -1,13 +1,13 @@
-## Polymarket paper — 2026-12-06 08:01 UTC
+## Polymarket paper — 2026-12-06 09:01 UTC
 
-Equity $991.91 (départ $1,000, -0.8%) | cash $962.28 | 16 paris ouverts | exposition $34.84
+Equity $988.92 (départ $1,000, -1.1%) | cash $962.28 | 16 paris ouverts | exposition $34.84
 Paris clos: 13 | taux de réussite 54% | ROI sur mises -2.0%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
 **Skill backtest vs prix (Brier):** {'platt': -0.0129, 'logit': 0.0286, 'hgb': -0.0269} sur 250 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: n=0, trop tôt | ml: n=0, trop tôt | gemini: n=0, trop tôt | weather: -60.6% (n=500) | crypto: -65.8% (n=352) | equity: +4.6% (n=8) | final: -0.3% (n=500) | weather_raw: n=0, trop tôt | weather_ml: n=0, trop tôt | crypto_raw: n=0, trop tôt | crypto_ml: n=0, trop tôt | equity_raw: n=0, trop tôt | equity_ml: n=0, trop tôt
-**Météo:** poids 0% | 234 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.2/x0.83, ZSQD -0.0/x0.95, EHAM -0.1/x0.81, EFHK +0.2/x0.81, KDAL +0.2/x0.99, RJTT +0.1/x0.86, EPWA +0.3/x0.83, WSSS +0.5/x0.96, WMKK +0.2/x0.88, NZWN +0.8/x1.10, VILK -0.1/x0.79, LTAC +0.2/x0.95, MPMG +0.2/x0.89, KORD +0.2/x0.94, LLBG +0.0/x0.91, RCSS +0.7/x1.00, KSFO +0.0/x0.86, KHOU +0.4/x1.04, ZGSZ +0.1/x0.96, ZSPD +0.4/x1.03, KAUS +0.3/x0.91, KMIA +0.5/x0.93, KDEN +0.0/x1.02, EGLC +0.1/x0.79, OEJN +0.4/x0.86, ZUUU +0.1/x1.12, ZUCK +0.1/x0.95, SAEZ +0.1/x1.00, ZGGG +0.2/x1.07, ZHHH +0.1/x1.20, RKPK -0.1/x1.35, VHHH +0.2/x0.93, KSEA +0.2/x0.87, LFPB +0.2/x1.07, OPKC +0.3/x0.90, SBGR -0.0/x0.82, RKSI +0.2/x0.86, ZBAA +0.5/x0.95, EDDM -0.7/x0.91, LTFM -0.1/x0.85, CYYZ +0.3/x0.87, KLGA +0.2/x0.84, UUWW -0.0/x0.91, FACT +0.1/x0.84, MMMX +0.1/x0.86, LIMC +0.4/x0.90, KATL +0.2/x0.92, LEMD -0.6/x1.21, RPLL +0.2/x1.02
-**ML familles (apprend puis agit si validé hors échantillon):** weather: ombre (2618 marchés, 7 dates) | crypto: ombre (352 marchés, 7 dates) | equity: ombre (8 marchés, 1 dates)
+**Skill LIVE vs prix (résolutions réelles):** stat: n=0, trop tôt | ml: n=0, trop tôt | gemini: n=0, trop tôt | weather: -61.9% (n=500) | crypto: -65.8% (n=352) | equity: +4.6% (n=8) | final: -0.3% (n=500) | weather_raw: n=0, trop tôt | weather_ml: n=0, trop tôt | crypto_raw: n=0, trop tôt | crypto_ml: n=0, trop tôt | equity_raw: n=0, trop tôt | equity_ml: n=0, trop tôt
+**Météo:** poids 0% | 236 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.2/x0.83, ZSQD -0.0/x0.95, EHAM -0.1/x0.81, EFHK +0.2/x0.81, KDAL +0.2/x0.99, RJTT +0.1/x0.86, EPWA +0.3/x0.83, WSSS +0.5/x0.96, WMKK +0.2/x0.88, NZWN +0.8/x1.10, VILK -0.1/x0.79, LTAC +0.2/x0.95, MPMG +0.2/x0.89, KORD +0.2/x0.94, LLBG +0.0/x0.91, RCSS +0.7/x1.00, KSFO +0.0/x0.86, KHOU +0.4/x1.04, ZGSZ +0.1/x0.96, ZSPD +0.4/x1.03, KAUS +0.3/x0.91, KMIA +0.5/x0.93, KDEN -0.1/x1.04, EGLC +0.1/x0.79, OEJN +0.4/x0.86, ZUUU +0.1/x1.12, ZUCK +0.1/x0.95, SAEZ +0.1/x1.00, ZGGG +0.2/x1.07, ZHHH +0.1/x1.20, RKPK -0.1/x1.35, VHHH +0.2/x0.93, KSEA +0.2/x0.87, LFPB +0.2/x1.07, OPKC +0.3/x0.90, SBGR -0.0/x0.82, RKSI +0.2/x0.86, ZBAA +0.5/x0.95, EDDM -0.7/x0.91, LTFM -0.1/x0.85, CYYZ +0.3/x0.87, KLGA +0.2/x0.84, UUWW -0.0/x0.91, FACT +0.1/x0.84, MMMX +0.0/x0.82, LIMC +0.4/x0.90, KATL +0.2/x0.92, LEMD -0.6/x1.21, RPLL +0.2/x1.02
+**ML familles (apprend puis agit si validé hors échantillon):** weather: ombre (2630 marchés, 7 dates) | crypto: ombre (352 marchés, 7 dates) | equity: ombre (8 marchés, 1 dates)
 **Crypto:** poids 0% | 7 jours d'échéance résolus (preuve requise: 25)
 **Actions/indices:** poids 30% | 1 jours d'échéance résolus (preuve requise: 25)
 
@@ -41,17 +41,17 @@ Exploration ouverte: 16 paris, $34.84 exposés
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
 | Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $3.83 | 12-07 | exploration equity edge +0.192 |
-| Will the price of Bitcoin be above $48,000 on December 7? | NO | $1.99 | 0.88 | $2.00 | 12-07 | exploration crypto edge +0.047 |
+| Will the price of Bitcoin be above $48,000 on December 7? | NO | $1.99 | 0.88 | $2.03 | 12-07 | exploration crypto edge +0.047 |
 | Will the price of Bitcoin be above $48,000 on December 10? | NO | $1.99 | 0.80 | $1.93 | 12-10 | exploration crypto edge +0.042 |
 | Will the price of Ethereum be above $1,200 on December 8? | YES | $1.99 | 0.85 | $2.10 | 12-08 | exploration crypto edge +0.046 |
-| Will the highest temperature in Warsaw be 0°C on December 6? | NO | $1.99 | 0.59 | $0.53 | 12-06 | exploration weather edge +0.122 |
+| Will the highest temperature in Warsaw be 0°C on December 6? | NO | $1.99 | 0.59 | $0.21 | 12-06 | exploration weather edge +0.122 |
 | Will the price of Bitcoin be above $40,000 on December 11? | YES | $1.99 | 0.73 | $1.98 | 12-11 | exploration crypto edge +0.047 |
-| Will the price of Bitcoin be above $50,000 on December 8? | NO | $1.99 | 0.89 | $2.00 | 12-08 | exploration crypto edge +0.045 |
-| Will the price of Ethereum be above $1,400 on December 6? | YES | $1.99 | 0.41 | $2.41 | 12-06 | exploration crypto edge +0.045 |
-| Will the highest temperature in London be 9°C on December 6? | NO | $1.99 | 0.48 | $1.44 | 12-06 | exploration weather edge +0.220 |
+| Will the price of Bitcoin be above $50,000 on December 8? | NO | $1.99 | 0.89 | $2.02 | 12-08 | exploration crypto edge +0.045 |
+| Will the price of Ethereum be above $1,400 on December 6? | YES | $1.99 | 0.41 | $2.27 | 12-06 | exploration crypto edge +0.045 |
+| Will the highest temperature in London be 9°C on December 6? | NO | $1.99 | 0.48 | $1.40 | 12-06 | exploration weather edge +0.220 |
 | Will the highest temperature in Paris be 6°C on December 6? | YES | $1.99 | 0.12 | $1.73 | 12-06 | exploration weather edge +0.187 |
-| Will the highest temperature in Seoul (Incheon) be 13°C on December 6? | YES | $1.99 | 0.24 | $0.34 | 12-06 | exploration weather edge +0.085 |
-| Will the highest temperature in Munich be -3°C on December 6? | NO | $1.99 | 0.84 | $1.91 | 12-06 | exploration weather edge +0.150 |
-| Will the highest temperature in Lucknow be 25°C on December 6? | NO | $1.99 | 0.82 | $2.42 | 12-06 | exploration weather edge +0.097 |
-| Will the highest temperature in Tel Aviv be 17°C on December 6? | YES | $1.99 | 0.12 | $1.38 | 12-06 | exploration weather edge +0.063 |
-| Will the highest temperature in Ankara be 2°C on December 6? | NO | $1.99 | 0.39 | $1.65 | 12-06 | exploration weather edge +0.062 |
+| Will the highest temperature in Seoul (Incheon) be 13°C on December 6? | YES | $1.99 | 0.24 | $0.19 | 12-06 | exploration weather edge +0.085 |
+| Will the highest temperature in Munich be -3°C on December 6? | NO | $1.99 | 0.84 | $1.70 | 12-06 | exploration weather edge +0.150 |
+| Will the highest temperature in Lucknow be 25°C on December 6? | NO | $1.99 | 0.82 | $2.44 | 12-06 | exploration weather edge +0.097 |
+| Will the highest temperature in Tel Aviv be 17°C on December 6? | YES | $1.99 | 0.12 | $0.33 | 12-06 | exploration weather edge +0.063 |
+| Will the highest temperature in Ankara be 2°C on December 6? | NO | $1.99 | 0.39 | $0.72 | 12-06 | exploration weather edge +0.062 |
