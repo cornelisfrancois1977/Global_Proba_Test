@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-06 02:01 UTC
+## Polymarket paper — 2026-12-06 03:01 UTC
 
-Equity $995.88 (départ $1,000, -0.4%) | cash $986.15 | 4 paris ouverts | exposition $10.97
+Equity $996.10 (départ $1,000, -0.4%) | cash $986.15 | 4 paris ouverts | exposition $10.97
 Paris clos: 13 | taux de réussite 54% | ROI sur mises -2.0%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -40,7 +40,7 @@ Exploration ouverte: 4 paris, $10.97 exposés
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $3.83 | 12-07 | exploration equity edge +0.192 |
-| Will the price of Bitcoin be above $48,000 on December 7? | NO | $1.99 | 0.88 | $1.99 | 12-07 | exploration crypto edge +0.047 |
-| Will the price of Bitcoin be above $48,000 on December 10? | NO | $1.99 | 0.80 | $1.93 | 12-10 | exploration crypto edge +0.042 |
-| Will the price of Ethereum be above $1,200 on December 8? | YES | $1.99 | 0.85 | $1.99 | 12-08 | exploration crypto edge +0.046 |
+| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $4.04 | 12-07 | exploration equity edge +0.192 |
+| Will the price of Bitcoin be above $48,000 on December 7? | NO | $1.99 | 0.88 | $1.97 | 12-07 | exploration crypto edge +0.047 |
+| Will the price of Bitcoin be above $48,000 on December 10? | NO | $1.99 | 0.80 | $1.90 | 12-10 | exploration crypto edge +0.042 |
+| Will the price of Ethereum be above $1,200 on December 8? | YES | $1.99 | 0.85 | $2.03 | 12-08 | exploration crypto edge +0.046 |
