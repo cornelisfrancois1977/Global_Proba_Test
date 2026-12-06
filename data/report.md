@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-06 10:01 UTC
+## Polymarket paper — 2026-12-06 11:01 UTC
 
-Equity $991.06 (départ $1,000, -0.9%) | cash $958.32 | 18 paris ouverts | exposition $38.80
+Equity $989.53 (départ $1,000, -1.0%) | cash $958.32 | 18 paris ouverts | exposition $38.80
 Paris clos: 13 | taux de réussite 54% | ROI sur mises -2.0%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -40,18 +40,18 @@ Exploration ouverte: 18 paris, $38.80 exposés
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $4.04 | 12-07 | exploration equity edge +0.192 |
-| Will the price of Bitcoin be above $48,000 on December 7? | NO | $1.99 | 0.88 | $1.95 | 12-07 | exploration crypto edge +0.047 |
-| Will the price of Bitcoin be above $48,000 on December 10? | NO | $1.99 | 0.80 | $1.78 | 12-10 | exploration crypto edge +0.042 |
-| Will the price of Ethereum be above $1,200 on December 8? | YES | $1.99 | 0.85 | $2.17 | 12-08 | exploration crypto edge +0.046 |
+| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $4.47 | 12-07 | exploration equity edge +0.192 |
+| Will the price of Bitcoin be above $48,000 on December 7? | NO | $1.99 | 0.88 | $1.88 | 12-07 | exploration crypto edge +0.047 |
+| Will the price of Bitcoin be above $48,000 on December 10? | NO | $1.99 | 0.80 | $1.75 | 12-10 | exploration crypto edge +0.042 |
+| Will the price of Ethereum be above $1,200 on December 8? | YES | $1.99 | 0.85 | $2.19 | 12-08 | exploration crypto edge +0.046 |
 | Will the highest temperature in Warsaw be 0°C on December 6? | NO | $1.99 | 0.59 | $0.17 | 12-06 | exploration weather edge +0.122 |
 | Will the price of Bitcoin be above $40,000 on December 11? | YES | $1.99 | 0.73 | $2.08 | 12-11 | exploration crypto edge +0.047 |
-| Will the price of Bitcoin be above $50,000 on December 8? | NO | $1.99 | 0.89 | $1.99 | 12-08 | exploration crypto edge +0.045 |
-| Will the price of Ethereum be above $1,400 on December 6? | YES | $1.99 | 0.41 | $2.78 | 12-06 | exploration crypto edge +0.045 |
-| Will the highest temperature in London be 9°C on December 6? | NO | $1.99 | 0.48 | $1.60 | 12-06 | exploration weather edge +0.220 |
-| Will the highest temperature in Paris be 6°C on December 6? | YES | $1.99 | 0.12 | $2.25 | 12-06 | exploration weather edge +0.187 |
-| Will the highest temperature in Seoul (Incheon) be 13°C on December 6? | YES | $1.99 | 0.24 | $0.19 | 12-06 | exploration weather edge +0.085 |
-| Will the highest temperature in Munich be -3°C on December 6? | NO | $1.99 | 0.84 | $1.67 | 12-06 | exploration weather edge +0.150 |
+| Will the price of Bitcoin be above $50,000 on December 8? | NO | $1.99 | 0.89 | $1.94 | 12-08 | exploration crypto edge +0.045 |
+| Will the price of Ethereum be above $1,400 on December 6? | YES | $1.99 | 0.41 | $3.11 | 12-06 | exploration crypto edge +0.045 |
+| Will the highest temperature in London be 9°C on December 6? | NO | $1.99 | 0.48 | $1.72 | 12-06 | exploration weather edge +0.220 |
+| Will the highest temperature in Paris be 6°C on December 6? | YES | $1.99 | 0.12 | $1.21 | 12-06 | exploration weather edge +0.187 |
+| Will the highest temperature in Seoul (Incheon) be 13°C on December 6? | YES | $1.99 | 0.24 | $0.47 | 12-06 | exploration weather edge +0.085 |
+| Will the highest temperature in Munich be -3°C on December 6? | NO | $1.99 | 0.84 | $1.41 | 12-06 | exploration weather edge +0.150 |
 | Will the highest temperature in Lucknow be 25°C on December 6? | NO | $1.99 | 0.82 | $2.44 | 12-06 | exploration weather edge +0.097 |
-| Will the highest temperature in Tel Aviv be 17°C on December 6? | YES | $1.99 | 0.12 | $0.19 | 12-06 | exploration weather edge +0.063 |
-| Will the highest temperature in Ankara be 2°C on December 6? | NO | $1.99 | 0.39 | $1.65 | 12-06 | exploration weather edge +0.062 |
+| Will the highest temperature in Tel Aviv be 17°C on December 6? | YES | $1.99 | 0.12 | $0.09 | 12-06 | exploration weather edge +0.063 |
+| Will the highest temperature in Ankara be 2°C on December 6? | NO | $1.99 | 0.39 | $0.98 | 12-06 | exploration weather edge +0.062 |
