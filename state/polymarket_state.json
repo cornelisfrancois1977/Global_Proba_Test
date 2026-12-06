@@ -1,5 +1,5 @@
 {
- "cash": 972.2193349055689,
+ "cash": 964.2593349055688,
  "bankroll0": 1000.0,
  "positions": {
   "7574792": {
@@ -13,7 +13,7 @@
    "opened": "2026-12-05",
    "p_final": 0.42677407360531827,
    "edge": 0.19177407360531826,
-   "mark": 0.11,
+   "mark": 0.17,
    "family": "explore_equity",
    "explore": true,
    "audit": "NONE",
@@ -33,7 +33,7 @@
    "opened": "2026-12-06",
    "p_final": 0.06982129349626709,
    "edge": 0.0471787065037329,
-   "mark": 0.867,
+   "mark": 0.882,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -53,7 +53,7 @@
    "opened": "2026-12-06",
    "p_final": 0.16323282972069086,
    "edge": 0.041767170279309096,
-   "mark": 0.75,
+   "mark": 0.77,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -73,7 +73,7 @@
    "opened": "2026-12-06",
    "p_final": 0.8977044420504177,
    "edge": 0.04570444205041768,
-   "mark": 0.863,
+   "mark": 0.89,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -93,7 +93,7 @@
    "opened": "2026-12-06",
    "p_final": 0.2875459514651748,
    "edge": 0.12245404853482522,
-   "mark": 0.554,
+   "mark": 0.41100000000000003,
    "family": "explore_weather",
    "explore": true,
    "audit": "NONE",
@@ -113,7 +113,7 @@
    "opened": "2026-12-06",
    "p_final": 0.7819071678946743,
    "edge": 0.046907167894674306,
-   "mark": 0.73,
+   "mark": 0.71,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -133,7 +133,7 @@
    "opened": "2026-12-06",
    "p_final": 0.06759944503817861,
    "edge": 0.04540055496182138,
-   "mark": 0.883,
+   "mark": 0.892,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -153,7 +153,7 @@
    "opened": "2026-12-06",
    "p_final": 0.45039308473661566,
    "edge": 0.04539308473661563,
-   "mark": 0.383,
+   "mark": 0.402,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -173,7 +173,7 @@
    "opened": "2026-12-06",
    "p_final": 0.29457638384724943,
    "edge": 0.22042361615275052,
-   "mark": 0.42000000000000004,
+   "mark": 0.4,
    "family": "explore_weather",
    "explore": true,
    "audit": "NONE",
@@ -193,7 +193,7 @@
    "opened": "2026-12-06",
    "p_final": 0.30210319063594493,
    "edge": 0.18710319063594494,
-   "mark": 0.115,
+   "mark": 0.08,
    "family": "explore_weather",
    "explore": true,
    "audit": "NONE",
@@ -213,13 +213,93 @@
    "opened": "2026-12-06",
    "p_final": 0.3201921682100417,
    "edge": 0.08519216821004169,
-   "mark": 0.23500000000000001,
+   "mark": 0.2,
    "family": "explore_weather",
    "explore": true,
    "audit": "NONE",
    "why": "exploration weather edge +0.085",
    "srcs": {
     "weather": 0.3202
+   }
+  },
+  "7570593": {
+   "side": "NO",
+   "shares": 2.3550295857988166,
+   "cost": 1.99,
+   "entry_price": 0.845,
+   "q": "Will the highest temperature in Munich be -3\u00b0C on December 6?",
+   "event": "1504490",
+   "end_ts": 1796558400.0,
+   "opened": "2026-12-06",
+   "p_final": 0.005,
+   "edge": 0.15000000000000002,
+   "mark": 0.845,
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.150",
+   "srcs": {
+    "weather": 0.005
+   }
+  },
+  "7570585": {
+   "side": "NO",
+   "shares": 2.4417177914110426,
+   "cost": 1.99,
+   "entry_price": 0.8150000000000001,
+   "q": "Will the highest temperature in Lucknow be 25\u00b0C on December 6?",
+   "event": "1504489",
+   "end_ts": 1796558400.0,
+   "opened": "2026-12-06",
+   "p_final": 0.08792546576057686,
+   "edge": 0.09707453423942314,
+   "mark": 0.8150000000000001,
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.097",
+   "srcs": {
+    "weather": 0.0879
+   }
+  },
+  "7570610": {
+   "side": "YES",
+   "shares": 17.304347826086957,
+   "cost": 1.99,
+   "entry_price": 0.115,
+   "q": "Will the highest temperature in Tel Aviv be 17\u00b0C on December 6?",
+   "event": "1504491",
+   "end_ts": 1796558400.0,
+   "opened": "2026-12-06",
+   "p_final": 0.17809304126736203,
+   "edge": 0.06309304126736202,
+   "mark": 0.115,
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.063",
+   "srcs": {
+    "weather": 0.1781
+   }
+  },
+  "7570564": {
+   "side": "NO",
+   "shares": 5.1688311688311686,
+   "cost": 1.99,
+   "entry_price": 0.385,
+   "q": "Will the highest temperature in Ankara be 2\u00b0C on December 6?",
+   "event": "1504487",
+   "end_ts": 1796558400.0,
+   "opened": "2026-12-06",
+   "p_final": 0.5531225673712377,
+   "edge": 0.06187743262876233,
+   "mark": 0.385,
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.062",
+   "srcs": {
+    "weather": 0.5531
    }
   }
  },
@@ -7832,512 +7912,6 @@
    "ask": 0.001,
    "bid": 0.01
   },
-  "7554436": {
-   "ts": 1796508046.156783,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": null,
-    "hi": 65,
-    "mu_c": 24.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4324368551726695,
-    "intraday": true,
-    "obs_max_c": 25.6
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554437": {
-   "ts": 1796508046.156783,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 66,
-    "hi": 67,
-    "mu_c": 24.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.43243685318364034,
-    "intraday": true,
-    "obs_max_c": 25.6
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554438": {
-   "ts": 1796508046.156783,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 68,
-    "hi": 69,
-    "mu_c": 24.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4324368522454191,
-    "intraday": true,
-    "obs_max_c": 25.6
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554439": {
-   "ts": 1796508046.156783,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 70,
-    "hi": 71,
-    "mu_c": 24.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.43243685138887833,
-    "intraday": true,
-    "obs_max_c": 25.6
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554440": {
-   "ts": 1796508046.156783,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 72,
-    "hi": 73,
-    "mu_c": 24.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4324368505654512,
-    "intraday": true,
-    "obs_max_c": 25.6
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554441": {
-   "ts": 1796508046.156783,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 74,
-    "hi": 75,
-    "mu_c": 24.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4324368497596847,
-    "intraday": true,
-    "obs_max_c": 25.6
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554442": {
-   "ts": 1796508046.156783,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 76,
-    "hi": 77,
-    "mu_c": 24.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.43243684871108445,
-    "intraday": true,
-    "obs_max_c": 25.6
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554443": {
-   "ts": 1796508046.156783,
-   "p_mkt": 0.9965,
-   "weather": 0.995,
-   "gemini": null,
-   "final": 0.9965,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 78,
-    "hi": 79,
-    "mu_c": 24.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4324368479009028,
-    "intraday": true,
-    "obs_max_c": 25.6
-   },
-   "ask": 0.999,
-   "bid": 0.994
-  },
-  "7554444": {
-   "ts": 1796508046.156783,
-   "p_mkt": 0.0015,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0015000000000000002,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 80,
-    "hi": 81,
-    "mu_c": 24.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.43243684701566343,
-    "intraday": true,
-    "obs_max_c": 25.6
-   },
-   "ask": 0.002,
-   "bid": 0.001
-  },
-  "7554445": {
-   "ts": 1796508046.156783,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 82,
-    "hi": 83,
-    "mu_c": 24.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.43243684620548173,
-    "intraday": true,
-    "obs_max_c": 25.6
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554446": {
-   "ts": 1796508046.156783,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "atlanta",
-    "icao": "KATL",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 84,
-    "hi": null,
-    "mu_c": 24.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.43243684540413047,
-    "intraday": true,
-    "obs_max_c": 25.6
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554447": {
-   "ts": 1796511639.406818,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": null,
-    "hi": 75,
-    "mu_c": 28.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.4
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554448": {
-   "ts": 1796511639.406818,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 76,
-    "hi": 77,
-    "mu_c": 28.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.4
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554449": {
-   "ts": 1796511639.406818,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 78,
-    "hi": 79,
-    "mu_c": 28.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.4
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554450": {
-   "ts": 1796511639.406818,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 80,
-    "hi": 81,
-    "mu_c": 28.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.4
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554451": {
-   "ts": 1796511639.406818,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 82,
-    "hi": 83,
-    "mu_c": 28.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.4
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554452": {
-   "ts": 1796511639.406818,
-   "p_mkt": 0.9985,
-   "weather": 0.995,
-   "gemini": null,
-   "final": 0.9984999999999999,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 84,
-    "hi": 85,
-    "mu_c": 28.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.4
-   },
-   "ask": 0.999,
-   "bid": 0.998
-  },
-  "7554453": {
-   "ts": 1796511639.406818,
-   "p_mkt": 0.0015,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0015000000000000002,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 86,
-    "hi": 87,
-    "mu_c": 28.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.4
-   },
-   "ask": 0.002,
-   "bid": 0.001
-  },
-  "7554454": {
-   "ts": 1796511639.406818,
-   "p_mkt": 0.0015,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0015000000000000002,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 88,
-    "hi": 89,
-    "mu_c": 28.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.4
-   },
-   "ask": 0.003,
-   "bid": 0.01
-  },
-  "7554455": {
-   "ts": 1796511639.406818,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 90,
-    "hi": 91,
-    "mu_c": 28.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.4
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554456": {
-   "ts": 1796511639.406818,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 92,
-    "hi": 93,
-    "mu_c": 28.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.4
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554457": {
-   "ts": 1796511639.406818,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "miami",
-    "icao": "KMIA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 94,
-    "hi": null,
-    "mu_c": 28.599999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.4
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
   "7554458": {
    "ts": 1796511639.406818,
    "p_mkt": 0.0005,
@@ -9121,259 +8695,6 @@
    },
    "ask": 0.054,
    "bid": 0.001
-  },
-  "7554575": {
-   "ts": 1796515249.223777,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "new york city",
-    "icao": "KLGA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": null,
-    "hi": 55,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 18.9
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554576": {
-   "ts": 1796515249.223777,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "new york city",
-    "icao": "KLGA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 56,
-    "hi": 57,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 18.9
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554577": {
-   "ts": 1796515249.223777,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "new york city",
-    "icao": "KLGA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 58,
-    "hi": 59,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 18.9
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554578": {
-   "ts": 1796515249.223777,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "new york city",
-    "icao": "KLGA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 60,
-    "hi": 61,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 18.9
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554579": {
-   "ts": 1796515249.223777,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "new york city",
-    "icao": "KLGA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 62,
-    "hi": 63,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 18.9
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554580": {
-   "ts": 1796515249.223777,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "new york city",
-    "icao": "KLGA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 64,
-    "hi": 65,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 18.9
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554581": {
-   "ts": 1796515249.223777,
-   "p_mkt": 0.9985,
-   "weather": 0.995,
-   "gemini": null,
-   "final": 0.9984999999999999,
-   "x": null,
-   "wspec": {
-    "city": "new york city",
-    "icao": "KLGA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 66,
-    "hi": 67,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 18.9
-   },
-   "ask": 0.999,
-   "bid": 0.998
-  },
-  "7554582": {
-   "ts": 1796515249.223777,
-   "p_mkt": 0.001,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "new york city",
-    "icao": "KLGA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 68,
-    "hi": 69,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 18.9
-   },
-   "ask": 0.002,
-   "bid": 0.01
-  },
-  "7554583": {
-   "ts": 1796515249.223777,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "new york city",
-    "icao": "KLGA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 70,
-    "hi": 71,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 18.9
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554584": {
-   "ts": 1796515249.223777,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "new york city",
-    "icao": "KLGA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 72,
-    "hi": 73,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 18.9
-   },
-   "ask": 0.001,
-   "bid": 0.01
-  },
-  "7554585": {
-   "ts": 1796515249.223777,
-   "p_mkt": 0.0005,
-   "weather": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "new york city",
-    "icao": "KLGA",
-    "unit": "F",
-    "date": "2026-12-05",
-    "lo": 74,
-    "hi": null,
-    "mu_c": 18.933333333333334,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 18.9
-   },
-   "ask": 0.001,
-   "bid": 0.01
   },
   "7555582": {
    "ts": 1796515249.223777,
@@ -12007,6 +11328,1271 @@
    },
    "ask": 0.002,
    "bid": 0.001
+  },
+  "7570559": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": null,
+    "hi": -3,
+    "mu_c": 1.5666666666666664,
+    "lead": 0,
+    "sigma_c": 0.6295899112370731,
+    "intraday": true,
+    "obs_max_c": 1.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570560": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": -2,
+    "hi": -2,
+    "mu_c": 1.5666666666666664,
+    "lead": 0,
+    "sigma_c": 0.6295899031063023,
+    "intraday": true,
+    "obs_max_c": 1.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570561": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": -1,
+    "hi": -1,
+    "mu_c": 1.5666666666666664,
+    "lead": 0,
+    "sigma_c": 0.6295898986599179,
+    "intraday": true,
+    "obs_max_c": 1.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570562": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 0,
+    "hi": 0,
+    "mu_c": 1.5666666666666664,
+    "lead": 0,
+    "sigma_c": 0.6295898938702156,
+    "intraday": true,
+    "obs_max_c": 1.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570563": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.23,
+   "weather": 0.3088489966060854,
+   "gemini": null,
+   "final": 0.23,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 1,
+    "hi": 1,
+    "mu_c": 1.5666666666666664,
+    "lead": 0,
+    "sigma_c": 0.6295898894824462,
+    "intraday": true,
+    "obs_max_c": 1.0
+   },
+   "ask": 0.27,
+   "bid": 0.19
+  },
+  "7570564": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.655,
+   "weather": 0.5531225673712377,
+   "gemini": null,
+   "final": 0.655,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 2,
+    "hi": 2,
+    "mu_c": 1.5666666666666664,
+    "lead": 0,
+    "sigma_c": 0.62958988528727,
+    "intraday": true,
+    "obs_max_c": 1.0
+   },
+   "ask": 0.69,
+   "bid": 0.62
+  },
+  "7570565": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.12,
+   "weather": 0.13432035830699585,
+   "gemini": null,
+   "final": 0.12,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 3,
+    "hi": 3,
+    "mu_c": 1.5666666666666664,
+    "lead": 0,
+    "sigma_c": 0.6295898810083579,
+    "intraday": true,
+    "obs_max_c": 1.0
+   },
+   "ask": 0.15,
+   "bid": 0.09
+  },
+  "7570566": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.016,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.016000000000000007,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 4,
+    "hi": 4,
+    "mu_c": 1.5666666666666664,
+    "lead": 0,
+    "sigma_c": 0.6295898769387855,
+    "intraday": true,
+    "obs_max_c": 1.0
+   },
+   "ask": 0.026,
+   "bid": 0.006
+  },
+  "7570567": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0025,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.002499999999999999,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 5,
+    "hi": 5,
+    "mu_c": 1.5666666666666664,
+    "lead": 0,
+    "sigma_c": 0.6295898729194549,
+    "intraday": true,
+    "obs_max_c": 1.0
+   },
+   "ask": 0.004,
+   "bid": 0.001
+  },
+  "7570568": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 6,
+    "hi": 6,
+    "mu_c": 1.5666666666666664,
+    "lead": 0,
+    "sigma_c": 0.6295898689001244,
+    "intraday": true,
+    "obs_max_c": 1.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570569": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "ankara",
+    "icao": "LTAC",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 7,
+    "hi": null,
+    "mu_c": 1.5666666666666664,
+    "lead": 0,
+    "sigma_c": 0.6295898649310354,
+    "intraday": true,
+    "obs_max_c": 1.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570570": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wellington",
+    "icao": "NZWN",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": null,
+    "hi": 16,
+    "mu_c": 19.9,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 22.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570571": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wellington",
+    "icao": "NZWN",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 17,
+    "hi": 17,
+    "mu_c": 19.9,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 22.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570572": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wellington",
+    "icao": "NZWN",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 18,
+    "hi": 18,
+    "mu_c": 19.9,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 22.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570573": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wellington",
+    "icao": "NZWN",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 19,
+    "hi": 19,
+    "mu_c": 19.9,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 22.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570574": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wellington",
+    "icao": "NZWN",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 20,
+    "hi": 20,
+    "mu_c": 19.9,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 22.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570575": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wellington",
+    "icao": "NZWN",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 21,
+    "hi": 21,
+    "mu_c": 19.9,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 22.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570576": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.9995,
+   "weather": 0.995,
+   "gemini": null,
+   "final": 0.9989999999999999,
+   "x": null,
+   "wspec": {
+    "city": "wellington",
+    "icao": "NZWN",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 22,
+    "hi": 22,
+    "mu_c": 19.9,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 22.0
+   },
+   "ask": 1.0,
+   "bid": 0.999
+  },
+  "7570577": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wellington",
+    "icao": "NZWN",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 23,
+    "hi": 23,
+    "mu_c": 19.9,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 22.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570578": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wellington",
+    "icao": "NZWN",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 24,
+    "hi": 24,
+    "mu_c": 19.9,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 22.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570579": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wellington",
+    "icao": "NZWN",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 25,
+    "hi": 25,
+    "mu_c": 19.9,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 22.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570580": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wellington",
+    "icao": "NZWN",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 26,
+    "hi": null,
+    "mu_c": 19.9,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 22.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570581": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": null,
+    "hi": 21,
+    "mu_c": 26.266666666666666,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 25.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570582": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 22,
+    "hi": 22,
+    "mu_c": 26.266666666666666,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 25.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570583": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 23,
+    "hi": 23,
+    "mu_c": 26.266666666666666,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 25.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570584": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 24,
+    "hi": 24,
+    "mu_c": 26.266666666666666,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 25.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570585": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.235,
+   "weather": 0.08792546576057686,
+   "gemini": null,
+   "final": 0.23499999999999996,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 25,
+    "hi": 25,
+    "mu_c": 26.266666666666666,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 25.0
+   },
+   "ask": 0.28,
+   "bid": 0.19
+  },
+  "7570586": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.69,
+   "weather": 0.653051082753537,
+   "gemini": null,
+   "final": 0.69,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 26,
+    "hi": 26,
+    "mu_c": 26.266666666666666,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 25.0
+   },
+   "ask": 0.72,
+   "bid": 0.66
+  },
+  "7570587": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.06,
+   "weather": 0.2549552803347461,
+   "gemini": null,
+   "final": 0.06000000000000001,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 27,
+    "hi": 27,
+    "mu_c": 26.266666666666666,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 25.0
+   },
+   "ask": 0.083,
+   "bid": 0.037
+  },
+  "7570588": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0025,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.002499999999999999,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 28,
+    "hi": 28,
+    "mu_c": 26.266666666666666,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 25.0
+   },
+   "ask": 0.004,
+   "bid": 0.001
+  },
+  "7570589": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.001,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 29,
+    "hi": 29,
+    "mu_c": 26.266666666666666,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 25.0
+   },
+   "ask": 0.002,
+   "bid": 0.01
+  },
+  "7570590": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 30,
+    "hi": 30,
+    "mu_c": 26.266666666666666,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 25.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570591": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 31,
+    "hi": null,
+    "mu_c": 26.266666666666666,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 25.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570592": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "munich",
+    "icao": "EDDM",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": null,
+    "hi": -4,
+    "mu_c": 0.5333333333333333,
+    "lead": 0,
+    "sigma_c": 0.844609166223394,
+    "intraday": true,
+    "obs_max_c": -3.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570593": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.18,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.17999999999999997,
+   "x": null,
+   "wspec": {
+    "city": "munich",
+    "icao": "EDDM",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": -3,
+    "hi": -3,
+    "mu_c": 0.5333333333333333,
+    "lead": 0,
+    "sigma_c": 0.8446091584384999,
+    "intraday": true,
+    "obs_max_c": -3.0
+   },
+   "ask": 0.2,
+   "bid": 0.16
+  },
+  "7570594": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.53,
+   "weather": 0.04944768324626703,
+   "gemini": null,
+   "final": 0.53,
+   "x": null,
+   "wspec": {
+    "city": "munich",
+    "icao": "EDDM",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": -2,
+    "hi": -2,
+    "mu_c": 0.5333333333333333,
+    "lead": 0,
+    "sigma_c": 0.8446091542935048,
+    "intraday": true,
+    "obs_max_c": -3.0
+   },
+   "ask": 0.54,
+   "bid": 0.52
+  },
+  "7570595": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.25,
+   "weather": 0.27713311831462956,
+   "gemini": null,
+   "final": 0.25,
+   "x": null,
+   "wspec": {
+    "city": "munich",
+    "icao": "EDDM",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": -1,
+    "hi": -1,
+    "mu_c": 0.5333333333333333,
+    "lead": 0,
+    "sigma_c": 0.8446091504050665,
+    "intraday": true,
+    "obs_max_c": -3.0
+   },
+   "ask": 0.27,
+   "bid": 0.23
+  },
+  "7570596": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0425,
+   "weather": 0.4417364899341626,
+   "gemini": null,
+   "final": 0.042499999999999996,
+   "x": null,
+   "wspec": {
+    "city": "munich",
+    "icao": "EDDM",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 0,
+    "hi": 0,
+    "mu_c": 0.5333333333333333,
+    "lead": 0,
+    "sigma_c": 0.844609146612837,
+    "intraday": true,
+    "obs_max_c": -3.0
+   },
+   "ask": 0.052,
+   "bid": 0.033
+  },
+  "7570597": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.003,
+   "weather": 0.20212174769800784,
+   "gemini": null,
+   "final": 0.0030000000000000014,
+   "x": null,
+   "wspec": {
+    "city": "munich",
+    "icao": "EDDM",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 1,
+    "hi": 1,
+    "mu_c": 0.5333333333333333,
+    "lead": 0,
+    "sigma_c": 0.844609142796555,
+    "intraday": true,
+    "obs_max_c": -3.0
+   },
+   "ask": 0.006,
+   "bid": 0.01
+  },
+  "7570598": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0125,
+   "weather": 0.026150321555687084,
+   "gemini": null,
+   "final": 0.0125,
+   "x": null,
+   "wspec": {
+    "city": "munich",
+    "icao": "EDDM",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 2,
+    "hi": 2,
+    "mu_c": 0.5333333333333333,
+    "lead": 0,
+    "sigma_c": 0.8446091390444126,
+    "intraday": true,
+    "obs_max_c": -3.0
+   },
+   "ask": 0.024,
+   "bid": 0.005
+  },
+  "7570599": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0015,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0015000000000000002,
+   "x": null,
+   "wspec": {
+    "city": "munich",
+    "icao": "EDDM",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 3,
+    "hi": 3,
+    "mu_c": 0.5333333333333333,
+    "lead": 0,
+    "sigma_c": 0.8446091348914,
+    "intraday": true,
+    "obs_max_c": -3.0
+   },
+   "ask": 0.003,
+   "bid": 0.01
+  },
+  "7570600": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.001,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "munich",
+    "icao": "EDDM",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 4,
+    "hi": 4,
+    "mu_c": 0.5333333333333333,
+    "lead": 0,
+    "sigma_c": 0.8446091311793444,
+    "intraday": true,
+    "obs_max_c": -3.0
+   },
+   "ask": 0.002,
+   "bid": 0.01
+  },
+  "7570601": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "munich",
+    "icao": "EDDM",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 5,
+    "hi": 5,
+    "mu_c": 0.5333333333333333,
+    "lead": 0,
+    "sigma_c": 0.8446091275314279,
+    "intraday": true,
+    "obs_max_c": -3.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570602": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "munich",
+    "icao": "EDDM",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 6,
+    "hi": null,
+    "mu_c": 0.5333333333333333,
+    "lead": 0,
+    "sigma_c": 0.8446091238835116,
+    "intraday": true,
+    "obs_max_c": -3.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570603": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": null,
+    "hi": 10,
+    "mu_c": 15.833333333333334,
+    "lead": 0,
+    "sigma_c": 0.7243368280603216,
+    "intraday": true,
+    "obs_max_c": 14.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570604": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 11,
+    "hi": 11,
+    "mu_c": 15.833333333333334,
+    "lead": 0,
+    "sigma_c": 0.7243368203462416,
+    "intraday": true,
+    "obs_max_c": 14.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570605": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 12,
+    "hi": 12,
+    "mu_c": 15.833333333333334,
+    "lead": 0,
+    "sigma_c": 0.7243368163326724,
+    "intraday": true,
+    "obs_max_c": 14.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570606": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 13,
+    "hi": 13,
+    "mu_c": 15.833333333333334,
+    "lead": 0,
+    "sigma_c": 0.7243368124154289,
+    "intraday": true,
+    "obs_max_c": 14.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
+  },
+  "7570607": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.11,
+   "weather": 0.029818794309351193,
+   "gemini": null,
+   "final": 0.10999999999999999,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 14,
+    "hi": 14,
+    "mu_c": 15.833333333333334,
+    "lead": 0,
+    "sigma_c": 0.7243368087871623,
+    "intraday": true,
+    "obs_max_c": 14.0
+   },
+   "ask": 0.15,
+   "bid": 0.07
+  },
+  "7570608": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.35,
+   "weather": 0.27770193049946756,
+   "gemini": null,
+   "final": 0.35,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 15,
+    "hi": 15,
+    "mu_c": 15.833333333333334,
+    "lead": 0,
+    "sigma_c": 0.7243368050224346,
+    "intraday": true,
+    "obs_max_c": 14.0
+   },
+   "ask": 0.38,
+   "bid": 0.32
+  },
+  "7570609": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.48,
+   "weather": 0.5024213898661263,
+   "gemini": null,
+   "final": 0.48,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 16,
+    "hi": 16,
+    "mu_c": 15.833333333333334,
+    "lead": 0,
+    "sigma_c": 0.7243368013540322,
+    "intraday": true,
+    "obs_max_c": 14.0
+   },
+   "ask": 0.51,
+   "bid": 0.45
+  },
+  "7570610": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.09,
+   "weather": 0.17809304126736203,
+   "gemini": null,
+   "final": 0.09,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 17,
+    "hi": 17,
+    "mu_c": 15.833333333333334,
+    "lead": 0,
+    "sigma_c": 0.7243367972682186,
+    "intraday": true,
+    "obs_max_c": 14.0
+   },
+   "ask": 0.11,
+   "bid": 0.07
+  },
+  "7570611": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.014,
+   "weather": 0.0118279038895448,
+   "gemini": null,
+   "final": 0.014000000000000005,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 18,
+    "hi": 18,
+    "mu_c": 15.833333333333334,
+    "lead": 0,
+    "sigma_c": 0.7243367935355994,
+    "intraday": true,
+    "obs_max_c": 14.0
+   },
+   "ask": 0.023,
+   "bid": 0.005
+  },
+  "7570612": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0025,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.002499999999999999,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 19,
+    "hi": 19,
+    "mu_c": 15.833333333333334,
+    "lead": 0,
+    "sigma_c": 0.7243367899554958,
+    "intraday": true,
+    "obs_max_c": 14.0
+   },
+   "ask": 0.004,
+   "bid": 0.001
+  },
+  "7570613": {
+   "ts": 1796540443.959035,
+   "p_mkt": 0.0005,
+   "weather": 0.005,
+   "gemini": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2026-12-06",
+    "lo": 20,
+    "hi": null,
+    "mu_c": 15.833333333333334,
+    "lead": 0,
+    "sigma_c": 0.7243367863834191,
+    "intraday": true,
+    "obs_max_c": 14.0
+   },
+   "ask": 0.001,
+   "bid": 0.01
   }
  },
  "cooldown": {
@@ -12696,6 +13282,12 @@
    "equity": 993.82,
    "cash": 972.22,
    "open": 11
+  },
+  {
+   "date": "2026-12-06",
+   "equity": 993.83,
+   "cash": 964.26,
+   "open": 15
   }
  ],
  "eval": {
@@ -12703,138 +13295,6 @@
   "ml": [],
   "gemini": [],
   "final": [
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3.4e-05,
-    3.6e-05
-   ],
-   [
-    9.5e-05,
-    0.000169
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    0.003672,
-    0.0036
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    5e-06,
-    2e-06
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    1e-06
-   ],
-   [
-    0.517214,
-    0.3136
-   ],
-   [
-    0.002386,
-    0.00021
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    2e-06,
-    0.0
-   ],
-   [
-    0.000246,
-    0.00065
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    1.2e-05,
-    9e-06
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    3e-06,
-    0.0
-   ],
-   [
-    0.000553,
-    0.002025
-   ],
-   [
-    0.328401,
-    0.4225
-   ],
-   [
-    0.00096,
-    0.000132
-   ],
    [
     3e-06,
     0.0
@@ -14702,6 +15162,138 @@
    [
     2e-06,
     2e-06
+   ],
+   [
+    1.2e-05,
+    1.2e-05
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    2e-06,
+    2e-06
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    2e-06,
+    2e-06
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    1e-06
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    2e-06,
+    2e-06
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    2e-06,
+    2e-06
+   ],
+   [
+    2e-06,
+    2e-06
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
    ]
   ],
   "crypto": [
@@ -16115,138 +16707,6 @@
    ]
   ],
   "weather": [
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.01
-   ],
-   [
-    0.054547,
-    0.0784
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.051846,
-    0.060025
-   ],
-   [
-    2.5e-05,
-    4e-06
-   ],
-   [
-    0.000254,
-    0.000992
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.001286,
-    2.5e-05
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.000507,
-    1.6e-05
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    1e-06
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.017055,
-    0.070225
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.000172,
-    2e-06
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.990025,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
    [
     2.5e-05,
     0.0
@@ -18313,6 +18773,171 @@
     2.5e-05,
     2e-06,
     0
+   ],
+   [
+    2.5e-05,
+    1.2e-05,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    2e-06,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    2e-06,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    1e-06,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    2e-06,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    2e-06,
+    0
+   ],
+   [
+    2.5e-05,
+    2e-06,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
    ]
   ],
   "equity": [
@@ -18854,6 +19479,62 @@
    "edge": 0.0852,
    "comment": "exploration weather edge +0.085",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1796540486.248066,
+   "kind": "open",
+   "id": "7570593",
+   "q": "Will the highest temperature in Munich be -3\u00b0C on December 6?",
+   "side": "NO",
+   "stake": 1.99,
+   "price": 0.845,
+   "p_side": 0.995,
+   "p_mkt_side": 0.82,
+   "edge": 0.15,
+   "comment": "exploration weather edge +0.150",
+   "family": "explore_weather"
+  },
+  {
+   "ts": 1796540486.248135,
+   "kind": "open",
+   "id": "7570585",
+   "q": "Will the highest temperature in Lucknow be 25\u00b0C on December 6?",
+   "side": "NO",
+   "stake": 1.99,
+   "price": 0.815,
+   "p_side": 0.9121,
+   "p_mkt_side": 0.765,
+   "edge": 0.0971,
+   "comment": "exploration weather edge +0.097",
+   "family": "explore_weather"
+  },
+  {
+   "ts": 1796540486.248188,
+   "kind": "open",
+   "id": "7570610",
+   "q": "Will the highest temperature in Tel Aviv be 17\u00b0C on December 6?",
+   "side": "YES",
+   "stake": 1.99,
+   "price": 0.115,
+   "p_side": 0.1781,
+   "p_mkt_side": 0.09,
+   "edge": 0.0631,
+   "comment": "exploration weather edge +0.063",
+   "family": "explore_weather"
+  },
+  {
+   "ts": 1796540486.248237,
+   "kind": "open",
+   "id": "7570564",
+   "q": "Will the highest temperature in Ankara be 2\u00b0C on December 6?",
+   "side": "NO",
+   "stake": 1.99,
+   "price": 0.385,
+   "p_side": 0.4469,
+   "p_mkt_side": 0.345,
+   "edge": 0.0619,
+   "comment": "exploration weather edge +0.062",
+   "family": "explore_weather"
   }
  ],
  "vetoes_open": {
@@ -19143,15 +19824,15 @@
    }
   },
   "2026-12-06": {
-   "equity": 993.82,
+   "equity": 993.83,
    "skill": {
     "stat": null,
     "ml": null,
-    "weather": -0.6197,
+    "weather": -0.5513,
     "crypto": -0.6585,
     "equity": 0.0458,
     "gemini": null,
-    "final": -0.0126
+    "final": -0.0073
    },
    "n": {
     "stat": 0,
@@ -19174,10 +19855,10 @@
  },
  "fam_ml": {
   "weather": {
-   "n": 2531,
+   "n": 2564,
    "n_dates": 7,
    "active": false,
-   "reason": "donn\u00e9es insuffisantes (2531/150 lignes, 7/8 dates)",
+   "reason": "donn\u00e9es insuffisantes (2564/150 lignes, 7/8 dates)",
    "b_raw": null,
    "b_ml": null,
    "b_mkt": null
@@ -19212,7 +19893,7 @@
   "2026-11-29",
   "2026-12-05"
  ],
- "weather_events": 227,
+ "weather_events": 230,
  "weather_cal": {
   "KLAX": [
    [
@@ -19668,6 +20349,10 @@
    [
     0.9,
     1.2
+   ],
+   [
+    0.567,
+    1.2
    ]
   ],
   "KDEN": [
@@ -20092,6 +20777,10 @@
    [
     -0.1,
     1.2
+   ],
+   [
+    0.233,
+    1.2
    ]
   ],
   "UUWW": [
@@ -20185,6 +20874,10 @@
    ],
    [
     1.111,
+    1.2
+   ],
+   [
+    1.233,
     1.2
    ]
   ],
