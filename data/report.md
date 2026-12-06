@@ -1,13 +1,13 @@
-## Polymarket paper — 2026-12-05 23:01 UTC
+## Polymarket paper — 2026-12-06 00:01 UTC
 
-Equity $997.12 (départ $1,000, -0.3%) | cash $992.12 | 1 paris ouverts | exposition $5.00
+Equity $995.74 (départ $1,000, -0.4%) | cash $992.12 | 1 paris ouverts | exposition $5.00
 Paris clos: 13 | taux de réussite 54% | ROI sur mises -2.0%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
 **Skill backtest vs prix (Brier):** {'platt': -0.0129, 'logit': 0.0286, 'hgb': -0.0269} sur 250 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: n=0, trop tôt | ml: n=0, trop tôt | gemini: n=0, trop tôt | weather: -70.2% (n=500) | crypto: -65.8% (n=352) | equity: +4.6% (n=8) | final: -0.5% (n=500) | weather_raw: n=0, trop tôt | weather_ml: n=0, trop tôt | crypto_raw: n=0, trop tôt | crypto_ml: n=0, trop tôt | equity_raw: n=0, trop tôt | equity_ml: n=0, trop tôt
-**Météo:** poids 0% | 213 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.2/x0.83, ZSQD -0.0/x0.95, EHAM -0.0/x0.83, EFHK +0.2/x0.81, KDAL +0.1/x0.96, RJTT +0.1/x0.86, EPWA +0.2/x0.84, WSSS +0.5/x0.96, WMKK +0.2/x0.88, NZWN +0.8/x1.10, VILK -0.1/x0.79, LTAC +0.2/x0.95, MPMG +0.2/x0.93, KORD +0.1/x0.97, LLBG +0.2/x0.86, RCSS +0.7/x1.00, KSFO +0.0/x0.86, KHOU +0.4/x1.08, ZGSZ +0.1/x0.96, ZSPD +0.4/x1.03, KAUS +0.2/x0.89, KMIA +0.5/x0.97, KDEN +0.0/x1.02, EGLC +0.1/x0.81, OEJN +0.3/x0.88, ZUUU +0.1/x1.12, ZUCK +0.1/x0.95, SAEZ +0.2/x0.98, ZGGG +0.2/x1.07, ZHHH +0.1/x1.20, RKPK -0.1/x1.35, VHHH +0.2/x0.93, KSEA +0.2/x0.87, LFPB +0.2/x1.08, OPKC +0.3/x0.90, SBGR +0.0/x0.84, RKSI +0.2/x0.86, ZBAA +0.5/x0.95, EDDM -0.6/x0.94, LTFM -0.1/x0.88, CYYZ +0.2/x0.91, KLGA +0.2/x0.88, UUWW -0.0/x0.91, FACT +0.1/x0.84, MMMX +0.1/x0.86, LIMC +0.3/x0.93, KATL +0.1/x0.92, LEMD -0.3/x0.93, RPLL +0.2/x1.02
-**ML familles (apprend puis agit si validé hors échantillon):** weather: ombre (2397 marchés, 7 dates) | crypto: ombre (352 marchés, 7 dates) | equity: ombre (8 marchés, 1 dates)
+**Skill LIVE vs prix (résolutions réelles):** stat: n=0, trop tôt | ml: n=0, trop tôt | gemini: n=0, trop tôt | weather: -52.0% (n=500) | crypto: -65.8% (n=352) | equity: +4.6% (n=8) | final: -0.8% (n=500) | weather_raw: n=0, trop tôt | weather_ml: n=0, trop tôt | crypto_raw: n=0, trop tôt | crypto_ml: n=0, trop tôt | equity_raw: n=0, trop tôt | equity_ml: n=0, trop tôt
+**Météo:** poids 0% | 217 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.2/x0.83, ZSQD -0.0/x0.95, EHAM -0.1/x0.81, EFHK +0.2/x0.81, KDAL +0.1/x0.96, RJTT +0.1/x0.86, EPWA +0.2/x0.84, WSSS +0.5/x0.96, WMKK +0.2/x0.88, NZWN +0.8/x1.10, VILK -0.1/x0.79, LTAC +0.2/x0.95, MPMG +0.2/x0.93, KORD +0.1/x0.97, LLBG +0.0/x0.91, RCSS +0.7/x1.00, KSFO +0.0/x0.86, KHOU +0.4/x1.08, ZGSZ +0.1/x0.96, ZSPD +0.4/x1.03, KAUS +0.2/x0.89, KMIA +0.5/x0.97, KDEN +0.0/x1.02, EGLC +0.1/x0.81, OEJN +0.3/x0.88, ZUUU +0.1/x1.12, ZUCK +0.1/x0.95, SAEZ +0.2/x0.98, ZGGG +0.2/x1.07, ZHHH +0.1/x1.20, RKPK -0.1/x1.35, VHHH +0.2/x0.93, KSEA +0.2/x0.87, LFPB +0.2/x1.07, OPKC +0.3/x0.90, SBGR +0.0/x0.84, RKSI +0.2/x0.86, ZBAA +0.5/x0.95, EDDM -0.6/x0.94, LTFM -0.1/x0.88, CYYZ +0.2/x0.91, KLGA +0.2/x0.88, UUWW -0.0/x0.91, FACT +0.1/x0.84, MMMX +0.1/x0.86, LIMC +0.3/x0.93, KATL +0.1/x0.92, LEMD -0.6/x1.21, RPLL +0.2/x1.02
+**ML familles (apprend puis agit si validé hors échantillon):** weather: ombre (2457 marchés, 7 dates) | crypto: ombre (352 marchés, 7 dates) | equity: ombre (8 marchés, 1 dates)
 **Crypto:** poids 30% | 7 jours d'échéance résolus (preuve requise: 25)
 **Actions/indices:** poids 30% | 1 jours d'échéance résolus (preuve requise: 25)
 
@@ -20,23 +20,23 @@ Exploration ouverte: 1 paris, $5.00 exposés
 
 | Source | Edge ≥ | n | Réussite | ROI | t | |
 |---|---|---|---|---|---|---|
-| final | 0.02 | 3 | 67% | +168.9% | 0.9 |  |
-| final | 0.03 | 3 | 67% | +168.9% | 0.9 |  |
-| final | 0.05 | 2 | 100% | +303.4% | 1.4 |  |
-| final | 0.08 | 1 | 100% | +81.8% | n/a |  |
-| weather_L0 | 0.02 | 7 | 43% | +30.0% | 0.3 |  |
-| weather_L0 | 0.03 | 6 | 33% | +34.5% | 0.3 |  |
-| weather_L0 | 0.05 | 6 | 33% | +34.5% | 0.3 |  |
-| weather_L0 | 0.08 | 2 | 100% | +303.4% | 1.4 |  |
-| weather_L0 | 0.12 | 2 | 100% | +303.4% | 1.4 |  |
-| weather_L0 | 0.25 | 2 | 100% | +303.4% | 1.4 |  |
-| weather | 0.02 | 7 | 43% | +30.0% | 0.3 |  |
-| weather | 0.03 | 6 | 33% | +34.5% | 0.3 |  |
-| weather | 0.05 | 6 | 33% | +34.5% | 0.3 |  |
-| weather | 0.08 | 2 | 100% | +303.4% | 1.4 |  |
-| weather | 0.12 | 2 | 100% | +303.4% | 1.4 |  |
-| weather | 0.25 | 2 | 100% | +303.4% | 1.4 |  |
+| final | 0.02 | 12 | 42% | -3.2% | -0.1 |  |
+| final | 0.03 | 9 | 56% | +29.1% | 0.4 |  |
+| final | 0.05 | 4 | 75% | +130.7% | 1.0 |  |
+| final | 0.08 | 2 | 50% | -9.1% | -0.1 |  |
+| weather_L0 | 0.02 | 18 | 44% | -11.6% | -0.3 |  |
+| weather_L0 | 0.03 | 17 | 41% | -12.5% | -0.3 |  |
+| weather_L0 | 0.05 | 16 | 38% | -15.2% | -0.4 |  |
+| weather_L0 | 0.08 | 10 | 40% | +5.2% | 0.1 |  |
+| weather_L0 | 0.12 | 9 | 33% | +2.5% | 0.0 |  |
+| weather_L0 | 0.25 | 4 | 50% | +101.7% | 0.7 |  |
+| weather | 0.02 | 18 | 44% | -11.6% | -0.3 |  |
+| weather | 0.03 | 17 | 41% | -12.5% | -0.3 |  |
+| weather | 0.05 | 16 | 38% | -15.2% | -0.4 |  |
+| weather | 0.08 | 10 | 40% | +5.2% | 0.1 |  |
+| weather | 0.12 | 9 | 33% | +2.5% | 0.0 |  |
+| weather | 0.25 | 4 | 50% | +101.7% | 0.7 |  |
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $5.00 | 12-07 | exploration equity edge +0.192 |
+| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $3.62 | 12-07 | exploration equity edge +0.192 |
