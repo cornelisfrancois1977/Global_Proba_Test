@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-07 13:02 UTC
+## Polymarket paper — 2026-12-07 14:02 UTC
 
-Equity $1,017.06 (départ $1,000, +1.7%) | cash $948.68 | 30 paris ouverts | exposition $62.82
+Equity $1,015.99 (départ $1,000, +1.6%) | cash $948.68 | 30 paris ouverts | exposition $62.82
 Paris clos: 26 | taux de réussite 58% | ROI sur mises +6.8%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -51,18 +51,18 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $1.28 | 12-07 | exploration equity edge +0.192 |
-| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $2.22 | 12-09 | exploration crypto edge +0.244 |
+| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $0.64 | 12-07 | exploration equity edge +0.192 |
+| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $2.09 | 12-09 | exploration crypto edge +0.244 |
 | Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $1.74 | 12-10 | exploration crypto edge +0.242 |
-| Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $1.33 | 12-09 | exploration crypto edge +0.199 |
-| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $1.94 | 12-10 | exploration crypto edge +0.198 |
-| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $1.50 | 12-09 | exploration crypto edge +0.197 |
-| Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $1.06 | 12-12 | exploration crypto edge +0.191 |
-| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $1.98 | 12-11 | exploration crypto edge +0.096 |
+| Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $1.14 | 12-09 | exploration crypto edge +0.199 |
+| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $1.81 | 12-10 | exploration crypto edge +0.198 |
+| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $1.25 | 12-09 | exploration crypto edge +0.197 |
+| Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $1.15 | 12-12 | exploration crypto edge +0.191 |
+| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $1.95 | 12-11 | exploration crypto edge +0.096 |
 | Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $1.52 | 12-11 | exploration crypto edge +0.249 |
-| Will Tesla (TSLA) close above $400 on December 7? | NO | $2.00 | 0.16 | $12.05 | 12-07 | exploration equity edge +0.082 |
-| S&P 500 (SPY) closes above $720 on December 7? | YES | $2.00 | 0.86 | $1.80 | 12-07 | exploration equity edge +0.130 |
+| Will Tesla (TSLA) close above $400 on December 7? | NO | $2.00 | 0.16 | $12.30 | 12-07 | exploration equity edge +0.082 |
+| S&P 500 (SPY) closes above $720 on December 7? | YES | $2.00 | 0.86 | $1.69 | 12-07 | exploration equity edge +0.130 |
 | Will Google (GOOGL) close above $280 on December 7? | NO | $2.00 | 0.19 | $0.41 | 12-07 | exploration equity edge +0.065 |
-| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $1.58 | 12-12 | exploration crypto edge +0.189 |
-| Will Meta (META) close above $630 on December 7? | YES | $2.00 | 0.33 | $4.49 | 12-07 | exploration equity edge +0.072 |
-| Will the highest temperature in Warsaw be 1°C on December 7? | NO | $2.00 | 0.32 | $1.71 | 12-07 | exploration weather edge +0.058 |
+| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $1.67 | 12-12 | exploration crypto edge +0.189 |
+| Will Meta (META) close above $630 on December 7? | YES | $2.00 | 0.33 | $4.25 | 12-07 | exploration equity edge +0.072 |
+| Will the highest temperature in Warsaw be 1°C on December 7? | NO | $2.00 | 0.32 | $1.90 | 12-07 | exploration weather edge +0.058 |
