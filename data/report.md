@@ -1,13 +1,13 @@
-## Polymarket paper — 2026-12-07 02:01 UTC
+## Polymarket paper — 2026-12-07 03:01 UTC
 
-Equity $1,007.10 (départ $1,000, +0.7%) | cash $956.23 | 27 paris ouverts | exposition $56.82
+Equity $1,006.91 (départ $1,000, +0.7%) | cash $956.23 | 27 paris ouverts | exposition $56.82
 Paris clos: 24 | taux de réussite 58% | ROI sur mises +7.9%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
 **Skill backtest vs prix (Brier):** {'platt': -0.0129, 'logit': 0.0286, 'hgb': -0.0269} sur 250 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: n=0, trop tôt | ml: n=0, trop tôt | gemini: n=0, trop tôt | weather: -80.6% (n=500) | crypto: -49.0% (n=396) | equity: +4.6% (n=8) | final: -0.2% (n=500) | weather_raw: -15538.0% (n=58) | weather_ml: +22.6% (n=58) | crypto_raw: n=0, trop tôt | crypto_ml: n=0, trop tôt | equity_raw: n=0, trop tôt | equity_ml: n=0, trop tôt
-**Météo:** poids 0% | 266 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.2/x0.80, ZSQD -0.0/x0.95, EHAM -0.0/x0.79, EFHK +0.1/x0.78, KDAL +0.2/x0.99, RJTT +0.1/x0.83, EPWA +0.2/x0.85, WSSS +0.5/x0.92, WMKK +0.2/x0.88, NZWN +0.9/x1.06, VILK -0.1/x0.77, LTAC +0.2/x0.94, MPMG +0.2/x0.89, KORD +0.2/x0.94, LLBG +0.1/x0.91, RCSS +0.7/x0.96, KSFO +0.1/x0.84, KHOU +0.4/x1.04, ZGSZ +0.0/x0.93, ZSPD +0.5/x1.06, KAUS +0.3/x0.91, KMIA +0.5/x0.93, KDEN -0.1/x1.04, EGLC +0.0/x0.78, OEJN +0.4/x0.85, ZUUU +0.1/x1.09, ZUCK +0.1/x0.92, SAEZ +0.1/x1.00, ZGGG +0.2/x1.07, ZHHH +0.0/x1.17, RKPK +0.1/x1.42, VHHH +0.2/x0.93, KSEA +0.2/x0.84, LFPB +0.1/x1.04, OPKC +0.3/x0.87, SBGR -0.0/x0.82, RKSI +0.2/x0.84, ZBAA +0.5/x0.92, EDDM -0.7/x0.91, LTFM -0.1/x0.82, CYYZ +0.3/x0.87, KLGA +0.2/x0.84, UUWW +0.0/x0.88, FACT +0.1/x0.82, MMMX +0.0/x0.82, LIMC +0.5/x0.93, KATL +0.2/x0.92, LEMD -0.5/x1.23, RPLL +0.2/x1.02
-**ML familles (apprend puis agit si validé hors échantillon):** weather: ACTIF (2970 marchés, 8 dates) | crypto: ACTIF (396 marchés, 8 dates) | equity: ombre (8 marchés, 1 dates)
+**Skill LIVE vs prix (résolutions réelles):** stat: n=0, trop tôt | ml: n=0, trop tôt | gemini: n=0, trop tôt | weather: -150.2% (n=500) | crypto: -49.0% (n=396) | equity: +4.6% (n=8) | final: -0.2% (n=500) | weather_raw: -15538.0% (n=58) | weather_ml: +22.6% (n=58) | crypto_raw: n=0, trop tôt | crypto_ml: n=0, trop tôt | equity_raw: n=0, trop tôt | equity_ml: n=0, trop tôt
+**Météo:** poids 0% | 268 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.2/x0.80, ZSQD -0.0/x0.95, EHAM -0.0/x0.79, EFHK +0.1/x0.78, KDAL +0.2/x0.99, RJTT +0.1/x0.83, EPWA +0.2/x0.85, WSSS +0.5/x0.92, WMKK +0.2/x0.88, NZWN +0.9/x1.06, VILK -0.1/x0.77, LTAC +0.2/x0.94, MPMG +0.2/x0.89, KORD +0.2/x0.94, LLBG +0.1/x0.91, RCSS +0.7/x0.96, KSFO +0.1/x0.84, KHOU +0.4/x1.04, ZGSZ +0.0/x0.93, ZSPD +0.5/x1.06, KAUS +0.3/x0.91, KMIA +0.5/x0.93, KDEN -0.1/x1.04, EGLC +0.0/x0.78, OEJN +0.4/x0.85, ZUUU +0.1/x1.09, ZUCK +0.1/x0.92, SAEZ +0.1/x1.00, ZGGG +0.2/x1.07, ZHHH +0.0/x1.17, RKPK +0.1/x1.42, VHHH +0.2/x0.89, KSEA +0.2/x0.84, LFPB +0.1/x1.04, OPKC +0.3/x0.87, SBGR -0.0/x0.82, RKSI +0.2/x0.84, ZBAA +0.5/x0.92, EDDM -0.8/x0.92, LTFM -0.1/x0.82, CYYZ +0.3/x0.87, KLGA +0.2/x0.84, UUWW +0.0/x0.88, FACT +0.1/x0.82, MMMX +0.0/x0.82, LIMC +0.5/x0.93, KATL +0.2/x0.92, LEMD -0.5/x1.23, RPLL +0.2/x1.02
+**ML familles (apprend puis agit si validé hors échantillon):** weather: ACTIF (2992 marchés, 8 dates) | crypto: ACTIF (396 marchés, 8 dates) | equity: ombre (8 marchés, 1 dates)
 **Crypto:** poids 0% | 8 jours d'échéance résolus (preuve requise: 25)
 **Actions/indices:** poids 30% | 1 jours d'échéance résolus (preuve requise: 25)
 
@@ -25,20 +25,20 @@ Exploration ouverte: 27 paris, $56.82 exposés
 | final | 0.05 | 8 | 50% | +32.0% | 0.4 |  |
 | final | 0.08 | 5 | 40% | -37.0% | -0.9 |  |
 | final | 0.12 | 2 | 50% | -33.3% | -0.5 |  |
-| weather_L0 | 0.02 | 47 | 45% | -6.3% | -0.3 |  |
-| weather_L0 | 0.03 | 43 | 42% | -4.8% | -0.2 |  |
-| weather_L0 | 0.05 | 39 | 36% | -14.2% | -0.5 |  |
-| weather_L0 | 0.08 | 30 | 33% | -36.2% | -1.6 |  |
-| weather_L0 | 0.12 | 24 | 25% | -43.9% | -1.6 |  |
-| weather_L0 | 0.25 | 12 | 17% | -32.8% | -0.6 |  |
-| weather | 0.02 | 47 | 45% | -6.3% | -0.3 |  |
-| weather | 0.03 | 43 | 42% | -4.8% | -0.2 |  |
-| weather | 0.05 | 39 | 36% | -14.2% | -0.5 |  |
-| weather | 0.08 | 30 | 33% | -36.2% | -1.6 |  |
-| weather | 0.12 | 24 | 25% | -43.9% | -1.6 |  |
-| weather | 0.25 | 12 | 17% | -32.8% | -0.6 |  |
+| weather_L0 | 0.02 | 48 | 44% | -8.3% | -0.3 |  |
+| weather_L0 | 0.03 | 44 | 41% | -7.0% | -0.3 |  |
+| weather_L0 | 0.05 | 40 | 35% | -16.3% | -0.6 |  |
+| weather_L0 | 0.08 | 31 | 32% | -38.3% | -1.7 |  |
+| weather_L0 | 0.12 | 25 | 24% | -46.2% | -1.7 |  |
+| weather_L0 | 0.25 | 13 | 15% | -37.9% | -0.8 |  |
+| weather | 0.02 | 48 | 44% | -8.3% | -0.3 |  |
+| weather | 0.03 | 44 | 41% | -7.0% | -0.3 |  |
+| weather | 0.05 | 40 | 35% | -16.3% | -0.6 |  |
+| weather | 0.08 | 31 | 32% | -38.3% | -1.7 |  |
+| weather | 0.12 | 25 | 24% | -46.2% | -1.7 |  |
+| weather | 0.25 | 13 | 15% | -37.9% | -0.8 |  |
 
-**Niches détectées** (labo contrefactuel, 4 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=2.24; 2 moitiés chronologiques positives requises)
+**Niches détectées** (labo contrefactuel, 6 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=2.39; 2 moitiés chronologiques positives requises)
 
 Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut ≥15 événements par cellule).
 
@@ -51,18 +51,18 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $7.66 | 12-07 | exploration equity edge +0.192 |
-| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $1.78 | 12-09 | exploration crypto edge +0.244 |
-| Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $1.57 | 12-10 | exploration crypto edge +0.242 |
-| Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $0.95 | 12-09 | exploration crypto edge +0.199 |
-| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $1.55 | 12-10 | exploration crypto edge +0.198 |
-| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $1.49 | 12-09 | exploration crypto edge +0.197 |
+| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $7.02 | 12-07 | exploration equity edge +0.192 |
+| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $2.22 | 12-09 | exploration crypto edge +0.244 |
+| Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $1.74 | 12-10 | exploration crypto edge +0.242 |
+| Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $1.33 | 12-09 | exploration crypto edge +0.199 |
+| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $1.94 | 12-10 | exploration crypto edge +0.198 |
+| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $1.86 | 12-09 | exploration crypto edge +0.197 |
 | Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $0.87 | 12-12 | exploration crypto edge +0.191 |
-| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $1.86 | 12-11 | exploration crypto edge +0.096 |
+| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $2.02 | 12-11 | exploration crypto edge +0.096 |
 | Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $1.52 | 12-11 | exploration crypto edge +0.249 |
 | Will Tesla (TSLA) close above $400 on December 7? | NO | $2.00 | 0.16 | $1.16 | 12-07 | exploration equity edge +0.082 |
-| Will the highest temperature in New York City be between 54-55°F on December 6? | NO | $2.00 | 0.59 | $0.85 | 12-06 | exploration weather edge +0.285 |
-| S&P 500 (SPY) closes above $720 on December 7? | YES | $2.00 | 0.86 | $1.83 | 12-07 | exploration equity edge +0.130 |
-| Will Google (GOOGL) close above $280 on December 7? | NO | $2.00 | 0.19 | $1.54 | 12-07 | exploration equity edge +0.065 |
-| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $1.49 | 12-12 | exploration crypto edge +0.189 |
+| Will the highest temperature in New York City be between 54-55°F on December 6? | NO | $2.00 | 0.59 | $0.79 | 12-06 | exploration weather edge +0.285 |
+| S&P 500 (SPY) closes above $720 on December 7? | YES | $2.00 | 0.86 | $1.87 | 12-07 | exploration equity edge +0.130 |
+| Will Google (GOOGL) close above $280 on December 7? | NO | $2.00 | 0.19 | $1.13 | 12-07 | exploration equity edge +0.065 |
+| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $1.58 | 12-12 | exploration crypto edge +0.189 |
 | Will Meta (META) close above $630 on December 7? | YES | $2.00 | 0.33 | $2.22 | 12-07 | exploration equity edge +0.072 |
