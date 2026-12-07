@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-07 00:53 UTC
+## Polymarket paper — 2026-12-07 01:02 UTC
 
-Equity $1,007.32 (départ $1,000, +0.7%) | cash $958.23 | 27 paris ouverts | exposition $56.81
+Equity $1,005.76 (départ $1,000, +0.6%) | cash $956.23 | 28 paris ouverts | exposition $58.81
 Paris clos: 23 | taux de réussite 61% | ROI sur mises +9.2%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -13,7 +13,7 @@ Paris clos: 23 | taux de réussite 61% | ROI sur mises +9.2%
 
 **Livre principal:** 13 clos | réussite 54% | P&L $-2.87 | ROI -2.0%
 **Livre exploration:** 10 clos | réussite 70% | P&L $+17.91 | ROI +90.1%
-Exploration ouverte: 27 paris, $56.81 exposés
+Exploration ouverte: 28 paris, $58.81 exposés
 **ROI réalisé par edge d'entrée:** <0.05: n=2, ROI +21.9% | 0.05-0.10: n=10, ROI +43.4% | >=0.10: n=11, ROI -12.6%
 
 **Laboratoire contrefactuel** (1$ par marché résolu, premier instantané, jusqu'au règlement; ✔ VALIDÉ = n≥30, ROI≥3%, t≥1.0; ⚡ SIGNAL = ROI≥15%, n≥5, edge≥0.12)
@@ -51,18 +51,18 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $8.09 | 12-07 | exploration equity edge +0.192 |
-| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $1.66 | 12-09 | exploration crypto edge +0.244 |
+| Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $7.02 | 12-07 | exploration equity edge +0.192 |
+| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $1.60 | 12-09 | exploration crypto edge +0.244 |
 | Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $1.57 | 12-10 | exploration crypto edge +0.242 |
 | Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $0.95 | 12-09 | exploration crypto edge +0.199 |
-| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $1.42 | 12-10 | exploration crypto edge +0.198 |
-| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $1.59 | 12-09 | exploration crypto edge +0.197 |
+| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $1.29 | 12-10 | exploration crypto edge +0.198 |
+| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $1.41 | 12-09 | exploration crypto edge +0.197 |
 | Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $1.04 | 12-12 | exploration crypto edge +0.191 |
-| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $1.80 | 12-11 | exploration crypto edge +0.096 |
-| Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $1.65 | 12-11 | exploration crypto edge +0.249 |
-| Will Tesla (TSLA) close above $400 on December 7? | NO | $2.00 | 0.16 | $1.16 | 12-07 | exploration equity edge +0.082 |
-| Will the highest temperature in New York City be between 54-55°F on December 6? | NO | $2.00 | 0.59 | $0.65 | 12-06 | exploration weather edge +0.285 |
-| S&P 500 (SPY) closes above $720 on December 7? | YES | $2.00 | 0.86 | $1.73 | 12-07 | exploration equity edge +0.130 |
+| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $1.77 | 12-11 | exploration crypto edge +0.096 |
+| Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $1.52 | 12-11 | exploration crypto edge +0.249 |
+| Will Tesla (TSLA) close above $400 on December 7? | NO | $2.00 | 0.16 | $1.55 | 12-07 | exploration equity edge +0.082 |
+| Will the highest temperature in New York City be between 54-55°F on December 6? | NO | $2.00 | 0.59 | $1.33 | 12-06 | exploration weather edge +0.285 |
+| S&P 500 (SPY) closes above $720 on December 7? | YES | $2.00 | 0.86 | $1.83 | 12-07 | exploration equity edge +0.130 |
 | Will Google (GOOGL) close above $280 on December 7? | NO | $2.00 | 0.19 | $1.33 | 12-07 | exploration equity edge +0.065 |
-| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $2.00 | 12-12 | exploration crypto edge +0.189 |
-| Will Meta (META) close above $630 on December 7? | YES | $2.00 | 0.33 | $2.00 | 12-07 | exploration equity edge +0.072 |
+| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $1.21 | 12-12 | exploration crypto edge +0.189 |
+| Will Meta (META) close above $630 on December 7? | YES | $2.00 | 0.33 | $1.48 | 12-07 | exploration equity edge +0.072 |
