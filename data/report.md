@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-07 20:04 UTC
+## Polymarket paper — 2026-12-07 21:04 UTC
 
-Equity $1,011.74 (départ $1,000, +1.2%) | cash $949.50 | 30 paris ouverts | exposition $62.89
+Equity $1,007.83 (départ $1,000, +0.8%) | cash $949.50 | 30 paris ouverts | exposition $62.89
 Paris clos: 29 | taux de réussite 62% | ROI sur mises +7.0%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -53,17 +53,17 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
 | Will NVIDIA (NVDA) close above $140 on December 7? | YES | $5.00 | 0.24 | $0.21 | 12-07 | exploration equity edge +0.192 |
-| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $1.91 | 12-09 | exploration crypto edge +0.244 |
-| Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $2.26 | 12-10 | exploration crypto edge +0.242 |
-| Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $1.14 | 12-09 | exploration crypto edge +0.199 |
-| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $1.42 | 12-10 | exploration crypto edge +0.198 |
-| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $1.22 | 12-09 | exploration crypto edge +0.197 |
-| Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $0.54 | 12-12 | exploration crypto edge +0.191 |
+| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $1.78 | 12-09 | exploration crypto edge +0.244 |
+| Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $2.09 | 12-10 | exploration crypto edge +0.242 |
+| Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $0.76 | 12-09 | exploration crypto edge +0.199 |
+| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $1.29 | 12-10 | exploration crypto edge +0.198 |
+| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $1.07 | 12-09 | exploration crypto edge +0.197 |
+| Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $0.52 | 12-12 | exploration crypto edge +0.191 |
 | Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $2.02 | 12-11 | exploration crypto edge +0.096 |
-| Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $1.65 | 12-11 | exploration crypto edge +0.249 |
-| Will Tesla (TSLA) close above $400 on December 7? | NO | $2.00 | 0.16 | $12.67 | 12-07 | exploration equity edge +0.082 |
-| S&P 500 (SPY) closes above $720 on December 7? | YES | $2.00 | 0.86 | $0.72 | 12-07 | exploration equity edge +0.130 |
+| Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $1.71 | 12-11 | exploration crypto edge +0.249 |
+| Will Tesla (TSLA) close above $400 on December 7? | NO | $2.00 | 0.16 | $12.25 | 12-07 | exploration equity edge +0.082 |
+| S&P 500 (SPY) closes above $720 on December 7? | YES | $2.00 | 0.86 | $0.23 | 12-07 | exploration equity edge +0.130 |
 | Will Google (GOOGL) close above $280 on December 7? | NO | $2.00 | 0.19 | $0.01 | 12-07 | exploration equity edge +0.065 |
 | Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $1.86 | 12-12 | exploration crypto edge +0.189 |
-| Will Meta (META) close above $630 on December 7? | YES | $2.00 | 0.33 | $5.71 | 12-07 | exploration equity edge +0.072 |
-| Will the highest temperature in Warsaw be 1°C on December 7? | NO | $2.00 | 0.32 | $0.09 | 12-07 | exploration weather edge +0.058 |
+| Will Meta (META) close above $630 on December 7? | YES | $2.00 | 0.33 | $5.45 | 12-07 | exploration equity edge +0.072 |
+| Will the highest temperature in Warsaw be 1°C on December 7? | NO | $2.00 | 0.32 | $0.07 | 12-07 | exploration weather edge +0.058 |
