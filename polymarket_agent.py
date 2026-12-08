@@ -92,7 +92,7 @@ FEE = 0.0                      # frais par part; la plupart des marchés n'en on
 # Décision et risque
 EDGE_MIN = float(os.environ.get("EDGE_MIN", str(PROFILE.min_main_edge)))   # 0.08: élimine la zone bruitée 0.03-0.10
 EDGE_SUSPECT = float(os.environ.get("EDGE_SUSPECT", str(PROFILE.max_main_edge)))   # livre principal: edge > 15 pts = probable erreur de parsing/modèle (forts edges météo L0 -> poche signal de l'exploration)
-EXIT_MARGIN = 0.03             # vend si la valeur estimée de la position < prix de sortie - marge
+EXIT_MARGIN = 0.08             # vend si la valeur estimée de la position < prix de sortie - marge
 KELLY_FRAC = 0.25
 MAX_POS_FRAC = 0.02            # par pari
 MAX_EVENT_FRAC = 0.05          # par événement (marchés corrélés)
@@ -711,7 +711,7 @@ def source_weights(state, models):
     if GEMINI_MODE == "blend":
         sk, n = live_skill(state, "gemini")
         if n < LIVE_MIN_N:
-            w["gemini"] = 0.10
+            w["gemini"] = 0.0          # pas de preuve = pas de poids
         elif sk is not None and sk > 0:
             w["gemini"] = W_GEM_MAX * min(1.0, sk / SKILL_FULL)
     tot = sum(w.values())
@@ -1368,7 +1368,12 @@ def run_cycle():
             fn["edge>%.2f(suspect)" % EDGE_SUSPECT] += 1
             continue
         fn["candidat_valide"] += 1
-        ranked.append((si[3], mid, si))
+        _wr = scored[mid].get("wspec")
+        _fr = (((scored[mid].get("wspec") or {}).get("kind") or "weather") if mid in wspec else "generic")
+        _rk = sbr.rank_key(state, _fr, _wr, sbr.candidate_features(_fr, si, mk, _wr), si[3], mk.get("spread"), niche_found)
+        if _rk is None:
+            continue                                   # zone à éviter
+        ranked.append((_rk, mid, si))                  # tri par valeur (preuve, ROI rétréci), plus par edge brut
     audits = 0
     for _, mid, si in sorted(ranked, reverse=True):
         if opened >= MAX_NEW_PER_CYCLE or len(state["positions"]) >= MAX_OPEN:
@@ -1404,7 +1409,7 @@ def run_cycle():
             print(f"[SKIP-NICHE] {mk['q'][:60]} | zone à éviter: {tier_why}")
             fn["zone_a_eviter"] += 1
             continue
-        tier_cap = {0: max(MIN_BET, PROFILE.max_explore_stake), 1: max(MIN_BET, 0.005 * equity)}.get(tier)   # la mise suit la preuve
+        tier_cap = sbr.tier_stake_cap(tier, equity, PROFILE)   # la mise suit la preuve (T1 > T0 pour tous les bots)
         if tier_cap is not None and stake > tier_cap:
             stake = round(tier_cap, 2)
         wts = w_weights if is_w else weights
