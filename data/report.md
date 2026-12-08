@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-08 13:04 UTC
+## Polymarket paper — 2026-12-08 14:06 UTC
 
-Equity $1,007.20 (départ $1,000, +0.7%) | cash $970.48 | 27 paris ouverts | exposition $53.89
+Equity $1,005.36 (départ $1,000, +0.5%) | cash $970.48 | 27 paris ouverts | exposition $53.89
 Paris clos: 40 | taux de réussite 60% | ROI sur mises +12.1%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -60,18 +60,18 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $1.54 | 12-09 | exploration crypto edge +0.244 |
+| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $1.23 | 12-09 | exploration crypto edge +0.244 |
 | Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $2.09 | 12-10 | exploration crypto edge +0.242 |
-| Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $0.27 | 12-09 | exploration crypto edge +0.199 |
-| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $0.90 | 12-10 | exploration crypto edge +0.198 |
-| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $0.53 | 12-09 | exploration crypto edge +0.197 |
+| Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $0.23 | 12-09 | exploration crypto edge +0.199 |
+| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $0.77 | 12-10 | exploration crypto edge +0.198 |
+| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $0.48 | 12-09 | exploration crypto edge +0.197 |
 | Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $0.35 | 12-12 | exploration crypto edge +0.191 |
-| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $2.08 | 12-11 | exploration crypto edge +0.096 |
+| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $1.98 | 12-11 | exploration crypto edge +0.096 |
 | Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $2.10 | 12-11 | exploration crypto edge +0.249 |
-| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $1.77 | 12-12 | exploration crypto edge +0.189 |
-| Will the price of Bitcoin be between $44,000 and $46,000 on December 13? | YES | $2.00 | 0.18 | $1.60 | 12-13 | exploration crypto edge +0.240 |
+| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $1.67 | 12-12 | exploration crypto edge +0.189 |
+| Will the price of Bitcoin be between $44,000 and $46,000 on December 13? | YES | $2.00 | 0.18 | $1.71 | 12-13 | exploration crypto edge +0.240 |
 | Will the price of Bitcoin be above $54,000 on December 13? | YES | $2.00 | 0.12 | $0.96 | 12-13 | exploration crypto edge +0.142 |
-| Will the highest temperature in Warsaw be 3°C on December 8? | NO | $2.00 | 0.33 | $0.06 | 12-08 | exploration weather edge +0.049 |
-| Will the highest temperature in London be 10°C on December 8? | NO | $2.00 | 0.41 | $1.19 | 12-08 | exploration weather edge +0.050 |
+| Will the highest temperature in Warsaw be 3°C on December 8? | NO | $2.00 | 0.33 | $0.03 | 12-08 | exploration weather edge +0.049 |
+| Will the highest temperature in London be 10°C on December 8? | NO | $2.00 | 0.41 | $1.48 | 12-08 | exploration weather edge +0.050 |
 | Will the highest temperature in Ankara be -1°C on December 8? | NO | $2.00 | 0.70 | $2.83 | 12-08 | exploration weather edge +0.082 |
-| Will the highest temperature in Madrid be 13°C on December 8? | NO | $2.00 | 0.39 | $1.87 | 12-08 | exploration weather edge +0.126 |
+| Will the highest temperature in Madrid be 13°C on December 8? | NO | $2.00 | 0.39 | $0.57 | 12-08 | exploration weather edge +0.126 |
