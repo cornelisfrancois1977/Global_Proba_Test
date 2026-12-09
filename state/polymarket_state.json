@@ -13,7 +13,7 @@
    "opened": "2026-12-06",
    "p_final": 0.16323282972069086,
    "edge": 0.041767170279309096,
-   "mark": 0.12,
+   "mark": 0.09999999999999998,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -73,7 +73,7 @@
    "opened": "2026-12-06",
    "p_final": 0.17883691368146448,
    "edge": 0.046163086318535496,
-   "mark": 0.98,
+   "mark": 0.981,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -93,7 +93,7 @@
    "opened": "2026-12-06",
    "p_final": 0.35710322036238706,
    "edge": 0.24210322036238707,
-   "mark": 0.34,
+   "mark": 0.36,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -113,7 +113,7 @@
    "opened": "2026-12-06",
    "p_final": 0.35307373661939345,
    "edge": 0.19807373661939345,
-   "mark": 0.088,
+   "mark": 0.098,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -153,7 +153,7 @@
    "opened": "2026-12-06",
    "p_final": 0.740554557110331,
    "edge": 0.095554557110331,
-   "mark": 0.86,
+   "mark": 0.88,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -173,7 +173,7 @@
    "opened": "2026-12-06",
    "p_final": 0.564031009915309,
    "edge": 0.24903100991530897,
-   "mark": 0.34,
+   "mark": 0.33,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -193,7 +193,7 @@
    "opened": "2026-12-06",
    "p_final": 0.3886142726076852,
    "edge": 0.23261427260768522,
-   "mark": 0.01,
+   "mark": 0.005,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -213,7 +213,7 @@
    "opened": "2026-12-07",
    "p_final": 0.403550279318088,
    "edge": 0.18855027931808802,
-   "mark": 0.29,
+   "mark": 0.31,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -233,7 +233,7 @@
    "opened": "2026-12-07",
    "p_final": 0.415132626110122,
    "edge": 0.240132626110122,
-   "mark": 0.05,
+   "mark": 0.04,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -273,7 +273,7 @@
    "opened": "2026-12-08",
    "p_final": 0.5049625391291144,
    "edge": 0.24996253912911437,
-   "mark": 0.12,
+   "mark": 0.13,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -293,7 +293,7 @@
    "opened": "2026-12-08",
    "p_final": 0.33925191349401657,
    "edge": 0.20425191349401656,
-   "mark": 0.024,
+   "mark": 0.022,
    "family": "explore_crypto",
    "explore": true,
    "audit": "NONE",
@@ -313,7 +313,7 @@
    "opened": "2026-12-09",
    "p_final": 0.24832149908351298,
    "edge": 0.3066785009164871,
-   "mark": 0.0010000000000000009,
+   "mark": 0.0,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -460,7 +460,7 @@
    "opened": "2026-12-09",
    "p_final": 0.5110868887649982,
    "edge": 0.33608688876499815,
-   "mark": 0.18,
+   "mark": 0.23,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -481,7 +481,7 @@
    "opened": "2026-12-09",
    "p_final": 0.30517608724145506,
    "edge": 0.19217608724145507,
-   "mark": 0.057,
+   "mark": 0.056,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -502,7 +502,7 @@
    "opened": "2026-12-09",
    "p_final": 0.39399620348966113,
    "edge": 0.16100379651033891,
-   "mark": 0.44499999999999995,
+   "mark": 0.42000000000000004,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -523,7 +523,7 @@
    "opened": "2026-12-09",
    "p_final": 0.3924092824468791,
    "edge": 0.09259071755312087,
-   "mark": 0.515,
+   "mark": 0.43999999999999995,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -1705,7 +1705,7 @@
    "ver": null,
    "tier": null,
    "outcome": "YES",
-   "comment": null
+   "comment": "Bon trade : edge valid\u00e9 et bonne calibration du mod\u00e8le crypto. La probabilit\u00e9 initiale sous-estimait la hausse rapide. Le\u00e7on : maintenir cette approche exploratoire sur la volatilit\u00e9 \u00e0 court terme."
   },
   {
    "id": "7537896",
@@ -1755,82 +1755,10 @@
    "ver": null,
    "tier": null,
    "outcome": "NO",
-   "comment": null
+   "comment": "Erreur de mod\u00e8le : mauvaise calibration de la probabilit\u00e9 sur une fourchette de prix crypto \u00e9troite. Le\u00e7on : affiner la volatilit\u00e9 historique avant de parier sur des bornes pr\u00e9cises."
   }
  ],
  "pending_eval": {
-  "7537861": {
-   "ts": 1796299252.051248,
-   "p_mkt": 0.3335,
-   "crypto": 0.3275608583155915,
-   "gemini": null,
-   "final": 0.33260569471349394,
-   "x": null,
-   "wspec": {
-    "kind": "crypto",
-    "asset": "BTC",
-    "mode": "below",
-    "lo": null,
-    "hi": 50000.0,
-    "strike": null,
-    "end_ts": 1796835600.0,
-    "date": "2026-12-09",
-    "start_ts": null,
-    "src": "binance",
-    "spot": 52503.52,
-    "tau_h": 148.95,
-    "vol_ann": 0.853,
-    "iv_ann": 0.712
-   }
-  },
-  "7537871": {
-   "ts": 1796299252.051248,
-   "p_mkt": 0.065,
-   "crypto": 0.056715146304193276,
-   "gemini": null,
-   "final": 0.0636890836099344,
-   "x": null,
-   "wspec": {
-    "kind": "crypto",
-    "asset": "BTC",
-    "mode": "between",
-    "lo": 58000.0,
-    "hi": 60000.0,
-    "strike": null,
-    "end_ts": 1796835600.0,
-    "date": "2026-12-09",
-    "start_ts": null,
-    "src": "binance",
-    "spot": 52503.52,
-    "tau_h": 148.95,
-    "vol_ann": 0.853,
-    "iv_ann": 0.712
-   }
-  },
-  "7537863": {
-   "ts": 1796302842.630424,
-   "p_mkt": 0.1305,
-   "crypto": 0.15203167788191457,
-   "gemini": null,
-   "final": 0.13355601351702537,
-   "x": null,
-   "wspec": {
-    "kind": "crypto",
-    "asset": "BTC",
-    "mode": "between",
-    "lo": 50000.0,
-    "hi": 52000.0,
-    "strike": null,
-    "end_ts": 1796835600.0,
-    "date": "2026-12-09",
-    "start_ts": null,
-    "src": "binance",
-    "spot": 51561.37,
-    "tau_h": 147.96,
-    "vol_ann": 0.922,
-    "iv_ann": 0.808
-   }
-  },
   "7561344": {
    "ts": 1796374840.854191,
    "p_mkt": 0.9855,
@@ -11029,36 +10957,6 @@
    "dl": 0.1244040262395585,
    "ev": "1521092"
   },
-  "7651292": {
-   "ts": 1796806845.078472,
-   "p_mkt": 0.9995,
-   "weather": 0.995,
-   "weather_raw": 0.995,
-   "weather_ml": 0.995,
-   "gemini": null,
-   "final": 0.9989999999999999,
-   "x": null,
-   "wspec": {
-    "city": "tokyo",
-    "icao": "RJTT",
-    "unit": "C",
-    "date": "2026-12-09",
-    "lo": 15,
-    "hi": 15,
-    "mu_c": 14.199999999999998,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 15.0,
-    "ml_active": true
-   },
-   "ask": 1.0,
-   "bid": 0.999,
-   "liq": 3149.52289,
-   "spread": 0.0010000000000000009,
-   "dl": 0.12440402487361872,
-   "ev": "1521093"
-  },
   "7651331": {
    "ts": 1796806845.078472,
    "p_mkt": 0.0005,
@@ -15083,6 +14981,12 @@
    "equity": 1001.65,
    "cash": 960.32,
    "open": 26
+  },
+  {
+   "date": "2026-12-09",
+   "equity": 1002.27,
+   "cash": 960.32,
+   "open": 26
   }
  ],
  "eval": {
@@ -15090,22 +14994,6 @@
   "ml": [],
   "gemini": [],
   "final": [
-   [
-    0.2209,
-    0.2209
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
    [
     1e-06,
     0.0
@@ -17089,21 +16977,25 @@
    [
     1e-06,
     0.0
+   ],
+   [
+    0.004056,
+    0.004225
+   ],
+   [
+    0.110627,
+    0.111222
+   ],
+   [
+    0.750725,
+    0.75603
+   ],
+   [
+    1e-06,
+    0.0
    ]
   ],
   "crypto": [
-   [
-    6.9e-05,
-    0.000342
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2e-06
-   ],
    [
     2.5e-05,
     1e-06
@@ -19091,14 +18983,21 @@
    [
     0.086239,
     0.094249
+   ],
+   [
+    0.003217,
+    0.004225
+   ],
+   [
+    0.107296,
+    0.111222
+   ],
+   [
+    0.71905,
+    0.75603
    ]
   ],
   "weather": [
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
    [
     2.5e-05,
     0.0,
@@ -21593,6 +21492,11 @@
     2.5e-05,
     0.0,
     0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
    ]
   ],
   "equity": [
@@ -21814,10 +21718,6 @@
    ]
   ],
   "weather_raw": [
-   [
-    2.5e-05,
-    0.0
-   ],
    [
     2.5e-05,
     0.0
@@ -23813,13 +23713,13 @@
    [
     2.5e-05,
     0.0
-   ]
-  ],
-  "weather_ml": [
+   ],
    [
     2.5e-05,
     0.0
-   ],
+   ]
+  ],
+  "weather_ml": [
    [
     2.5e-05,
     0.0
@@ -25815,6 +25715,10 @@
    [
     2.5e-05,
     0.0
+   ],
+   [
+    2.5e-05,
+    0.0
    ]
   ]
  },
@@ -27481,15 +27385,15 @@
    }
   },
   "2026-12-09": {
-   "equity": 1001.65,
+   "equity": 1002.27,
    "skill": {
     "stat": null,
     "ml": null,
     "weather": 0.0457,
-    "crypto": -0.301,
+    "crypto": -0.2951,
     "equity": -0.9665,
     "gemini": null,
-    "final": 0.0031
+    "final": 0.0038
    },
    "n": {
     "stat": 0,
@@ -27512,22 +27416,22 @@
  },
  "fam_ml": {
   "weather": {
-   "n": 4277,
+   "n": 4278,
    "n_dates": 11,
    "active": true,
    "reason": "valid\u00e9 hors \u00e9chantillon",
    "b_raw": 0.0292,
    "b_ml": 0.015,
-   "b_mkt": 0.0136
+   "b_mkt": 0.0135
   },
   "crypto": {
-   "n": 525,
+   "n": 528,
    "n_dates": 11,
    "active": true,
    "reason": "valid\u00e9 hors \u00e9chantillon",
-   "b_raw": 0.1354,
-   "b_ml": 0.0944,
-   "b_mkt": 0.1338
+   "b_raw": 0.1366,
+   "b_ml": 0.0951,
+   "b_mkt": 0.1352
   },
   "equity": {
    "n": 54,
@@ -27554,7 +27458,7 @@
   "2026-12-08",
   "2026-12-09"
  ],
- "weather_events": 384,
+ "weather_events": 385,
  "weather_cal": {
   "KLAX": [
    [
@@ -27737,6 +27641,10 @@
    ],
    [
     -1.867,
+    1.2
+   ],
+   [
+    0.8,
     1.2
    ]
   ],
@@ -31597,11 +31505,6 @@
    [
     2.5e-05,
     2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
     1e-06
    ],
    [
@@ -32583,6 +32486,11 @@
     2.5e-05,
     2.5e-05,
     0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
    ]
   ]
  },
@@ -32594,7 +32502,7 @@
    "postmortem:EMPTY": 1
   },
   "2026-12-09": {
-   "postmortem:OK": 7,
+   "postmortem:OK": 9,
    "postmortem:EMPTY": 2
   }
  },
