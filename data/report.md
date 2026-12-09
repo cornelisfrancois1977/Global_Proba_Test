@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-09 14:02 UTC
+## Polymarket paper — 2026-12-09 15:02 UTC
 
-Equity $990.24 (départ $1,000, -1.0%) | cash $962.15 | 25 paris ouverts | exposition $49.90
+Equity $995.38 (départ $1,000, -0.5%) | cash $958.17 | 27 paris ouverts | exposition $53.88
 Paris clos: 51 | taux de réussite 55% | ROI sur mises +5.4%
 
 **Poids appris:** stat 0%, ml 48%, gemini 0% (le prix garde 52%)
@@ -13,7 +13,7 @@ Paris clos: 51 | taux de réussite 55% | ROI sur mises +5.4%
 
 **Livre principal:** 13 clos | réussite 54% | P&L $-2.87 | ROI -2.0%
 **Livre exploration:** 38 clos | réussite 55% | P&L $+14.90 | ROI +18.9%
-Exploration ouverte: 25 paris, $49.90 exposés
+Exploration ouverte: 27 paris, $53.88 exposés
 **ROI réalisé par edge d'entrée:** <0.05: n=8, ROI +20.0% | 0.05-0.10: n=21, ROI +46.9% | >=0.10: n=22, ROI -24.5%
 
 **Laboratoire contrefactuel** (1$ par marché résolu, premier instantané, jusqu'au règlement; ✔ VALIDÉ = n≥30, ROI≥3%, t≥1.0; ⚡ SIGNAL = ROI≥15%, n≥5, edge≥0.12)
@@ -62,18 +62,18 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $1.10 | 12-09 | exploration crypto edge +0.244 |
-| Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $4.17 | 12-10 | exploration crypto edge +0.242 |
-| Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $0.10 | 12-09 | exploration crypto edge +0.199 |
-| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $0.85 | 12-10 | exploration crypto edge +0.198 |
-| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $0.68 | 12-09 | exploration crypto edge +0.197 |
-| Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $0.03 | 12-12 | exploration crypto edge +0.191 |
-| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $2.36 | 12-11 | exploration crypto edge +0.096 |
-| Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $2.48 | 12-11 | exploration crypto edge +0.249 |
-| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $2.33 | 12-12 | exploration crypto edge +0.189 |
-| Will the price of Bitcoin be between $44,000 and $46,000 on December 13? | YES | $2.00 | 0.18 | $1.03 | 12-13 | exploration crypto edge +0.240 |
-| Will the price of Bitcoin be above $54,000 on December 13? | YES | $2.00 | 0.12 | $1.92 | 12-13 | exploration crypto edge +0.142 |
-| Will the price of Ethereum be between $1,300 and $1,400 on December 14? | YES | $2.00 | 0.26 | $1.33 | 12-14 | exploration crypto edge +0.250 |
-| Will the price of Bitcoin be between $42,000 and $44,000 on December 14? | YES | $2.00 | 0.14 | $0.89 | 12-14 | exploration crypto edge +0.204 |
-| Will the highest temperature in Paris be 12°C on December 9? | NO | $2.00 | 0.44 | $0.40 | 12-09 | exploration weather edge +0.307 |
+| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $4.73 | 12-09 | exploration crypto edge +0.244 |
+| Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $4.70 | 12-10 | exploration crypto edge +0.242 |
+| Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $0.08 | 12-09 | exploration crypto edge +0.199 |
+| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $1.92 | 12-10 | exploration crypto edge +0.198 |
+| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $1.16 | 12-09 | exploration crypto edge +0.197 |
+| Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $0.05 | 12-12 | exploration crypto edge +0.191 |
+| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $2.73 | 12-11 | exploration crypto edge +0.096 |
+| Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $1.90 | 12-11 | exploration crypto edge +0.249 |
+| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $2.88 | 12-12 | exploration crypto edge +0.189 |
+| Will the price of Bitcoin be between $44,000 and $46,000 on December 13? | YES | $2.00 | 0.18 | $0.69 | 12-13 | exploration crypto edge +0.240 |
+| Will the price of Bitcoin be above $54,000 on December 13? | YES | $2.00 | 0.12 | $2.88 | 12-13 | exploration crypto edge +0.142 |
+| Will the price of Ethereum be between $1,300 and $1,400 on December 14? | YES | $2.00 | 0.26 | $0.94 | 12-14 | exploration crypto edge +0.250 |
+| Will the price of Bitcoin be between $42,000 and $44,000 on December 14? | YES | $2.00 | 0.14 | $0.44 | 12-14 | exploration crypto edge +0.204 |
+| Will the highest temperature in Paris be 12°C on December 9? | NO | $2.00 | 0.44 | $0.11 | 12-09 | exploration weather edge +0.307 |
 | Will the highest temperature in Warsaw be 1°C on December 9? | NO | $2.00 | 0.26 | $0.01 | 12-09 | exploration weather edge +0.255 |
