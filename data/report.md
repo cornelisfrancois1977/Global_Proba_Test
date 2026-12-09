@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-09 12:02 UTC
+## Polymarket paper — 2026-12-09 13:03 UTC
 
-Equity $990.44 (départ $1,000, -1.0%) | cash $962.15 | 25 paris ouverts | exposition $49.90
+Equity $992.74 (départ $1,000, -0.7%) | cash $962.15 | 25 paris ouverts | exposition $49.90
 Paris clos: 51 | taux de réussite 55% | ROI sur mises +5.4%
 
 **Poids appris:** stat 0%, ml 48%, gemini 0% (le prix garde 52%)
@@ -62,18 +62,18 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $0.38 | 12-09 | exploration crypto edge +0.244 |
-| Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $2.78 | 12-10 | exploration crypto edge +0.242 |
+| Will the price of Ethereum be above $1,500 on December 9? | YES | $2.00 | 0.33 | $1.35 | 12-09 | exploration crypto edge +0.244 |
+| Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $4.00 | 12-10 | exploration crypto edge +0.242 |
 | Will the price of Ethereum be between $1,600 and $1,700 on December 9? | YES | $2.00 | 0.11 | $0.10 | 12-09 | exploration crypto edge +0.199 |
-| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $0.46 | 12-10 | exploration crypto edge +0.198 |
-| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $0.32 | 12-09 | exploration crypto edge +0.197 |
+| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $0.75 | 12-10 | exploration crypto edge +0.198 |
+| Will the price of Bitcoin be above $52,000 on December 9? | YES | $2.00 | 0.13 | $1.07 | 12-09 | exploration crypto edge +0.197 |
 | Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $0.17 | 12-12 | exploration crypto edge +0.191 |
-| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $2.11 | 12-11 | exploration crypto edge +0.096 |
+| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $2.33 | 12-11 | exploration crypto edge +0.096 |
 | Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $2.48 | 12-11 | exploration crypto edge +0.249 |
-| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $1.77 | 12-12 | exploration crypto edge +0.189 |
-| Will the price of Bitcoin be between $44,000 and $46,000 on December 13? | YES | $2.00 | 0.18 | $1.49 | 12-13 | exploration crypto edge +0.240 |
-| Will the price of Bitcoin be above $54,000 on December 13? | YES | $2.00 | 0.12 | $0.96 | 12-13 | exploration crypto edge +0.142 |
-| Will the price of Ethereum be between $1,300 and $1,400 on December 14? | YES | $2.00 | 0.26 | $1.73 | 12-14 | exploration crypto edge +0.250 |
+| Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $2.14 | 12-12 | exploration crypto edge +0.189 |
+| Will the price of Bitcoin be between $44,000 and $46,000 on December 13? | YES | $2.00 | 0.18 | $1.03 | 12-13 | exploration crypto edge +0.240 |
+| Will the price of Bitcoin be above $54,000 on December 13? | YES | $2.00 | 0.12 | $1.92 | 12-13 | exploration crypto edge +0.142 |
+| Will the price of Ethereum be between $1,300 and $1,400 on December 14? | YES | $2.00 | 0.26 | $1.49 | 12-14 | exploration crypto edge +0.250 |
 | Will the price of Bitcoin be between $42,000 and $44,000 on December 14? | YES | $2.00 | 0.14 | $0.74 | 12-14 | exploration crypto edge +0.204 |
-| Will the highest temperature in Paris be 12°C on December 9? | NO | $2.00 | 0.44 | $0.36 | 12-09 | exploration weather edge +0.307 |
-| Will the highest temperature in Warsaw be 1°C on December 9? | NO | $2.00 | 0.26 | $0.09 | 12-09 | exploration weather edge +0.255 |
+| Will the highest temperature in Paris be 12°C on December 9? | NO | $2.00 | 0.44 | $0.22 | 12-09 | exploration weather edge +0.307 |
+| Will the highest temperature in Warsaw be 1°C on December 9? | NO | $2.00 | 0.26 | $0.02 | 12-09 | exploration weather edge +0.255 |
