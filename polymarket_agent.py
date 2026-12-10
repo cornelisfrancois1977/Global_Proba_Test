@@ -69,6 +69,11 @@ CLOB = "https://clob.polymarket.com"
 DRY_RUN = os.environ.get("DRY_RUN", "0") == "1"
 BANKROLL0 = float(os.environ.get("PAPER_BANKROLL", "1000"))
 STRATEGY_VERSION = os.environ.get("STRATEGY_VERSION", "2026-12-08-learn1")   # étiquette portée par chaque pari: permet de comparer avant/après un changement
+# Exploration = collecte de données: par défaut RIEN n'y est retiré (zones « à éviter » et quarantaine ne s'appliquent qu'au livre principal). 1 pour les activer.
+REAL_MONEY = os.environ.get("REAL_MONEY", "0") == "1"      # passer à 1 en argent réel: active les filtres d'exploration ci-dessous
+EXPLORE_ANTI_NICHE = os.environ.get("EXPLORE_ANTI_NICHE", "1" if REAL_MONEY else "0") == "1"
+EXPLORE_QUARANTINE = os.environ.get("EXPLORE_QUARANTINE", "1" if REAL_MONEY else "0") == "1"
+EXPLORE_BREAKER = os.environ.get("EXPLORE_BREAKER", "1") == "1"   # frein de sécurité: pas de nouvelles positions d'exploration si les pertes dépassent 5 % du capital sur 30 j
 PROFILE = _dc_replace(sbr.BOT_2_PROFILE, bankroll=BANKROLL0)   # règles communes: shared_bot_rules.py
 STATE_FILE = "state/polymarket_state.json"
 TRAIN_FILE = "data/train.csv"
@@ -92,7 +97,7 @@ FEE = 0.0                      # frais par part; la plupart des marchés n'en on
 # Décision et risque
 EDGE_MIN = float(os.environ.get("EDGE_MIN", str(PROFILE.min_main_edge)))   # 0.08: élimine la zone bruitée 0.03-0.10
 EDGE_SUSPECT = float(os.environ.get("EDGE_SUSPECT", str(PROFILE.max_main_edge)))   # livre principal: edge > 15 pts = probable erreur de parsing/modèle (forts edges météo L0 -> poche signal de l'exploration)
-EXIT_MARGIN = 0.08             # vend si la valeur estimée de la position < prix de sortie - marge
+EXIT_MARGIN = 0.03             # vend si la valeur estimée de la position < prix de sortie - marge
 KELLY_FRAC = 0.25
 MAX_POS_FRAC = 0.02            # par pari
 MAX_EVENT_FRAC = 0.05          # par événement (marchés corrélés)
@@ -711,7 +716,7 @@ def source_weights(state, models):
     if GEMINI_MODE == "blend":
         sk, n = live_skill(state, "gemini")
         if n < LIVE_MIN_N:
-            w["gemini"] = 0.0          # pas de preuve = pas de poids
+            w["gemini"] = 0.10
         elif sk is not None and sk > 0:
             w["gemini"] = W_GEM_MAX * min(1.0, sk / SKILL_FULL)
     tot = sum(w.values())
@@ -1368,12 +1373,7 @@ def run_cycle():
             fn["edge>%.2f(suspect)" % EDGE_SUSPECT] += 1
             continue
         fn["candidat_valide"] += 1
-        _wr = scored[mid].get("wspec")
-        _fr = (((scored[mid].get("wspec") or {}).get("kind") or "weather") if mid in wspec else "generic")
-        _rk = sbr.rank_key(state, _fr, _wr, sbr.candidate_features(_fr, si, mk, _wr), si[3], mk.get("spread"), niche_found)
-        if _rk is None:
-            continue                                   # zone à éviter
-        ranked.append((_rk, mid, si))                  # tri par valeur (preuve, ROI rétréci), plus par edge brut
+        ranked.append((si[3], mid, si))
     audits = 0
     for _, mid, si in sorted(ranked, reverse=True):
         if opened >= MAX_NEW_PER_CYCLE or len(state["positions"]) >= MAX_OPEN:
@@ -1409,7 +1409,7 @@ def run_cycle():
             print(f"[SKIP-NICHE] {mk['q'][:60]} | zone à éviter: {tier_why}")
             fn["zone_a_eviter"] += 1
             continue
-        tier_cap = sbr.tier_stake_cap(tier, equity, PROFILE)   # la mise suit la preuve (T1 > T0 pour tous les bots)
+        tier_cap = {0: max(MIN_BET, PROFILE.max_explore_stake), 1: max(MIN_BET, 0.005 * equity)}.get(tier)   # la mise suit la preuve
         if tier_cap is not None and stake > tier_cap:
             stake = round(tier_cap, 2)
         wts = w_weights if is_w else weights
@@ -1479,6 +1479,11 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
     """Petits paris papier sur les sources brutes (météo; ML/Gemini en générique), hors blend et hors audit Gemini.
     Le seuil d'edge vient du laboratoire SIM quand la cellule est prouvée (mise doublée), sinon EXPLORE_EDGE_MIN.
     Tenus jusqu'au règlement (pas de sortie par le modèle). Un seul pari par événement."""
+    if EXPLORE_BREAKER:
+        br_ = sbr.explore_breaker(state, PROFILE, now_utc().timestamp(), state.get("bankroll0", BANKROLL0))
+        if br_["tripped"]:
+            print(f"[EXPLORE-BREAKER] exploration en pause: P&L {br_['pnl']:+.2f}$ sur {PROFILE.explore_breaker_days} j (limite -{br_['limit']:.2f}$). Le labo contrefactuel continue.")
+            return 0
     open_x = [p for p in state["positions"].values() if p.get("explore")]
     exp_x = sum(p["cost"] for p in open_x)
     cands = []
@@ -1540,12 +1545,12 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             fx["evenement_deja_pris"] += 1
             continue
         _w = scored[mid].get("wspec")
-        anti = sbr.in_anti_niche(state, src, _w, sbr.candidate_features(src, si, mk, _w), niche_found)
+        anti = sbr.in_anti_niche(state, src, _w, sbr.candidate_features(src, si, mk, _w), niche_found) if EXPLORE_ANTI_NICHE else None
         if anti:
             fx["zone_a_eviter"] += 1
             print(f"[SKIP-NICHE] {mk['q'][:60]} | zone à éviter: {anti}")
             continue
-        q_ok, q_cap, _ = sbr.quarantine_gate(state, f"explore_{src}", PROFILE, now_utc().timestamp())
+        q_ok, q_cap, _ = sbr.quarantine_gate(state, f"explore_{src}", PROFILE, now_utc().timestamp()) if EXPLORE_QUARANTINE else (True, None, "")
         if not q_ok:
             fx["quarantaine"] += 1
             continue
