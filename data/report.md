@@ -1,19 +1,19 @@
-## Polymarket paper — 2026-12-10 07:01 UTC
+## Polymarket paper — 2026-12-10 08:03 UTC
 
-Equity $995.14 (départ $1,000, -0.5%) | cash $961.41 | 23 paris ouverts | exposition $45.89
+Equity $992.22 (départ $1,000, -0.8%) | cash $959.43 | 24 paris ouverts | exposition $47.87
 Paris clos: 61 | taux de réussite 51% | ROI sur mises +3.0%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
 **Skill backtest vs prix (Brier):** {'platt': -0.0129, 'logit': 0.0286, 'hgb': -0.0269} sur 250 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: n=0, trop tôt | ml: n=0, trop tôt | gemini: n=0, trop tôt | weather: -58.1% (n=500) | crypto: -29.5% (n=500) | equity: -96.7% (n=54) | final: +0.4% (n=500) | weather_raw: -222.9% (n=500) | weather_ml: -4.9% (n=500) | crypto_raw: n=0, trop tôt | crypto_ml: n=0, trop tôt | equity_raw: n=0, trop tôt | equity_ml: n=0, trop tôt
-**Météo:** poids 0% | 405 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.1/x0.77, ZSQD -0.0/x0.95, EHAM -0.1/x0.73, EFHK +0.1/x0.73, KDAL +0.4/x0.94, RJTT +0.1/x0.87, EPWA +0.2/x0.77, WSSS +0.6/x0.85, WMKK +0.2/x0.88, NZWN +1.1/x0.96, VILK +0.0/x0.75, LTAC +0.3/x0.91, MPMG +0.4/x0.85, KORD +0.1/x0.90, LLBG +0.2/x0.85, RCSS +0.9/x0.88, KSFO +0.1/x0.77, KHOU +0.3/x0.94, ZGSZ +0.1/x0.86, ZSPD +0.5/x0.97, KAUS +0.1/x0.91, KMIA +0.5/x0.86, KDEN -0.0/x1.00, EGLC +0.1/x0.75, OEJN +0.5/x0.77, ZUUU +0.3/x1.08, ZUCK -0.0/x0.88, SAEZ -0.0/x0.93, ZGGG +0.2/x1.07, ZHHH -0.1/x1.09, RKPK +0.1/x1.29, VHHH +0.1/x0.86, KSEA +0.3/x0.79, LFPB -0.0/x1.16, OPKC +0.3/x0.82, SBGR -0.0/x0.77, RKSI +0.2/x0.78, ZBAA +0.4/x0.91, EDDM -0.9/x1.01, LTFM +0.0/x0.81, CYYZ +0.4/x0.76, KLGA +0.3/x0.79, UUWW +0.1/x0.82, FACT +0.2/x0.85, MMMX -0.0/x0.78, LIMC +0.6/x0.85, KATL +0.1/x0.85, LEMD -0.2/x1.27, RPLL +0.2/x1.02
-**ML familles (apprend puis agit si validé hors échantillon):** weather: ACTIF (4518 marchés, 11 dates) | crypto: ACTIF (528 marchés, 11 dates) | equity: ombre (54 marchés, 2 dates)
+**Skill LIVE vs prix (résolutions réelles):** stat: n=0, trop tôt | ml: n=0, trop tôt | gemini: n=0, trop tôt | weather: -58.2% (n=500) | crypto: -29.5% (n=500) | equity: -96.7% (n=54) | final: +0.4% (n=500) | weather_raw: -223.3% (n=500) | weather_ml: -4.9% (n=500) | crypto_raw: n=0, trop tôt | crypto_ml: n=0, trop tôt | equity_raw: n=0, trop tôt | equity_ml: n=0, trop tôt
+**Météo:** poids 0% | 409 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.1/x0.77, ZSQD -0.0/x0.95, EHAM -0.1/x0.73, EFHK +0.1/x0.73, KDAL +0.4/x0.91, RJTT +0.1/x0.87, EPWA +0.2/x0.77, WSSS +0.6/x0.85, WMKK +0.2/x0.88, NZWN +1.1/x0.96, VILK +0.0/x0.75, LTAC +0.3/x0.91, MPMG +0.4/x0.85, KORD +0.1/x0.87, LLBG +0.2/x0.85, RCSS +0.9/x0.88, KSFO +0.1/x0.77, KHOU +0.3/x0.91, ZGSZ +0.1/x0.86, ZSPD +0.5/x0.97, KAUS +0.1/x0.89, KMIA +0.5/x0.86, KDEN -0.0/x1.00, EGLC +0.1/x0.75, OEJN +0.5/x0.77, ZUUU +0.3/x1.08, ZUCK -0.0/x0.88, SAEZ -0.0/x0.93, ZGGG +0.2/x1.07, ZHHH -0.1/x1.09, RKPK +0.1/x1.29, VHHH +0.1/x0.86, KSEA +0.3/x0.79, LFPB -0.0/x1.16, OPKC +0.3/x0.82, SBGR -0.0/x0.77, RKSI +0.2/x0.78, ZBAA +0.4/x0.91, EDDM -0.9/x1.01, LTFM +0.0/x0.81, CYYZ +0.4/x0.76, KLGA +0.3/x0.79, UUWW +0.1/x0.82, FACT +0.2/x0.85, MMMX -0.0/x0.78, LIMC +0.6/x0.85, KATL +0.1/x0.85, LEMD -0.2/x1.27, RPLL +0.2/x1.02
+**ML familles (apprend puis agit si validé hors échantillon):** weather: ACTIF (4562 marchés, 11 dates) | crypto: ACTIF (528 marchés, 11 dates) | equity: ombre (54 marchés, 2 dates)
 **Crypto:** poids 0% | 11 jours d'échéance résolus (preuve requise: 25)
 **Actions/indices:** poids 0% | 2 jours d'échéance résolus (preuve requise: 25)
 
 **Livre principal:** 13 clos | réussite 54% | P&L $-2.87 | ROI -2.0%
 **Livre exploration:** 48 clos | réussite 50% | P&L $+10.14 | ROI +10.3%
-Exploration ouverte: 23 paris, $45.89 exposés
+Exploration ouverte: 24 paris, $47.87 exposés
 **ROI réalisé par edge d'entrée:** <0.05: n=9, ROI +13.3% | 0.05-0.10: n=21, ROI +46.9% | >=0.10: n=31, ROI -23.3%
 
 **Laboratoire contrefactuel** (1$ par marché résolu, premier instantané, jusqu'au règlement; ✔ VALIDÉ = n≥30, ROI≥3%, t≥1.0; ⚡ SIGNAL = ROI≥15%, n≥5, edge≥0.12)
@@ -62,18 +62,18 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $2.61 | 12-10 | exploration crypto edge +0.242 |
-| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $0.27 | 12-10 | exploration crypto edge +0.198 |
+| Will the price of Bitcoin be between $50,000 and $52,000 on December 10? | YES | $2.00 | 0.12 | $1.74 | 12-10 | exploration crypto edge +0.242 |
+| Will the price of Ethereum be above $1,600 on December 10? | YES | $2.00 | 0.15 | $0.13 | 12-10 | exploration crypto edge +0.198 |
 | Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $0.10 | 12-12 | exploration crypto edge +0.191 |
-| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $2.73 | 12-11 | exploration crypto edge +0.096 |
-| Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $2.86 | 12-11 | exploration crypto edge +0.249 |
+| Will the price of Ethereum be above $1,400 on December 11? | YES | $2.00 | 0.65 | $2.67 | 12-11 | exploration crypto edge +0.096 |
+| Will the price of Ethereum be between $1,400 and $1,500 on December 11? | YES | $2.00 | 0.32 | $2.79 | 12-11 | exploration crypto edge +0.249 |
 | Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $2.88 | 12-12 | exploration crypto edge +0.189 |
-| Will the price of Bitcoin be between $44,000 and $46,000 on December 13? | YES | $2.00 | 0.18 | $1.26 | 12-13 | exploration crypto edge +0.240 |
-| Will the price of Bitcoin be above $54,000 on December 13? | YES | $2.00 | 0.12 | $0.80 | 12-13 | exploration crypto edge +0.142 |
-| Will the price of Ethereum be between $1,300 and $1,400 on December 14? | YES | $2.00 | 0.26 | $1.10 | 12-14 | exploration crypto edge +0.250 |
-| Will the price of Bitcoin be between $42,000 and $44,000 on December 14? | YES | $2.00 | 0.14 | $0.59 | 12-14 | exploration crypto edge +0.204 |
+| Will the price of Bitcoin be between $44,000 and $46,000 on December 13? | YES | $2.00 | 0.18 | $0.80 | 12-13 | exploration crypto edge +0.240 |
+| Will the price of Bitcoin be above $54,000 on December 13? | YES | $2.00 | 0.12 | $0.48 | 12-13 | exploration crypto edge +0.142 |
+| Will the price of Ethereum be between $1,300 and $1,400 on December 14? | YES | $2.00 | 0.26 | $1.02 | 12-14 | exploration crypto edge +0.250 |
+| Will the price of Bitcoin be between $42,000 and $44,000 on December 14? | YES | $2.00 | 0.14 | $0.19 | 12-14 | exploration crypto edge +0.204 |
 | Will the highest temperature in Ankara be -1°C on December 9? | NO | $2.00 | 0.71 | $0.00 | 12-09 | exploration weather edge +0.183 |
-| Will the price of Bitcoin be above $50,000 on December 15? | NO | $2.00 | 0.44 | $2.74 | 12-15 | exploration crypto edge +0.161 |
-| Will the price of Ethereum be above $1,500 on December 15? | NO | $2.00 | 0.52 | $2.10 | 12-15 | exploration crypto edge +0.093 |
-| Will the price of Ethereum be between $1,600 and $1,700 on December 13? | YES | $2.00 | 0.15 | $0.90 | 12-13 | exploration crypto edge +0.049 |
-| Will the price of Bitcoin be above $48,000 on December 10? | NO | $1.99 | 0.80 | $0.70 | 12-10 | exploration crypto edge +0.042 |
+| Will the price of Bitcoin be above $50,000 on December 15? | NO | $2.00 | 0.44 | $2.83 | 12-15 | exploration crypto edge +0.161 |
+| Will the price of Ethereum be above $1,500 on December 15? | NO | $2.00 | 0.52 | $1.98 | 12-15 | exploration crypto edge +0.093 |
+| Will the price of Ethereum be between $1,600 and $1,700 on December 13? | YES | $2.00 | 0.15 | $0.77 | 12-13 | exploration crypto edge +0.049 |
+| Will the price of Bitcoin be above $48,000 on December 10? | NO | $1.99 | 0.80 | $0.88 | 12-10 | exploration crypto edge +0.042 |
