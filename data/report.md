@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-11 20:01 UTC
+## Polymarket paper — 2026-12-11 21:02 UTC
 
-Equity $988.15 (départ $1,000, -1.2%) | cash $961.77 | 23 paris ouverts | exposition $45.90
+Equity $989.01 (départ $1,000, -1.1%) | cash $961.77 | 23 paris ouverts | exposition $45.90
 Paris clos: 81 | taux de réussite 49% | ROI sur mises +2.7%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -52,7 +52,7 @@ Exploration ouverte: 23 paris, $45.90 exposés
 
 | Poche | État | Détail |
 |---|---|---|
-| explore_weather | QUARANTINED | encore 1559 min — ROI -36.3% < -20% sur 30 clos |
+| explore_weather | QUARANTINED | encore 1498 min — ROI -36.3% < -20% sur 30 clos |
 
 **Niches détectées** (labo contrefactuel, 36 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=2.99; 2 moitiés chronologiques positives requises)
 
@@ -74,16 +74,16 @@ Exploration ouverte: 23 paris, $45.90 exposés
 |---|---|---|---|---|---|---|
 | Will the price of Bitcoin be between $38,000 and $40,000 on December 12? | YES | $2.00 | 0.12 | $0.03 | 12-12 | exploration crypto edge +0.191 |
 | Will the price of Ethereum be between $1,500 and $1,600 on December 12? | YES | $2.00 | 0.21 | $0.19 | 12-12 | exploration crypto edge +0.189 |
-| Will the price of Bitcoin be between $44,000 and $46,000 on December 13? | YES | $2.00 | 0.18 | $3.09 | 12-13 | exploration crypto edge +0.240 |
+| Will the price of Bitcoin be between $44,000 and $46,000 on December 13? | YES | $2.00 | 0.18 | $3.20 | 12-13 | exploration crypto edge +0.240 |
 | Will the price of Bitcoin be above $54,000 on December 13? | YES | $2.00 | 0.12 | $0.06 | 12-13 | exploration crypto edge +0.142 |
-| Will the price of Ethereum be between $1,300 and $1,400 on December 14? | YES | $2.00 | 0.26 | $1.65 | 12-14 | exploration crypto edge +0.250 |
-| Will the price of Bitcoin be between $42,000 and $44,000 on December 14? | YES | $2.00 | 0.14 | $1.14 | 12-14 | exploration crypto edge +0.204 |
-| Will the price of Bitcoin be above $50,000 on December 15? | NO | $2.00 | 0.44 | $3.96 | 12-15 | exploration crypto edge +0.161 |
-| Will the price of Ethereum be above $1,500 on December 15? | NO | $2.00 | 0.52 | $2.83 | 12-15 | exploration crypto edge +0.093 |
+| Will the price of Ethereum be between $1,300 and $1,400 on December 14? | YES | $2.00 | 0.26 | $1.80 | 12-14 | exploration crypto edge +0.250 |
+| Will the price of Bitcoin be between $42,000 and $44,000 on December 14? | YES | $2.00 | 0.14 | $1.21 | 12-14 | exploration crypto edge +0.204 |
+| Will the price of Bitcoin be above $50,000 on December 15? | NO | $2.00 | 0.44 | $4.00 | 12-15 | exploration crypto edge +0.161 |
+| Will the price of Ethereum be above $1,500 on December 15? | NO | $2.00 | 0.52 | $2.87 | 12-15 | exploration crypto edge +0.093 |
 | Will the price of Ethereum be between $1,600 and $1,700 on December 13? | YES | $2.00 | 0.15 | $0.01 | 12-13 | exploration crypto edge +0.049 |
-| Will the price of Ethereum be above $1,300 on December 16? | NO | $2.00 | 0.16 | $1.03 | 12-16 | exploration crypto edge +0.115 |
-| Will the price of Bitcoin be above $44,000 on December 16? | NO | $2.00 | 0.24 | $1.63 | 12-16 | exploration crypto edge +0.217 |
-| Will the price of Bitcoin be above $48,000 on December 14? | NO | $2.00 | 0.59 | $2.46 | 12-14 | exploration crypto edge +0.145 |
+| Will the price of Ethereum be above $1,300 on December 16? | NO | $2.00 | 0.16 | $1.16 | 12-16 | exploration crypto edge +0.115 |
+| Will the price of Bitcoin be above $44,000 on December 16? | NO | $2.00 | 0.24 | $1.71 | 12-16 | exploration crypto edge +0.217 |
+| Will the price of Bitcoin be above $48,000 on December 14? | NO | $2.00 | 0.59 | $2.50 | 12-14 | exploration crypto edge +0.145 |
 | Will the highest temperature in Milan be 12°C or higher on December 11? | NO | $2.00 | 0.31 | $0.00 | 12-11 | exploration weather edge +0.285 |
 | Will the highest temperature in London be 8°C on December 11? | NO | $2.00 | 0.12 | $0.00 | 12-11 | exploration weather edge +0.258 |
 | Will the highest temperature in Tel Aviv be 20°C on December 11? | NO | $2.00 | 0.45 | $0.00 | 12-11 | exploration weather edge +0.074 |
