@@ -145,6 +145,12 @@ GEMINI_MODE = os.environ.get("GEMINI_MODE", "blend")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "auto")
 GEMINI_PROBS = os.environ.get("GEMINI_PROBS", "1") == "1"   # 0 = plus d'appels de probabilité (le veto/audit reste actif)
 GEMINI_N, GEMINI_EXPLORE, GEMINI_TTL_DAYS = 12, 4, 3
+EXPLORE_AUDIT = os.environ.get("EXPLORE_AUDIT", "1") == "1"            # veto Gemini aussi sur certaines familles d'exploration
+EXPLORE_AUDIT_SRCS = set(os.environ.get("EXPLORE_AUDIT_SRCS", "equity").split(","))
+EXPLORE_AUDIT_MAX = int(os.environ.get("EXPLORE_AUDIT_MAX", "3"))          # audits d'exploration max par cycle
+GEMINI_HARM_SKILL = float(os.environ.get("GEMINI_HARM_SKILL", "-0.30"))     # skill live sous ce seuil (n >= GEMINI_HARM_N): plus d'appels de probabilité
+GEMINI_HARM_N = int(os.environ.get("GEMINI_HARM_N", "30"))
+WEATHER_BLOCK_SKILL = float(os.environ.get("WEATHER_BLOCK_SKILL", "-0.50"))   # skill météo live sous ce seuil (n >= 100): pas de pari météo au livre principal
 GEMINI_AUDIT = os.environ.get("GEMINI_AUDIT", "1") == "1"   # Gemini peut OPPOSER SON VETO à un pari (jamais en ajouter)
 AUDIT_MAX_PER_CYCLE = int(os.environ.get("AUDIT_MAX_PER_CYCLE", "8"))
 AUDIT_FAIL_CLOSED = os.environ.get("AUDIT_FAIL_CLOSED", "1") == "1"   # Gemini configuré mais audit indisponible: PAS de pari
@@ -700,6 +706,18 @@ def live_skill(state, src):
         return None, len(arr)
     bs, bm = sum(a[0] for a in arr), sum(a[1] for a in arr)
     return (1 - bs / bm if bm > 0 else None), len(arr)
+
+
+def gemini_harmful(state):
+    sk, n = live_skill(state, "gemini")
+    return sk is not None and n >= GEMINI_HARM_N and sk < GEMINI_HARM_SKILL
+
+
+def weather_blocked(state, ws):
+    if ((ws or {}).get("kind") or "weather") != "weather":
+        return False
+    sk, n = live_skill(state, "weather")
+    return sk is not None and n >= 100 and sk < WEATHER_BLOCK_SKILL
 
 
 def source_weights(state, models):
@@ -1293,7 +1311,7 @@ def run_cycle():
     # Gemini: les marchés où le quant voit un edge + quelques marchés tirés au hasard (sinon la mesure de Gemini est biaisée).
     # Les marchés météo en sont exclus: un modèle de prévision numérique est la bonne source, pas un LLM.
     g = {}
-    if get_gemini() and GEMINI_PROBS:
+    if get_gemini() and GEMINI_PROBS and not gemini_harmful(state):
         def gap(mid):
             p0 = pool[mid]["p"]
             return max([abs(v - p0) for v in scored[mid]["srcs"].values() if v is not None] or [0.0])
@@ -1360,6 +1378,8 @@ def run_cycle():
         if not any(v > 0 for v in wts.values()):
             fn["poids_nul_" + ((scored[mid].get("wspec") or {}).get("kind") or "weather" if mid in wspec else "generique")] += 1
             continue
+        if mid in wspec and weather_blocked(state, wspec[mid]):
+            continue                       # skill météo live très négatif: on n'expose plus le livre principal (le labo continue)
         si = best_side(mk, finals[mid])
         if si[3] < EDGE_MIN:
             fn["edge<%.2f" % EDGE_MIN] += 1
@@ -1394,7 +1414,7 @@ def run_cycle():
         if stake <= 0:
             fn["mise<min(liquidite/kelly/cap)"] += 1
             continue
-        corr_ = sbr.correlation_error(mk["q"], mk["event"], stake, state["positions"].values(), equity, PROFILE, skip_event=True)
+        corr_ = sbr.correlation_error(mk["q"], mk["event"], stake, state["positions"].values(), equity, PROFILE, skip_event=True, end_ts=mk.get("end_ts"))
         if corr_:
             print(f"[SKIP-CORR] {mk['q'][:60]} ({corr_})")
             fn["correlation"] += 1
@@ -1416,6 +1436,12 @@ def run_cycle():
         tier_cap = {0: max(MIN_BET, PROFILE.max_explore_stake), 1: max(MIN_BET, 0.005 * equity)}.get(tier)   # la mise suit la preuve
         if tier_cap is not None and stake > tier_cap:
             stake = round(tier_cap, 2)
+        _st0 = stake
+        stake = sbr.high_px_cap(si[1], stake, equity)      # prix > 0.75: gain max ~+15 %, perte max -100 % -> mise <= 0.5 % de l'equity
+        if stake < _st0:
+            print(f"[CAP-PRIX-ELEVE] {mk['q'][:60]} | prix {si[1]:.2f} > {sbr.HIGH_PX}: mise ${_st0:.2f} -> ${stake:.2f}")
+        if stake < MIN_BET:
+            continue
         wts = w_weights if is_w else weights
         srcs_m = {**scored[mid]["srcs"], "gemini": None if is_w else g.get(mid)}
         audit = {"verdict": "SKIP", "comment": ""}
@@ -1489,6 +1515,8 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             print(f"[EXPLORE-BREAKER] exploration en pause: P&L {br_['pnl']:+.2f}$ sur {PROFILE.explore_breaker_days} j (limite -{br_['limit']:.2f}$). Le labo contrefactuel continue.")
             return 0
     open_x = [p for p in state["positions"].values() if p.get("explore")]
+    for _l in fg.summary(state["closed"]):
+        print(f"[FAMILLES] {_l}")
     exp_x = sum(p["cost"] for p in open_x)
     cands = []
     fx = Counter()                         # entonnoir du livre d'exploration
@@ -1537,6 +1565,7 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             fx["candidat_valide"] += 1
             cands.append((best[0], mid, best[1], best[2], best[3], best[4], best[5]))
     opened = 0
+    x_audits = 0
     niche_found = sbr.discover_niches(state)      # niches confirmées d'abord, puis edge décroissant
     for edge, mid, src, p, si, proven, wsig in sorted(
             cands, reverse=True,
@@ -1575,9 +1604,17 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
         if exp_x + stake > EXPLORE_MAX_FRAC * equity:
             fx["plafond_exposition"] += 1
             continue
-        if sbr.correlation_error(mk["q"], mk["event"], stake, state["positions"].values(), equity, PROFILE, skip_event=True):
+        if sbr.correlation_error(mk["q"], mk["event"], stake, state["positions"].values(), equity, PROFILE, skip_event=True, end_ts=mk.get("end_ts")):
             fx["correlation"] += 1
             continue
+        if EXPLORE_AUDIT and src in EXPLORE_AUDIT_SRCS and x_audits < EXPLORE_AUDIT_MAX and GEMINI_AUDIT and get_gemini():
+            x_audits += 1
+            _au = gemini_audit(audit_context(state, mk, si, stake, {src: p}, {}, scored[mid].get("wspec")))
+            sbr.gemini_usage(state, "audit", _au["verdict"], today)
+            if _au["verdict"] == "REJECT":
+                fx["audit_explore_veto"] += 1
+                print(f"[VETO-EXPLORE] {mk['q'][:60]} | {_au['comment']}")
+                continue
         open_position(state, mk, si, stake, p, extra={
             "family": f"explore_{src}", "explore": True, "audit": "NONE",
             "why": f"exploration {src} edge {si[3]:+.3f}" + (" (cellule SIM prouvée, mise x2)" if proven else ""),
