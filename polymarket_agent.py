@@ -53,6 +53,7 @@ import metar_obs as mo
 import weather_markets as wm
 import shared_bot_rules as sbr
 import family_gate as fg
+import analysis_context as ac
 from dataclasses import replace as _dc_replace
 
 try:
@@ -1076,7 +1077,7 @@ def settle_all(state):
         if v:   # contrefactuel: que serait-il arrivé sans le veto de Gemini (par dollar misé)
             win = out == v["side"]
             state["veto_results"].append({"id": mid, "side": v["side"], "date": now_utc().strftime("%Y-%m-%d"),
-                                          "pnl_per_dollar": round((1.0 / v["cost"] - 1.0) if win else -1.0, 4)})
+                                          "pnl_per_dollar": round((1.0 / v["cost"] - 1.0) if win else -1.0, 4), "explore": bool(v.get("explore"))})
             state["veto_results"] = state["veto_results"][-300:]
         evaluate_snapshot(state, mid, out)
         n += 1
@@ -1306,6 +1307,8 @@ def run_cycle():
     finally:
         ex.shutdown(wait=False, cancel_futures=True)
     print(f"[SCORE] Total scorés : {len(scored)}/{len(pool)}", flush=True)
+    ac.record_cycle(state, scored_total=len(scored), pool=len(pool), gen_items=len(gen_items),
+                    gen_scored=sum(1 for _m in scored if _m not in wspec))
     print(f"[SCORE] Génériques scorés : {sum(1 for _m in scored if _m not in wspec)}/{len(gen_items)} (si 0: historiques CLOB insuffisants ou timeout)", flush=True)
 
     # Gemini: les marchés où le quant voit un edge + quelques marchés tirés au hasard (sinon la mesure de Gemini est biaisée).
@@ -1486,6 +1489,8 @@ def run_cycle():
     print("[FUNNEL] principal: " + (", ".join(f"{k}={v}" for k, v in sorted(fn.items(), key=lambda kv: -kv[1])) or "vide"), flush=True)
     n_x = explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity) if EXPLORE_ENABLED else 0
     print(f"[CYCLE] {opened} nouveaux paris (principal) + {n_x} (exploration).")
+    ac.record_cycle(state, opened=opened, explored=n_x,
+                    flags={k: (sorted(v) if isinstance(v, (set, frozenset)) else v) for k, v in ((k, globals().get(k)) for k in ac.FLAG_NAMES)})
 
     equity = state["cash"] + sum(p["shares"] * mark_price(p, held.get(m)) for m, p in state["positions"].items())
     state["equity_log"].append({"date": today, "equity": round(equity, 2), "cash": round(state["cash"], 2),
@@ -1613,6 +1618,7 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             sbr.gemini_usage(state, "audit", _au["verdict"], today)
             if _au["verdict"] == "REJECT":
                 fx["audit_explore_veto"] += 1
+                state["vetoes_open"][mid] = {"side": si[0], "cost": si[1], "q": mk["q"][:100], "date": today, "explore": True}   # suivi contrefactuel: le veto est-il utile ?
                 print(f"[VETO-EXPLORE] {mk['q'][:60]} | {_au['comment']}")
                 continue
         open_position(state, mk, si, stake, p, extra={
@@ -1764,7 +1770,7 @@ def build_report(state, equity, weights):
             why_clean = (p.get("why") or "-").replace("|", "/")
             lines.append(f"| {q_clean} | {p['side']} | ${p['cost']:.2f} | {p['entry_price']:.2f} | "
                          f"${p['shares'] * p.get('mark', p['entry_price']):.2f} | {end} | {why_clean} |")
-    return "\n".join(lines) + "\n"
+    return "\n".join(lines) + "\n" + ac.build(state, PROFILE.name, {k: globals().get(k) for k in ac.FLAG_NAMES})
 
 # ==========================================
 # 9. BOOTSTRAP: jeu d'entraînement depuis des marchés déjà résolus
