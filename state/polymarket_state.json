@@ -1,5 +1,5 @@
 {
- "cash": 945.6293900170174,
+ "cash": 963.2348932561812,
  "bankroll0": 1000.0,
  "positions": {
   "7681559": {
@@ -13,7 +13,7 @@
    "opened": "2026-12-09",
    "p_final": 0.39399620348966113,
    "edge": 0.16100379651033891,
-   "mark": 0.981,
+   "mark": 0.983,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -34,7 +34,7 @@
    "opened": "2026-12-09",
    "p_final": 0.3924092824468791,
    "edge": 0.09259071755312087,
-   "mark": 0.9299999999999999,
+   "mark": 0.95,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -55,7 +55,7 @@
    "opened": "2026-12-10",
    "p_final": 0.7295622046331055,
    "edge": 0.11543779536689447,
-   "mark": 0.02200000000000002,
+   "mark": 0.03200000000000003,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -118,7 +118,7 @@
    "opened": "2026-12-11",
    "p_final": 0.23560851143603811,
    "edge": 0.049391488563961916,
-   "mark": 0.49,
+   "mark": 0.51,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -149,132 +149,6 @@
     "crypto": 0.6445
    }
   },
-  "7742800": {
-   "side": "NO",
-   "shares": 4.061855670103093,
-   "cost": 1.97,
-   "entry_price": 0.485,
-   "q": "Will Tesla (TSLA) close above $350 on December 14?",
-   "event": "1544528",
-   "end_ts": 1797282000.0,
-   "opened": "2026-12-11",
-   "p_final": 0.4646960091547161,
-   "edge": 0.05030399084528392,
-   "mark": 0.0,
-   "ver": "2026-12-08-learn1",
-   "family": "explore_equity",
-   "explore": true,
-   "audit": "NONE",
-   "why": "exploration equity edge +0.050",
-   "srcs": {
-    "equity": 0.4647
-   }
-  },
-  "7742774": {
-   "side": "NO",
-   "shares": 3.7523809523809524,
-   "cost": 1.97,
-   "entry_price": 0.525,
-   "q": "Will Google (GOOGL) close above $270 on December 14?",
-   "event": "1544499",
-   "end_ts": 1797282000.0,
-   "opened": "2026-12-11",
-   "p_final": 0.4297825655991725,
-   "edge": 0.04521743440082748,
-   "mark": 0.21999999999999997,
-   "ver": "2026-12-08-learn1",
-   "family": "explore_equity",
-   "explore": true,
-   "audit": "NONE",
-   "why": "exploration equity edge +0.045",
-   "srcs": {
-    "equity": 0.4298
-   }
-  },
-  "7742740": {
-   "side": "NO",
-   "shares": 4.236559139784946,
-   "cost": 1.97,
-   "entry_price": 0.46499999999999997,
-   "q": "Will Microsoft (MSFT) close above $440 on December 14?",
-   "event": "1544483",
-   "end_ts": 1797282000.0,
-   "opened": "2026-12-11",
-   "p_final": 0.4902916160493116,
-   "edge": 0.044708383950688435,
-   "mark": 0.961,
-   "ver": "2026-12-08-learn1",
-   "family": "explore_equity",
-   "explore": true,
-   "audit": "NONE",
-   "why": "exploration equity edge +0.045",
-   "srcs": {
-    "equity": 0.4903
-   }
-  },
-  "7742732": {
-   "side": "NO",
-   "shares": 3.426086956521739,
-   "cost": 1.97,
-   "entry_price": 0.5750000000000001,
-   "q": "Will Apple (AAPL) close above $340 on December 14?",
-   "event": "1544480",
-   "end_ts": 1797282000.0,
-   "opened": "2026-12-11",
-   "p_final": 0.38052400993537816,
-   "edge": 0.04447599006462177,
-   "mark": 0.973,
-   "ver": "2026-12-08-learn1",
-   "family": "explore_equity",
-   "explore": true,
-   "audit": "NONE",
-   "why": "exploration equity edge +0.044",
-   "srcs": {
-    "equity": 0.3805
-   }
-  },
-  "7742808": {
-   "side": "NO",
-   "shares": 18.761904761904766,
-   "cost": 1.97,
-   "entry_price": 0.10499999999999998,
-   "q": "Will NVIDIA (NVDA) close above $120 on December 14?",
-   "event": "1544533",
-   "end_ts": 1797282000.0,
-   "opened": "2026-12-12",
-   "p_final": 0.8427992030860809,
-   "edge": 0.0522007969139191,
-   "mark": 0.0,
-   "ver": "2026-12-08-learn1",
-   "family": "explore_equity",
-   "explore": true,
-   "audit": "NONE",
-   "why": "exploration equity edge +0.052",
-   "srcs": {
-    "equity": 0.8428
-   }
-  },
-  "7742795": {
-   "side": "NO",
-   "shares": 6.190476190476189,
-   "cost": 1.95,
-   "entry_price": 0.31500000000000006,
-   "q": "Will Meta (META) close above $680 on December 14?",
-   "event": "1544523",
-   "end_ts": 1797282000.0,
-   "opened": "2026-12-12",
-   "p_final": 0.6335546392909193,
-   "edge": 0.05144536070908068,
-   "mark": 0.899,
-   "ver": "2026-12-08-learn1",
-   "family": "explore_equity",
-   "explore": true,
-   "audit": "NONE",
-   "why": "exploration equity edge +0.051",
-   "srcs": {
-    "equity": 0.6336
-   }
-  },
   "7681513": {
    "side": "NO",
    "shares": 2.6758620689655173,
@@ -286,7 +160,7 @@
    "opened": "2026-12-12",
    "p_final": 0.1869399483817392,
    "edge": 0.0880600516182608,
-   "mark": 0.87,
+   "mark": 0.88,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -307,7 +181,7 @@
    "opened": "2026-12-12",
    "p_final": 0.12909508611308335,
    "edge": 0.08590491388691668,
-   "mark": 0.77,
+   "mark": 0.8,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -328,7 +202,7 @@
    "opened": "2026-12-12",
    "p_final": 0.06232069591666316,
    "edge": 0.0826793040833369,
-   "mark": 0.966,
+   "mark": 0.955,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -336,27 +210,6 @@
    "why": "exploration crypto edge +0.083",
    "srcs": {
     "crypto": 0.0623
-   }
-  },
-  "7742746": {
-   "side": "NO",
-   "shares": 7.607843137254902,
-   "cost": 1.94,
-   "entry_price": 0.255,
-   "q": "Will Amazon (AMZN) close above $250 on December 14?",
-   "event": "1544486",
-   "end_ts": 1797282000.0,
-   "opened": "2026-12-14",
-   "p_final": 0.6597371581644322,
-   "edge": 0.08526284183556776,
-   "mark": 0.0010000000000000009,
-   "ver": "2026-12-08-learn1",
-   "family": "explore_equity",
-   "explore": true,
-   "audit": "NONE",
-   "why": "exploration equity edge +0.085",
-   "srcs": {
-    "equity": 0.6597
    }
   }
  },
@@ -2657,6 +2510,181 @@
    "tier": null,
    "outcome": "NO",
    "comment": "Erreur de mod\u00e8le : mauvaise calibration de la probabilit\u00e9 malgr\u00e9 un edge per\u00e7u. Le\u00e7on : affiner les seuils de volatilit\u00e9 sur les options \u00e0 court terme pour \u00e9viter les faux signaux."
+  },
+  {
+   "id": "7742800",
+   "q": "Will Tesla (TSLA) close above $350 on December 14?",
+   "side": "NO",
+   "cost": 1.97,
+   "pnl": -1.97,
+   "kind": "settle",
+   "p_final": 0.4646960091547161,
+   "edge": 0.05030399084528392,
+   "opened": "2026-12-11",
+   "closed": "2026-12-14",
+   "ts": 1797285655.726095,
+   "family": "explore_equity",
+   "entry": 0.485,
+   "exit": 0.0,
+   "srcs": {
+    "equity": 0.4647
+   },
+   "why": "exploration equity edge +0.050",
+   "audit": "NONE",
+   "ver": "2026-12-08-learn1",
+   "tier": null,
+   "outcome": "YES",
+   "comment": "Erreur de calibration du mod\u00e8le face \u00e0 la forte volatilit\u00e9 haussi\u00e8re de Tesla. Le\u00e7on : resserrer les seuils de probabilit\u00e9 pour les actions m\u00e9morables."
+  },
+  {
+   "id": "7742774",
+   "q": "Will Google (GOOGL) close above $270 on December 14?",
+   "side": "NO",
+   "cost": 1.97,
+   "pnl": 1.78,
+   "kind": "settle",
+   "p_final": 0.4297825655991725,
+   "edge": 0.04521743440082748,
+   "opened": "2026-12-11",
+   "closed": "2026-12-14",
+   "ts": 1797285655.726657,
+   "family": "explore_equity",
+   "entry": 0.525,
+   "exit": 1.0,
+   "srcs": {
+    "equity": 0.4298
+   },
+   "why": "exploration equity edge +0.045",
+   "audit": "NONE",
+   "ver": "2026-12-08-learn1",
+   "tier": null,
+   "outcome": "NO",
+   "comment": "Bon trade : pari NO gagnant malgr\u00e9 un edge modeste. La calibration \u00e9tait correcte. Le\u00e7on : maintenir la rigueur dans l'\u00e9valuation des probabilit\u00e9s d'options binaires \u00e0 l'approche de l'\u00e9ch\u00e9ance."
+  },
+  {
+   "id": "7742795",
+   "q": "Will Meta (META) close above $680 on December 14?",
+   "side": "NO",
+   "cost": 1.95,
+   "pnl": 4.24,
+   "kind": "settle",
+   "p_final": 0.6335546392909193,
+   "edge": 0.05144536070908068,
+   "opened": "2026-12-12",
+   "closed": "2026-12-14",
+   "ts": 1797285655.727084,
+   "family": "explore_equity",
+   "entry": 0.315,
+   "exit": 1.0,
+   "srcs": {
+    "equity": 0.6336
+   },
+   "why": "exploration equity edge +0.051",
+   "audit": "NONE",
+   "ver": "2026-12-08-learn1",
+   "tier": null,
+   "outcome": "NO",
+   "comment": "Bon trade. Le pari NO \u00e9tait bien calibr\u00e9 avec un edge positif. La baisse effective de Meta sous les 680$ valide le mod\u00e8le. Le\u00e7on : maintenir cette rigueur d'exploration sur les actions."
+  },
+  {
+   "id": "7742808",
+   "q": "Will NVIDIA (NVDA) close above $120 on December 14?",
+   "side": "NO",
+   "cost": 1.97,
+   "pnl": -1.97,
+   "kind": "settle",
+   "p_final": 0.8427992030860809,
+   "edge": 0.0522007969139191,
+   "opened": "2026-12-12",
+   "closed": "2026-12-14",
+   "ts": 1797285655.730413,
+   "family": "explore_equity",
+   "entry": 0.105,
+   "exit": 0.0,
+   "srcs": {
+    "equity": 0.8428
+   },
+   "why": "exploration equity edge +0.052",
+   "audit": "NONE",
+   "ver": "2026-12-08-learn1",
+   "tier": null,
+   "outcome": "YES",
+   "comment": "Erreur de calibration du mod\u00e8le : sous-estimation de la probabilit\u00e9 de rebond du cours de l'action. Le\u00e7on : affiner les seuils de volatilit\u00e9 \u00e0 court terme pour les options directionnelles."
+  },
+  {
+   "id": "7742740",
+   "q": "Will Microsoft (MSFT) close above $440 on December 14?",
+   "side": "NO",
+   "cost": 1.97,
+   "pnl": 2.27,
+   "kind": "settle",
+   "p_final": 0.4902916160493116,
+   "edge": 0.044708383950688435,
+   "opened": "2026-12-11",
+   "closed": "2026-12-14",
+   "ts": 1797285655.731206,
+   "family": "explore_equity",
+   "entry": 0.465,
+   "exit": 1.0,
+   "srcs": {
+    "equity": 0.4903
+   },
+   "why": "exploration equity edge +0.045",
+   "audit": "NONE",
+   "ver": "2026-12-08-learn1",
+   "tier": null,
+   "outcome": "NO",
+   "comment": "Bon trade. Le mod\u00e8le a correctement exploit\u00e9 un l\u00e9ger sous-pricing de l'option NO malgr\u00e9 une probabilit\u00e9 proche. Le\u00e7on : maintenir la rigueur sur l'exploration de l'edge en \u00e9quit\u00e9."
+  },
+  {
+   "id": "7742732",
+   "q": "Will Apple (AAPL) close above $340 on December 14?",
+   "side": "NO",
+   "cost": 1.97,
+   "pnl": 1.46,
+   "kind": "settle",
+   "p_final": 0.38052400993537816,
+   "edge": 0.04447599006462177,
+   "opened": "2026-12-11",
+   "closed": "2026-12-14",
+   "ts": 1797285655.733183,
+   "family": "explore_equity",
+   "entry": 0.575,
+   "exit": 1.0,
+   "srcs": {
+    "equity": 0.3805
+   },
+   "why": "exploration equity edge +0.044",
+   "audit": "NONE",
+   "ver": "2026-12-08-learn1",
+   "tier": null,
+   "outcome": "NO",
+   "comment": "Erreur de mod\u00e9lisation (calibration) compens\u00e9e par la chance. Le prix cible \u00e9tait trop agressif pour le mod\u00e8le, mais la volatilit\u00e9 a jou\u00e9 en notre faveur. Le\u00e7on : affiner l'estimation de la probabilit\u00e9 \u00e0 court terme."
+  },
+  {
+   "id": "7742746",
+   "q": "Will Amazon (AMZN) close above $250 on December 14?",
+   "side": "NO",
+   "cost": 1.94,
+   "pnl": -1.94,
+   "kind": "settle",
+   "p_final": 0.6597371581644322,
+   "edge": 0.08526284183556776,
+   "opened": "2026-12-14",
+   "closed": "2026-12-14",
+   "ts": 1797285655.733396,
+   "family": "explore_equity",
+   "entry": 0.255,
+   "exit": 0.0,
+   "srcs": {
+    "equity": 0.6597
+   },
+   "why": "exploration equity edge +0.085",
+   "audit": "NONE",
+   "ver": "2026-12-08-learn1",
+   "tier": null,
+   "outcome": "YES",
+   "comment": "Erreur de mod\u00e8le : mauvaise calibration de la probabilit\u00e9 de hausse. Le\u00e7on : affiner l'\u00e9valuation du momentum haussier des grandes capitalisations \u00e0 l'approche des \u00e9ch\u00e9ances."
   }
  ],
  "pending_eval": {
@@ -7016,1021 +7044,6 @@
    "dl": 6.2492651414236535,
    "ev": "1540370"
   },
-  "7742730": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.92,
-   "equity": 0.9536277677137315,
-   "gemini": null,
-   "final": 0.92,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "AAPL",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 330.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 338.65,
-    "n_days": 1.0,
-    "sigma_d": 0.01578,
-    "px_source": "yahoo"
-   },
-   "ask": 0.95,
-   "bid": 0.89,
-   "liq": 634.8586,
-   "spread": 0.05999999999999994,
-   "dl": 2.9158904136110233,
-   "ev": "1544480"
-  },
-  "7742731": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.795,
-   "equity": 0.7810996351658879,
-   "gemini": null,
-   "final": 0.795,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "AAPL",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 335.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 338.65,
-    "n_days": 1.0,
-    "sigma_d": 0.01578,
-    "px_source": "yahoo"
-   },
-   "ask": 0.82,
-   "bid": 0.77,
-   "liq": 843.6041,
-   "spread": 0.04999999999999993,
-   "dl": 2.915890412987382,
-   "ev": "1544480"
-  },
-  "7742732": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.46,
-   "equity": 0.38052400993537816,
-   "gemini": null,
-   "final": 0.46,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "AAPL",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 340.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 338.65,
-    "n_days": 1.0,
-    "sigma_d": 0.01578,
-    "px_source": "yahoo"
-   },
-   "ask": 0.49,
-   "bid": 0.43,
-   "liq": 797.03,
-   "spread": 0.06,
-   "dl": 2.9158904124410063,
-   "ev": "1544480"
-  },
-  "7742733": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.155,
-   "equity": 0.09851626033895422,
-   "gemini": null,
-   "final": 0.155,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "AAPL",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 345.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 338.65,
-    "n_days": 1.0,
-    "sigma_d": 0.01578,
-    "px_source": "yahoo"
-   },
-   "ask": 0.19,
-   "bid": 0.12,
-   "liq": 897.07,
-   "spread": 0.07,
-   "dl": 2.9158904119222253,
-   "ev": "1544480"
-  },
-  "7742735": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.031,
-   "equity": 0.02125376731701345,
-   "gemini": null,
-   "final": 0.031000000000000007,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "AAPL",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 350.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 338.65,
-    "n_days": 1.0,
-    "sigma_d": 0.01578,
-    "px_source": "yahoo"
-   },
-   "ask": 0.051,
-   "bid": 0.011,
-   "liq": 688.51159,
-   "spread": 0.039999999999999994,
-   "dl": 2.9158904114227604,
-   "ev": "1544480"
-  },
-  "7742737": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.9545,
-   "equity": 0.9667132670721196,
-   "gemini": null,
-   "final": 0.9545000000000001,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "MSFT",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 420.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 439.91,
-    "n_days": 1.0,
-    "sigma_d": 0.02517,
-    "px_source": "yahoo"
-   },
-   "ask": 0.979,
-   "bid": 0.93,
-   "liq": 661.26108,
-   "spread": 0.04899999999999993,
-   "dl": 2.9158904109481307,
-   "ev": "1544483"
-  },
-  "7742738": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.8,
-   "equity": 0.8418218202141934,
-   "gemini": null,
-   "final": 0.8,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "MSFT",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 430.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 439.91,
-    "n_days": 1.0,
-    "sigma_d": 0.02517,
-    "px_source": "yahoo"
-   },
-   "ask": 0.82,
-   "bid": 0.78,
-   "liq": 787.142,
-   "spread": 0.039999999999999925,
-   "dl": 2.9158904104293497,
-   "ev": "1544483"
-  },
-  "7742740": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.56,
-   "equity": 0.4902916160493116,
-   "gemini": null,
-   "final": 0.56,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "MSFT",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 440.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 439.91,
-    "n_days": 1.0,
-    "sigma_d": 0.02517,
-    "px_source": "yahoo"
-   },
-   "ask": 0.58,
-   "bid": 0.54,
-   "liq": 704.2701,
-   "spread": 0.039999999999999925,
-   "dl": 2.9158904099409226,
-   "ev": "1544483"
-  },
-  "7742741": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.195,
-   "equity": 0.15305733556210888,
-   "gemini": null,
-   "final": 0.195,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "MSFT",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 450.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 439.91,
-    "n_days": 1.0,
-    "sigma_d": 0.02517,
-    "px_source": "yahoo"
-   },
-   "ask": 0.23,
-   "bid": 0.16,
-   "liq": 777.95,
-   "spread": 0.07,
-   "dl": 2.9158904094331795,
-   "ev": "1544483"
-  },
-  "7742742": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.0545,
-   "equity": 0.035652480836151246,
-   "gemini": null,
-   "final": 0.0545,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "MSFT",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 460.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 439.91,
-    "n_days": 1.0,
-    "sigma_d": 0.02517,
-    "px_source": "yahoo"
-   },
-   "ask": 0.08,
-   "bid": 0.029,
-   "liq": 778.149,
-   "spread": 0.051000000000000004,
-   "dl": 2.9158904087626274,
-   "ev": "1544483"
-  },
-  "7742744": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.958,
-   "equity": 0.9717091839621335,
-   "gemini": null,
-   "final": 0.958,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "AMZN",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 240.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 252.39,
-    "n_days": 1.0,
-    "sigma_d": 0.02599,
-    "px_source": "yahoo"
-   },
-   "ask": 0.984,
-   "bid": 0.932,
-   "liq": 702.19099,
-   "spread": 0.051999999999999935,
-   "dl": 2.9158904082410864,
-   "ev": "1544486"
-  },
-  "7742745": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.905,
-   "equity": 0.8922493958977911,
-   "gemini": null,
-   "final": 0.9049999999999999,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "AMZN",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 245.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 252.39,
-    "n_days": 1.0,
-    "sigma_d": 0.02599,
-    "px_source": "yahoo"
-   },
-   "ask": 0.93,
-   "bid": 0.88,
-   "liq": 1043.5004,
-   "spread": 0.050000000000000044,
-   "dl": 2.9158904077195458,
-   "ev": "1544486"
-  },
-  "7742746": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.69,
-   "equity": 0.6597371581644322,
-   "gemini": null,
-   "final": 0.69,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "AMZN",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 250.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 252.39,
-    "n_days": 1.0,
-    "sigma_d": 0.02599,
-    "px_source": "yahoo"
-   },
-   "ask": 0.72,
-   "bid": 0.66,
-   "liq": 754.1119,
-   "spread": 0.05999999999999994,
-   "dl": 2.9158904072228404,
-   "ev": "1544486"
-  },
-  "7742747": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.37,
-   "equity": 0.31719859295082875,
-   "gemini": null,
-   "final": 0.37,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "AMZN",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 255.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 252.39,
-    "n_days": 1.0,
-    "sigma_d": 0.02599,
-    "px_source": "yahoo"
-   },
-   "ask": 0.4,
-   "bid": 0.34,
-   "liq": 820.23,
-   "spread": 0.06,
-   "dl": 2.9158904067123377,
-   "ev": "1544486"
-  },
-  "7742749": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.1,
-   "equity": 0.10329629413742702,
-   "gemini": null,
-   "final": 0.10000000000000002,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "AMZN",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 260.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 252.39,
-    "n_days": 1.0,
-    "sigma_d": 0.02599,
-    "px_source": "yahoo"
-   },
-   "ask": 0.13,
-   "bid": 0.07,
-   "liq": 884.672,
-   "spread": 0.06,
-   "dl": 2.9158904062045945,
-   "ev": "1544486"
-  },
-  "7742761": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.958,
-   "equity": 0.9556112356014921,
-   "gemini": null,
-   "final": 0.958,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "GOOGL",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 255.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 268.85,
-    "n_days": 1.0,
-    "sigma_d": 0.03162,
-    "px_source": "yahoo"
-   },
-   "ask": 0.985,
-   "bid": 0.931,
-   "liq": 935.76812,
-   "spread": 0.05399999999999994,
-   "dl": 2.9158904056940917,
-   "ev": "1544499"
-  },
-  "7742762": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.9,
-   "equity": 0.8756051248194907,
-   "gemini": null,
-   "final": 0.8999999999999999,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "GOOGL",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 260.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 268.85,
-    "n_days": 1.0,
-    "sigma_d": 0.03162,
-    "px_source": "yahoo"
-   },
-   "ask": 0.93,
-   "bid": 0.87,
-   "liq": 855.4949,
-   "spread": 0.06000000000000005,
-   "dl": 2.9158904051504755,
-   "ev": "1544499"
-  },
-  "7742769": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.76,
-   "equity": 0.6954432783881018,
-   "gemini": null,
-   "final": 0.7599999999999999,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "GOOGL",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 265.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 268.85,
-    "n_days": 1.0,
-    "sigma_d": 0.03162,
-    "px_source": "yahoo"
-   },
-   "ask": 0.79,
-   "bid": 0.73,
-   "liq": 823.7215,
-   "spread": 0.06000000000000005,
-   "dl": 2.915890404628935,
-   "ev": "1544499"
-  },
-  "7742774": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.51,
-   "equity": 0.4297825655991725,
-   "gemini": null,
-   "final": 0.51,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "GOOGL",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 270.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 268.85,
-    "n_days": 1.0,
-    "sigma_d": 0.03162,
-    "px_source": "yahoo"
-   },
-   "ask": 0.54,
-   "bid": 0.48,
-   "liq": 745.592,
-   "spread": 0.06000000000000005,
-   "dl": 2.9158904041211913,
-   "ev": "1544499"
-  },
-  "7742776": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.26,
-   "equity": 0.202544223771697,
-   "gemini": null,
-   "final": 0.26,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "GOOGL",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 275.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 268.85,
-    "n_days": 1.0,
-    "sigma_d": 0.03162,
-    "px_source": "yahoo"
-   },
-   "ask": 0.29,
-   "bid": 0.23,
-   "liq": 818.788,
-   "spread": 0.05999999999999997,
-   "dl": 2.9158904034478796,
-   "ev": "1544499"
-  },
-  "7742789": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.969,
-   "equity": 0.9766359050323701,
-   "gemini": null,
-   "final": 0.969,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "META",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 640.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 687.34,
-    "n_days": 1.0,
-    "sigma_d": 0.03471,
-    "px_source": "yahoo"
-   },
-   "ask": 0.989,
-   "bid": 0.949,
-   "liq": 771.88423,
-   "spread": 0.040000000000000036,
-   "dl": 2.915890402915301,
-   "ev": "1544523"
-  },
-  "7742791": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.945,
-   "equity": 0.950452676501003,
-   "gemini": null,
-   "final": 0.9450000000000001,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "META",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 650.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 687.34,
-    "n_days": 1.0,
-    "sigma_d": 0.03471,
-    "px_source": "yahoo"
-   },
-   "ask": 0.97,
-   "bid": 0.92,
-   "liq": 935.941,
-   "spread": 0.04999999999999993,
-   "dl": 2.9158904023716845,
-   "ev": "1544523"
-  },
-  "7742793": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.905,
-   "equity": 0.8960344966681288,
-   "gemini": null,
-   "final": 0.9049999999999999,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "META",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 660.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 687.34,
-    "n_days": 1.0,
-    "sigma_d": 0.03471,
-    "px_source": "yahoo"
-   },
-   "ask": 0.93,
-   "bid": 0.88,
-   "liq": 886.514,
-   "spread": 0.050000000000000044,
-   "dl": 2.9158904018529035,
-   "ev": "1544523"
-  },
-  "7742794": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.805,
-   "equity": 0.7937346201004561,
-   "gemini": null,
-   "final": 0.805,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "META",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 670.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 687.34,
-    "n_days": 1.0,
-    "sigma_d": 0.03471,
-    "px_source": "yahoo"
-   },
-   "ask": 0.83,
-   "bid": 0.78,
-   "liq": 790.9115,
-   "spread": 0.04999999999999993,
-   "dl": 2.915890401331363,
-   "ev": "1544523"
-  },
-  "7742795": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.66,
-   "equity": 0.6335546392909193,
-   "gemini": null,
-   "final": 0.66,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "META",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 680.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 687.34,
-    "n_days": 1.0,
-    "sigma_d": 0.03471,
-    "px_source": "yahoo"
-   },
-   "ask": 0.68,
-   "bid": 0.64,
-   "liq": 759.7118,
-   "spread": 0.040000000000000036,
-   "dl": 2.9158904007987845,
-   "ev": "1544523"
-  },
-  "7742798": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.93,
-   "equity": 0.9101529319069163,
-   "gemini": null,
-   "final": 0.93,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "TSLA",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 330.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 349.17,
-    "n_days": 1.0,
-    "sigma_d": 0.04473,
-    "px_source": "yahoo"
-   },
-   "ask": 0.95,
-   "bid": 0.91,
-   "liq": 827.9146,
-   "spread": 0.039999999999999925,
-   "dl": 2.915890400277244,
-   "ev": "1544528"
-  },
-  "7742799": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.835,
-   "equity": 0.745276151697635,
-   "gemini": null,
-   "final": 0.835,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "TSLA",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 340.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 349.17,
-    "n_days": 1.0,
-    "sigma_d": 0.04473,
-    "px_source": "yahoo"
-   },
-   "ask": 0.87,
-   "bid": 0.8,
-   "liq": 11191.2563,
-   "spread": 0.06999999999999995,
-   "dl": 2.915890399813652,
-   "ev": "1544528"
-  },
-  "7742800": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.54,
-   "equity": 0.4646960091547161,
-   "gemini": null,
-   "final": 0.54,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "TSLA",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 350.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 349.17,
-    "n_days": 1.0,
-    "sigma_d": 0.04473,
-    "px_source": "yahoo"
-   },
-   "ask": 0.56,
-   "bid": 0.52,
-   "liq": 717.79,
-   "spread": 0.040000000000000036,
-   "dl": 2.91589039935282,
-   "ev": "1544528"
-  },
-  "7742801": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.205,
-   "equity": 0.21048452634355996,
-   "gemini": null,
-   "final": 0.20499999999999996,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "TSLA",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 360.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 349.17,
-    "n_days": 1.0,
-    "sigma_d": 0.04473,
-    "px_source": "yahoo"
-   },
-   "ask": 0.22,
-   "bid": 0.19,
-   "liq": 700.9805,
-   "spread": 0.03,
-   "dl": 2.9158903989002662,
-   "ev": "1544528"
-  },
-  "7742804": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.0545,
-   "equity": 0.0788563974607206,
-   "gemini": null,
-   "final": 0.0545,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "TSLA",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 370.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 349.17,
-    "n_days": 1.0,
-    "sigma_d": 0.04473,
-    "px_source": "yahoo"
-   },
-   "ask": 0.069,
-   "bid": 0.04,
-   "liq": 1044.60832,
-   "spread": 0.029000000000000005,
-   "dl": 2.9158903984725475,
-   "ev": "1544528"
-  },
-  "7742807": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.968,
-   "equity": 0.9464321890465606,
-   "gemini": null,
-   "final": 0.9679999999999999,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "NVDA",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 115.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 127.53,
-    "n_days": 1.0,
-    "sigma_d": 0.06551,
-    "px_source": "yahoo"
-   },
-   "ask": 0.99,
-   "bid": 0.946,
-   "liq": 788.46566,
-   "spread": 0.04400000000000004,
-   "dl": 2.915890398031032,
-   "ev": "1544533"
-  },
-  "7742808": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.92,
-   "equity": 0.8427992030860809,
-   "gemini": null,
-   "final": 0.92,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "NVDA",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 120.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 127.53,
-    "n_days": 1.0,
-    "sigma_d": 0.06551,
-    "px_source": "yahoo"
-   },
-   "ask": 0.94,
-   "bid": 0.9,
-   "liq": 777.4548,
-   "spread": 0.039999999999999925,
-   "dl": 2.915890397592275,
-   "ev": "1544533"
-  },
-  "7742809": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.725,
-   "equity": 0.6253158643709598,
-   "gemini": null,
-   "final": 0.725,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "NVDA",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 125.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 127.53,
-    "n_days": 1.0,
-    "sigma_d": 0.06551,
-    "px_source": "yahoo"
-   },
-   "ask": 0.75,
-   "bid": 0.7,
-   "liq": 888.902,
-   "spread": 0.050000000000000044,
-   "dl": 2.9158903969548366,
-   "ev": "1544533"
-  },
-  "7742810": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.36,
-   "equity": 0.35193492854646213,
-   "gemini": null,
-   "final": 0.36,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "NVDA",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 130.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 127.53,
-    "n_days": 1.0,
-    "sigma_d": 0.06551,
-    "px_source": "yahoo"
-   },
-   "ask": 0.38,
-   "bid": 0.34,
-   "liq": 846.706,
-   "spread": 0.03999999999999998,
-   "dl": 2.9158903964940044,
-   "ev": "1544533"
-  },
-  "7742811": {
-   "ts": 1797030056.267009,
-   "p_mkt": 0.11,
-   "equity": 0.15586916723940425,
-   "gemini": null,
-   "final": 0.10999999999999999,
-   "x": null,
-   "wspec": {
-    "kind": "equity",
-    "asset": "NVDA",
-    "atype": "stock",
-    "mode": "above",
-    "lo": 135.0,
-    "hi": null,
-    "end_ts": 1797282000.0,
-    "date": "2026-12-14",
-    "src": "",
-    "spot": 127.53,
-    "n_days": 1.0,
-    "sigma_d": 0.06551,
-    "px_source": "yahoo"
-   },
-   "ask": 0.14,
-   "bid": 0.08,
-   "liq": 604.8966,
-   "spread": 0.06000000000000001,
-   "dl": 2.9158903960524887,
-   "ev": "1544533"
-  },
   "7747341": {
    "ts": 1797066050.012313,
    "p_mkt": 0.991,
@@ -11925,336 +10938,6 @@
    "dl": 0.24926894243116732,
    "ev": "1547901"
   },
-  "7761339": {
-   "ts": 1797228054.637724,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "ankara",
-    "icao": "LTAC",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": null,
-    "hi": -5,
-    "mu_c": 2.933333333333333,
-    "lead": 0,
-    "sigma_c": 0.7428253540724191,
-    "intraday": true,
-    "obs_max_c": -1.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 5049.53724,
-   "spread": -0.009000000000000001,
-   "dl": 0.24926893952544088,
-   "ev": "1547903"
-  },
-  "7761340": {
-   "ts": 1797228054.637724,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "ankara",
-    "icao": "LTAC",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -4,
-    "hi": -4,
-    "mu_c": 2.933333333333333,
-    "lead": 0,
-    "sigma_c": 0.7428253244481364,
-    "intraday": true,
-    "obs_max_c": -1.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 5032.42419,
-   "spread": -0.009000000000000001,
-   "dl": 0.24926893928260715,
-   "ev": "1547903"
-  },
-  "7761341": {
-   "ts": 1797228054.637724,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "ankara",
-    "icao": "LTAC",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -3,
-    "hi": -3,
-    "mu_c": 2.933333333333333,
-    "lead": 0,
-    "sigma_c": 0.7428253104017145,
-    "intraday": true,
-    "obs_max_c": -1.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 4132.37097,
-   "spread": -0.009000000000000001,
-   "dl": 0.2492689390397734,
-   "ev": "1547903"
-  },
-  "7761342": {
-   "ts": 1797228054.637724,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "ankara",
-    "icao": "LTAC",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -2,
-    "hi": -2,
-    "mu_c": 2.933333333333333,
-    "lead": 0,
-    "sigma_c": 0.7428252984548456,
-    "intraday": true,
-    "obs_max_c": -1.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 1799.85076,
-   "spread": -0.009000000000000001,
-   "dl": 0.24926893880797757,
-   "ev": "1547903"
-  },
-  "7761343": {
-   "ts": 1797228054.637724,
-   "p_mkt": 0.0025,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.002499999999999999,
-   "x": null,
-   "wspec": {
-    "city": "ankara",
-    "icao": "LTAC",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -1,
-    "hi": -1,
-    "mu_c": 2.933333333333333,
-    "lead": 0,
-    "sigma_c": 0.7428252869196541,
-    "intraday": true,
-    "obs_max_c": -1.0,
-    "ml_active": true
-   },
-   "ask": 0.004,
-   "bid": 0.001,
-   "liq": 770.58931,
-   "spread": 0.003,
-   "dl": 0.24926893857618174,
-   "ev": "1547903"
-  },
-  "7761344": {
-   "ts": 1797228054.637724,
-   "p_mkt": 0.008,
-   "weather": 0.006175742868612523,
-   "weather_raw": 0.005,
-   "weather_ml": 0.006625775694880199,
-   "gemini": null,
-   "final": 0.007999999999999998,
-   "x": null,
-   "wspec": {
-    "city": "ankara",
-    "icao": "LTAC",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 0,
-    "hi": 0,
-    "mu_c": 2.933333333333333,
-    "lead": 0,
-    "sigma_c": 0.7428252749727853,
-    "intraday": true,
-    "obs_max_c": -1.0,
-    "ml_active": true
-   },
-   "ask": 0.012,
-   "bid": 0.004,
-   "liq": 581.02084,
-   "spread": 0.008,
-   "dl": 0.2492689383554238,
-   "ev": "1547903"
-  },
-  "7761345": {
-   "ts": 1797228054.637724,
-   "p_mkt": 0.08,
-   "weather": 0.0416914635830874,
-   "weather_raw": 0.007154634135228599,
-   "weather_ml": 0.07340261162848195,
-   "gemini": null,
-   "final": 0.08000000000000002,
-   "x": null,
-   "wspec": {
-    "city": "ankara",
-    "icao": "LTAC",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 1,
-    "hi": 1,
-    "mu_c": 2.933333333333333,
-    "lead": 0,
-    "sigma_c": 0.7428252637834022,
-    "intraday": true,
-    "obs_max_c": -1.0,
-    "ml_active": true
-   },
-   "ask": 0.1,
-   "bid": 0.06,
-   "liq": 986.1167,
-   "spread": 0.04000000000000001,
-   "dl": 0.24926893812362794,
-   "ev": "1547903"
-  },
-  "7761346": {
-   "ts": 1797228054.637724,
-   "p_mkt": 0.235,
-   "weather": 0.19879855802038454,
-   "weather_raw": 0.12855718553555817,
-   "weather_ml": 0.22784817657453413,
-   "gemini": null,
-   "final": 0.23499999999999996,
-   "x": null,
-   "wspec": {
-    "city": "ankara",
-    "icao": "LTAC",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 2,
-    "hi": 2,
-    "mu_c": 2.933333333333333,
-    "lead": 0,
-    "sigma_c": 0.7428252528080912,
-    "intraday": true,
-    "obs_max_c": -1.0,
-    "ml_active": true
-   },
-   "ask": 0.27,
-   "bid": 0.2,
-   "liq": 395.4481,
-   "spread": 0.07,
-   "dl": 0.2492689378945916,
-   "ev": "1547903"
-  },
-  "7761347": {
-   "ts": 1797228054.637724,
-   "p_mkt": 0.385,
-   "weather": 0.40323153269873574,
-   "weather_raw": 0.4616682520724664,
-   "weather_ml": 0.38426563446366235,
-   "gemini": null,
-   "final": 0.385,
-   "x": null,
-   "wspec": {
-    "city": "ankara",
-    "icao": "LTAC",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 3,
-    "hi": 3,
-    "mu_c": 2.933333333333333,
-    "lead": 0,
-    "sigma_c": 0.7428252401696048,
-    "intraday": true,
-    "obs_max_c": -1.0,
-    "ml_active": true
-   },
-   "ask": 0.4,
-   "bid": 0.37,
-   "liq": 394.206,
-   "spread": 0.030000000000000027,
-   "dl": 0.24926893767383362,
-   "ev": "1547903"
-  },
-  "7761348": {
-   "ts": 1797228054.637724,
-   "p_mkt": 0.24,
-   "weather": 0.2594470193058314,
-   "weather_raw": 0.34696242601938143,
-   "weather_ml": 0.23367886998940737,
-   "gemini": null,
-   "final": 0.24,
-   "x": null,
-   "wspec": {
-    "city": "ankara",
-    "icao": "LTAC",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 4,
-    "hi": 4,
-    "mu_c": 2.933333333333333,
-    "lead": 0,
-    "sigma_c": 0.7428252289472878,
-    "intraday": true,
-    "obs_max_c": -1.0,
-    "ml_active": true
-   },
-   "ask": 0.27,
-   "bid": 0.21,
-   "liq": 301.8048,
-   "spread": 0.060000000000000026,
-   "dl": 0.24926893745307568,
-   "ev": "1547903"
-  },
-  "7761349": {
-   "ts": 1797228054.637724,
-   "p_mkt": 0.0785,
-   "weather": 0.044188998888306616,
-   "weather_raw": 0.05558274418438236,
-   "weather_ml": 0.04091247342741586,
-   "gemini": null,
-   "final": 0.07849999999999999,
-   "x": null,
-   "wspec": {
-    "city": "ankara",
-    "icao": "LTAC",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 5,
-    "hi": null,
-    "mu_c": 2.933333333333333,
-    "lead": 0,
-    "sigma_c": 0.7428252169839519,
-    "intraday": true,
-    "obs_max_c": -1.0,
-    "ml_active": true
-   },
-   "ask": 0.096,
-   "bid": 0.061,
-   "liq": 235.88116,
-   "spread": 0.035,
-   "dl": 0.24926893722127985,
-   "ev": "1547903"
-  },
   "7761405": {
    "ts": 1797228054.637724,
    "p_mkt": 0.0005,
@@ -14574,546 +13257,6 @@
    "dl": 0.04096240519649453,
    "ev": "1547913"
   },
-  "7761526": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "moscow",
-    "icao": "UUWW",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": null,
-    "hi": -10,
-    "mu_c": -3.9000000000000004,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": -3.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 5929.42311,
-   "spread": -0.009000000000000001,
-   "dl": 0.040962379803812066,
-   "ev": "1547920"
-  },
-  "7761527": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "moscow",
-    "icao": "UUWW",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -9,
-    "hi": -9,
-    "mu_c": -3.9000000000000004,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": -3.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 5849.50887,
-   "spread": -0.009000000000000001,
-   "dl": 0.04096237940920724,
-   "ev": "1547920"
-  },
-  "7761528": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "moscow",
-    "icao": "UUWW",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -8,
-    "hi": -8,
-    "mu_c": -3.9000000000000004,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": -3.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 5636.43462,
-   "spread": -0.009000000000000001,
-   "dl": 0.04096237902839978,
-   "ev": "1547920"
-  },
-  "7761529": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "moscow",
-    "icao": "UUWW",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -7,
-    "hi": -7,
-    "mu_c": -3.9000000000000004,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": -3.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 5473.72147,
-   "spread": -0.009000000000000001,
-   "dl": 0.04096237864483286,
-   "ev": "1547920"
-  },
-  "7761530": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "moscow",
-    "icao": "UUWW",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -6,
-    "hi": -6,
-    "mu_c": -3.9000000000000004,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": -3.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 4021.29862,
-   "spread": -0.009000000000000001,
-   "dl": 0.0409623782861012,
-   "ev": "1547920"
-  },
-  "7761531": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "moscow",
-    "icao": "UUWW",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -5,
-    "hi": -5,
-    "mu_c": -3.9000000000000004,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": -3.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 8347.249450994,
-   "spread": -0.009000000000000001,
-   "dl": 0.040962377916331644,
-   "ev": "1547920"
-  },
-  "7761532": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "moscow",
-    "icao": "UUWW",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -4,
-    "hi": -4,
-    "mu_c": -3.9000000000000004,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": -3.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 6817.5571,
-   "spread": -0.009000000000000001,
-   "dl": 0.04096237754656209,
-   "ev": "1547920"
-  },
-  "7761535": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.006,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.006,
-   "x": null,
-   "wspec": {
-    "city": "moscow",
-    "icao": "UUWW",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -1,
-    "hi": -1,
-    "mu_c": -3.9000000000000004,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": -3.0,
-    "ml_active": true
-   },
-   "ask": 0.011,
-   "bid": 0.001,
-   "liq": 1028.07793,
-   "spread": 0.009999999999999998,
-   "dl": 0.04096237643449395,
-   "ev": "1547920"
-  },
-  "7761536": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0015,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0015000000000000002,
-   "x": null,
-   "wspec": {
-    "city": "moscow",
-    "icao": "UUWW",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 0,
-    "hi": null,
-    "mu_c": -3.9000000000000004,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": -3.0,
-    "ml_active": true
-   },
-   "ask": 0.002,
-   "bid": 0.001,
-   "liq": 1341.17613,
-   "spread": 0.001,
-   "dl": 0.04096237607576229,
-   "ev": "1547920"
-  },
-  "7761537": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "istanbul",
-    "icao": "LTFM",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": null,
-    "hi": 2,
-    "mu_c": 7.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": 8.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 3767.05235,
-   "spread": -0.009000000000000001,
-   "dl": 0.04096237570599273,
-   "ev": "1547921"
-  },
-  "7761538": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "istanbul",
-    "icao": "LTFM",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 3,
-    "hi": 3,
-    "mu_c": 7.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": 8.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 12952.36284,
-   "spread": -0.009000000000000001,
-   "dl": 0.04096237533622318,
-   "ev": "1547921"
-  },
-  "7761539": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "istanbul",
-    "icao": "LTFM",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 4,
-    "hi": 4,
-    "mu_c": 7.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": 8.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 12525.79605,
-   "spread": -0.009000000000000001,
-   "dl": 0.04096237496645362,
-   "ev": "1547921"
-  },
-  "7761540": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "istanbul",
-    "icao": "LTFM",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 5,
-    "hi": 5,
-    "mu_c": 7.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": 8.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 14285.00108,
-   "spread": -0.009000000000000001,
-   "dl": 0.040962374607721966,
-   "ev": "1547921"
-  },
-  "7761541": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "istanbul",
-    "icao": "LTFM",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 6,
-    "hi": 6,
-    "mu_c": 7.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": 8.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 15337.77027,
-   "spread": -0.009000000000000001,
-   "dl": 0.0409623742489903,
-   "ev": "1547921"
-  },
-  "7761542": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "istanbul",
-    "icao": "LTFM",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 7,
-    "hi": 7,
-    "mu_c": 7.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": 8.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 14005.84393,
-   "spread": -0.009000000000000001,
-   "dl": 0.040962373876461275,
-   "ev": "1547921"
-  },
-  "7761545": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.0175,
-   "weather": 0.01082265817423201,
-   "weather_raw": 0.005,
-   "weather_ml": 0.01398241099696903,
-   "gemini": null,
-   "final": 0.017500000000000005,
-   "x": null,
-   "wspec": {
-    "city": "istanbul",
-    "icao": "LTFM",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 10,
-    "hi": 10,
-    "mu_c": 7.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": 8.0,
-    "ml_active": true
-   },
-   "ask": 0.028,
-   "bid": 0.007,
-   "liq": 691.66182,
-   "spread": 0.021,
-   "dl": 0.0409623728002663,
-   "ev": "1547921"
-  },
-  "7761546": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.004,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.004000000000000001,
-   "x": null,
-   "wspec": {
-    "city": "istanbul",
-    "icao": "LTFM",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 11,
-    "hi": 11,
-    "mu_c": 7.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": 8.0,
-    "ml_active": true
-   },
-   "ask": 0.005,
-   "bid": 0.003,
-   "liq": 1461.48795,
-   "spread": 0.002,
-   "dl": 0.040962372441534646,
-   "ev": "1547921"
-  },
-  "7761547": {
-   "ts": 1797246054.08651,
-   "p_mkt": 0.006,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.006,
-   "x": null,
-   "wspec": {
-    "city": "istanbul",
-    "icao": "LTFM",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 12,
-    "hi": null,
-    "mu_c": 7.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.5,
-    "intraday": true,
-    "obs_max_c": 8.0,
-    "ml_active": true
-   },
-   "ask": 0.01,
-   "bid": 0.002,
-   "liq": 1608.164729,
-   "spread": 0.008,
-   "dl": 0.040962372071765084,
-   "ev": "1547921"
-  },
   "7761559": {
    "ts": 1797246054.08651,
    "p_mkt": 0.0005,
@@ -15536,126 +13679,6 @@
    "spread": 0.019999999999999962,
    "dl": -0.0423632310524031,
    "ev": "1547913"
-  },
-  "7761533": {
-   "ts": 1797260454.129227,
-   "p_mkt": 0.972,
-   "weather": 0.9615801773682915,
-   "weather_raw": 0.8943502263331446,
-   "weather_ml": 0.9729158769069658,
-   "gemini": null,
-   "final": 0.972,
-   "x": null,
-   "wspec": {
-    "city": "moscow",
-    "icao": "UUWW",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -3,
-    "hi": -3,
-    "mu_c": -3.6999999999999997,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": -3.0,
-    "ml_active": true
-   },
-   "ask": 0.99,
-   "bid": 0.954,
-   "liq": 191.6115,
-   "spread": 0.03600000000000003,
-   "dl": -0.12569550057804144,
-   "ev": "1547920"
-  },
-  "7761534": {
-   "ts": 1797260454.129227,
-   "p_mkt": 0.0255,
-   "weather": 0.03096313385322035,
-   "weather_raw": 0.10556135638165454,
-   "weather_ml": 0.020252052314464752,
-   "gemini": null,
-   "final": 0.025499999999999995,
-   "x": null,
-   "wspec": {
-    "city": "moscow",
-    "icao": "UUWW",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": -2,
-    "hi": -2,
-    "mu_c": -3.6999999999999997,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": -3.0,
-    "ml_active": true
-   },
-   "ask": 0.049,
-   "bid": 0.002,
-   "liq": 206.48804,
-   "spread": 0.047,
-   "dl": -0.12569550101955732,
-   "ev": "1547920"
-  },
-  "7761543": {
-   "ts": 1797260454.129227,
-   "p_mkt": 0.9995,
-   "weather": 0.995,
-   "weather_raw": 0.995,
-   "weather_ml": 0.995,
-   "gemini": null,
-   "final": 0.9989999999999999,
-   "x": null,
-   "wspec": {
-    "city": "istanbul",
-    "icao": "LTFM",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 8,
-    "hi": 8,
-    "mu_c": 7.8999999999999995,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 8.0,
-    "ml_active": true
-   },
-   "ask": 1.0,
-   "bid": 0.999,
-   "liq": 1128.30707,
-   "spread": 0.0010000000000000009,
-   "dl": -0.1256955051863635,
-   "ev": "1547921"
-  },
-  "7761544": {
-   "ts": 1797260454.129227,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "istanbul",
-    "icao": "LTFM",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 9,
-    "hi": 9,
-    "mu_c": 7.8999999999999995,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 8.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 454.2368,
-   "spread": -0.009000000000000001,
-   "dl": -0.1256955056251199,
-   "ev": "1547921"
   },
   "7799383": {
    "ts": 1797264047.307491,
@@ -17006,336 +15029,6 @@
    "spread": 0.07,
    "dl": 5.9993241324082565,
    "ev": "1555646"
-  },
-  "7761592": {
-   "ts": 1797271253.219787,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "jeddah",
-    "icao": "OEJN",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": null,
-    "hi": 23,
-    "mu_c": 27.633333333333336,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 6205.79779,
-   "spread": -0.009000000000000001,
-   "dl": -0.2506495620475875,
-   "ev": "1547926"
-  },
-  "7761593": {
-   "ts": 1797271253.219787,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "jeddah",
-    "icao": "OEJN",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 24,
-    "hi": 24,
-    "mu_c": 27.633333333333336,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 15565.00336,
-   "spread": -0.009000000000000001,
-   "dl": -0.2506495623042186,
-   "ev": "1547926"
-  },
-  "7761594": {
-   "ts": 1797271253.219787,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "jeddah",
-    "icao": "OEJN",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 25,
-    "hi": 25,
-    "mu_c": 27.633333333333336,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 9776.88652,
-   "spread": -0.009000000000000001,
-   "dl": -0.25064956255809023,
-   "ev": "1547926"
-  },
-  "7761595": {
-   "ts": 1797271253.219787,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "jeddah",
-    "icao": "OEJN",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 26,
-    "hi": 26,
-    "mu_c": 27.633333333333336,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 7431.52708,
-   "spread": -0.009000000000000001,
-   "dl": -0.250649562800924,
-   "ev": "1547926"
-  },
-  "7761596": {
-   "ts": 1797271253.219787,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "jeddah",
-    "icao": "OEJN",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 27,
-    "hi": 27,
-    "mu_c": 27.633333333333336,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 6408.03165,
-   "spread": -0.009000000000000001,
-   "dl": -0.25064956303271985,
-   "ev": "1547926"
-  },
-  "7761597": {
-   "ts": 1797271253.219787,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "jeddah",
-    "icao": "OEJN",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 28,
-    "hi": 28,
-    "mu_c": 27.633333333333336,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 6496.93484,
-   "spread": -0.009000000000000001,
-   "dl": -0.25064956326451565,
-   "ev": "1547926"
-  },
-  "7761598": {
-   "ts": 1797271253.219787,
-   "p_mkt": 0.9995,
-   "weather": 0.995,
-   "weather_raw": 0.995,
-   "weather_ml": 0.995,
-   "gemini": null,
-   "final": 0.9989999999999999,
-   "x": null,
-   "wspec": {
-    "city": "jeddah",
-    "icao": "OEJN",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 29,
-    "hi": 29,
-    "mu_c": 27.633333333333336,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.0,
-    "ml_active": true
-   },
-   "ask": 1.0,
-   "bid": 0.999,
-   "liq": 1502.265385,
-   "spread": 0.0010000000000000009,
-   "dl": -0.2506495634963115,
-   "ev": "1547926"
-  },
-  "7761599": {
-   "ts": 1797271253.219787,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "jeddah",
-    "icao": "OEJN",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 30,
-    "hi": 30,
-    "mu_c": 27.633333333333336,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 1190.5596,
-   "spread": -0.009000000000000001,
-   "dl": -0.25064956373914526,
-   "ev": "1547926"
-  },
-  "7761600": {
-   "ts": 1797271253.219787,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "jeddah",
-    "icao": "OEJN",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 31,
-    "hi": 31,
-    "mu_c": 27.633333333333336,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 2076.6456,
-   "spread": -0.009000000000000001,
-   "dl": -0.25064956399301686,
-   "ev": "1547926"
-  },
-  "7761602": {
-   "ts": 1797271253.219787,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "jeddah",
-    "icao": "OEJN",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 32,
-    "hi": 32,
-    "mu_c": 27.633333333333336,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 2672.22592,
-   "spread": -0.009000000000000001,
-   "dl": -0.2506495642358506,
-   "ev": "1547926"
-  },
-  "7761604": {
-   "ts": 1797271253.219787,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "jeddah",
-    "icao": "OEJN",
-    "unit": "C",
-    "date": "2026-12-14",
-    "lo": 33,
-    "hi": null,
-    "mu_c": 27.633333333333336,
-    "lead": 0,
-    "sigma_c": 0.4,
-    "intraday": true,
-    "obs_max_c": 29.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 3116.5586,
-   "spread": -0.009000000000000001,
-   "dl": -0.25064956446764647,
-   "ev": "1547926"
   }
  },
  "cooldown": {
@@ -19321,6 +17014,12 @@
    "equity": 977.6,
    "cash": 945.63,
    "open": 17
+  },
+  {
+   "date": "2026-12-14",
+   "equity": 981.75,
+   "cash": 963.23,
+   "open": 10
   }
  ],
  "eval": {
@@ -19328,322 +17027,6 @@
   "ml": [],
   "gemini": [],
   "final": [
-   [
-    2e-05,
-    2e-05
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    1e-06
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    4e-06,
-    4e-06
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    0.0484,
-    0.0484
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    9e-06,
-    9e-06
-   ],
-   [
-    0.0841,
-    0.0841
-   ],
-   [
-    0.00024,
-    0.00024
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    1e-06
-   ],
-   [
-    2e-06,
-    2e-06
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    0.0049,
-    0.0049
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    0.027225,
-    0.027225
-   ],
-   [
-    4e-06,
-    4e-06
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    0.011025,
-    0.011025
-   ],
-   [
-    7.2e-05,
-    7.2e-05
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    4e-06,
-    4e-06
-   ],
-   [
-    0.011025,
-    0.011025
-   ],
-   [
-    0.000484,
-    0.000484
-   ],
-   [
-    0.000812,
-    0.000812
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    0.731025,
-    0.731025
-   ],
-   [
-    0.065025,
-    0.065025
-   ],
-   [
-    4e-06,
-    4e-06
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    3.6e-05,
-    3.6e-05
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    0.000506,
-    0.000506
-   ],
-   [
-    0.0064,
-    0.0064
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    0.442225,
-    0.442225
-   ],
-   [
-    0.319225,
-    0.319225
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    1e-06
-   ],
-   [
-    0.511225,
-    0.511225
-   ],
-   [
-    0.030625,
-    0.030625
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    0.000272,
-    0.000272
-   ],
-   [
-    3.6e-05,
-    3.6e-05
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    0.000156,
-    0.000156
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    6e-06,
-    6e-06
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    4.2e-05,
-    4.2e-05
-   ],
    [
     1e-06,
     0.0
@@ -21327,6 +18710,322 @@
    [
     1e-06,
     0.0
+   ],
+   [
+    0.632025,
+    0.632025
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.000784,
+    0.000784
+   ],
+   [
+    3.6e-05,
+    3.6e-05
+   ],
+   [
+    0.00207,
+    0.00207
+   ],
+   [
+    0.000961,
+    0.000961
+   ],
+   [
+    0.2116,
+    0.2116
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.1369,
+    0.1369
+   ],
+   [
+    0.2601,
+    0.2601
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.001024,
+    0.001024
+   ],
+   [
+    0.4356,
+    0.4356
+   ],
+   [
+    0.003025,
+    0.003025
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.000961,
+    0.000961
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1.6e-05,
+    1.6e-05
+   ],
+   [
+    0.148225,
+    0.148225
+   ],
+   [
+    0.819025,
+    0.819025
+   ],
+   [
+    0.006162,
+    0.006162
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.0064,
+    0.0064
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.525625,
+    0.525625
+   ],
+   [
+    0.001764,
+    0.001764
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.0064,
+    0.0064
+   ],
+   [
+    0.038025,
+    0.038025
+   ],
+   [
+    0.00297,
+    0.00297
+   ],
+   [
+    0.632025,
+    0.632025
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.01,
+    0.01
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.64,
+    0.64
+   ],
+   [
+    0.01,
+    0.01
+   ],
+   [
+    0.5776,
+    0.5776
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.0576,
+    0.0576
+   ],
+   [
+    0.648025,
+    0.648025
+   ],
+   [
+    0.0064,
+    0.0064
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.00297,
+    0.00297
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.0676,
+    0.0676
+   ],
+   [
+    0.1296,
+    0.1296
+   ],
+   [
+    0.3136,
+    0.3136
+   ],
+   [
+    0.009025,
+    0.009025
+   ],
+   [
+    6.4e-05,
+    6.4e-05
+   ],
+   [
+    2e-06,
+    2e-06
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.001764,
+    0.001764
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.024025,
+    0.024025
+   ],
+   [
+    0.027225,
+    0.027225
+   ],
+   [
+    0.0049,
+    0.0049
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.055225,
+    0.055225
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.00065,
+    0.00065
+   ],
+   [
+    0.0121,
+    0.0121
+   ],
+   [
+    6e-06,
+    6e-06
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    0.2116,
+    0.2116
+   ],
+   [
+    0.0961,
+    0.0961
+   ],
+   [
+    0.000306,
+    0.000306
+   ],
+   [
+    3.6e-05,
+    3.6e-05
    ]
   ],
   "crypto": [
@@ -23332,226 +21031,6 @@
    ]
   ],
   "weather": [
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    9.1e-05,
-    0.000196,
-    0
-   ],
-   [
-    0.000442,
-    0.000156,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    2e-06,
-    0
-   ],
-   [
-    0.000368,
-    0.000156,
-    0
-   ],
-   [
-    2.5e-05,
-    1e-06,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    0.001661,
-    0.000756,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    0.131919,
-    0.0841,
-    0
-   ],
-   [
-    7.8e-05,
-    3e-05,
-    0
-   ],
-   [
-    2.5e-05,
-    2e-05,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    0.002944,
-    0.0064,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    1.6e-05,
-    0
-   ],
    [
     2.5e-05,
     2e-05,
@@ -25831,6 +23310,226 @@
     2.5e-05,
     0.0,
     0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    0.001476,
+    0.000784,
+    0
+   ],
+   [
+    2.5e-05,
+    3.6e-05,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    1.6e-05,
+    0
+   ],
+   [
+    0.162596,
+    0.148225,
+    0
+   ],
+   [
+    0.001953,
+    0.006162,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    0.001738,
+    0.0064,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    0.548419,
+    0.5776,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    3.8e-05,
+    6.4e-05,
+    0
+   ],
+   [
+    2.5e-05,
+    2e-06,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    0.039521,
+    0.055225,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    0.000959,
+    0.00065,
+    0
+   ],
+   [
+    2.5e-05,
+    6e-06,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    0.000117,
+    0.000306,
+    0
+   ],
+   [
+    2.5e-05,
+    3.6e-05,
+    0
    ]
   ],
   "equity": [
@@ -26049,185 +23748,149 @@
    [
     0.258717,
     0.4489
-   ]
-  ],
-  "weather_raw": [
-   [
-    2.5e-05,
-    0.0
    ],
    [
-    2.5e-05,
-    0.0
+    0.610117,
+    0.632025
    ],
    [
-    2.5e-05,
-    0.0
+    0.001108,
+    0.00207
    ],
    [
-    2.5e-05,
-    0.000196
+    0.000452,
+    0.000961
    ],
    [
-    0.011162,
-    0.000156
+    0.28655,
+    0.2116
    ],
    [
-    2.5e-05,
-    0.0
+    0.100615,
+    0.1369
    ],
    [
-    2.5e-05,
-    0.0
+    0.184713,
+    0.2601
    ],
    [
-    2.5e-05,
-    0.0
+    0.00287,
+    0.001024
    ],
    [
-    2.5e-05,
-    2e-06
+    0.401391,
+    0.4356
    ],
    [
-    0.011143,
-    0.000156
+    0.002455,
+    0.003025
    ],
    [
-    2.5e-05,
-    1e-06
+    0.000546,
+    0.000961
    ],
    [
-    2.5e-05,
-    0.0
+    0.802878,
+    0.819025
    ],
    [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.028511,
-    0.000756
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.347748,
-    0.0841
-   ],
-   [
-    0.002293,
-    3e-05
-   ],
-   [
-    2.5e-05,
-    2e-05
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.000513,
+    0.00215,
     0.0064
    ],
    [
-    2.5e-05,
-    0.0
+    0.39102,
+    0.525625
    ],
    [
-    2.5e-05,
-    0.0
+    0.00197,
+    0.001764
    ],
    [
-    2.5e-05,
-    0.0
+    0.023427,
+    0.038025
    ],
    [
-    2.5e-05,
-    0.0
+    0.001271,
+    0.00297
    ],
    [
-    2.5e-05,
-    0.0
+    0.623335,
+    0.632025
    ],
    [
-    2.5e-05,
-    0.0
+    0.01067,
+    0.01
    ],
    [
-    2.5e-05,
-    0.0
+    0.708664,
+    0.64
    ],
    [
-    2.5e-05,
-    0.0
+    0.015474,
+    0.01
    ],
    [
-    2.5e-05,
-    0.0
+    0.092755,
+    0.0576
    ],
    [
-    2.5e-05,
-    1.6e-05
+    0.630015,
+    0.648025
    ],
+   [
+    0.024712,
+    0.0064
+   ],
+   [
+    0.006218,
+    0.00297
+   ],
+   [
+    0.041024,
+    0.0676
+   ],
+   [
+    0.123858,
+    0.1296
+   ],
+   [
+    0.240386,
+    0.3136
+   ],
+   [
+    0.01161,
+    0.009025
+   ],
+   [
+    0.0008,
+    0.001764
+   ],
+   [
+    0.009705,
+    0.024025
+   ],
+   [
+    0.064884,
+    0.027225
+   ],
+   [
+    0.008072,
+    0.0049
+   ],
+   [
+    0.024295,
+    0.0121
+   ],
+   [
+    0.144799,
+    0.2116
+   ],
+   [
+    0.115779,
+    0.0961
+   ]
+  ],
+  "weather_raw": [
    [
     2.5e-05,
     2e-05
@@ -28051,144 +25714,18 @@
    [
     2.5e-05,
     0.0
-   ]
-  ],
-  "weather_ml": [
-   [
-    2.5e-05,
-    0.0
    ],
    [
     2.5e-05,
     0.0
    ],
    [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.000139,
-    0.000196
-   ],
-   [
-    0.000144,
-    0.000156
+    0.011162,
+    0.000784
    ],
    [
     2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2e-06
-   ],
-   [
-    0.000113,
-    0.000156
-   ],
-   [
-    2.5e-05,
-    1e-06
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.000605,
-    0.000756
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.087231,
-    0.0841
-   ],
-   [
-    2.5e-05,
-    3e-05
-   ],
-   [
-    2.5e-05,
-    2e-05
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.005188,
-    0.0064
+    3.6e-05
    ],
    [
     2.5e-05,
@@ -28230,6 +25767,132 @@
     2.5e-05,
     1.6e-05
    ],
+   [
+    0.213138,
+    0.148225
+   ],
+   [
+    0.003089,
+    0.006162
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    5.1e-05,
+    0.0064
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.426458,
+    0.5776
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    6.4e-05
+   ],
+   [
+    2.5e-05,
+    2e-06
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.016527,
+    0.055225
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.011143,
+    0.00065
+   ],
+   [
+    2.5e-05,
+    6e-06
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.000306
+   ],
+   [
+    2.5e-05,
+    3.6e-05
+   ]
+  ],
+  "weather_ml": [
    [
     2.5e-05,
     2e-05
@@ -30053,6 +27716,182 @@
    [
     2.5e-05,
     0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.000734,
+    0.000784
+   ],
+   [
+    2.5e-05,
+    3.6e-05
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    1.6e-05
+   ],
+   [
+    0.14766,
+    0.148225
+   ],
+   [
+    0.001674,
+    0.006162
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.005388,
+    0.0064
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.587248,
+    0.5776
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    4.4e-05,
+    6.4e-05
+   ],
+   [
+    2.5e-05,
+    2e-06
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.051915,
+    0.055225
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.00041,
+    0.00065
+   ],
+   [
+    2.5e-05,
+    6e-06
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.000196,
+    0.000306
+   ],
+   [
+    2.5e-05,
+    3.6e-05
    ]
   ],
   "crypto_raw": [
@@ -33128,22 +30967,22 @@
    }
   },
   "2026-12-14": {
-   "equity": 977.6,
+   "equity": 981.75,
    "skill": {
     "stat": null,
     "ml": null,
-    "weather": -0.2246,
+    "weather": -0.16,
     "crypto": -0.0758,
-    "equity": -0.9665,
+    "equity": -0.5087,
     "gemini": null,
-    "final": -0.0001
+    "final": -0.0
    },
    "n": {
     "stat": 0,
     "ml": 0,
     "weather": 500,
     "crypto": 500,
-    "equity": 54,
+    "equity": 89,
     "gemini": 0,
     "final": 500
    },
@@ -33159,10 +30998,10 @@
  },
  "fam_ml": {
   "weather": {
-   "n": 6764,
+   "n": 6808,
    "n_dates": 16,
-   "active": true,
-   "reason": "valid\u00e9 hors \u00e9chantillon",
+   "active": false,
+   "reason": "coupe-circuit live: ML pire que le mod\u00e8le brut sur les derniers march\u00e9s",
    "b_raw": 0.024,
    "b_ml": 0.0112,
    "b_mkt": 0.011
@@ -33177,10 +31016,10 @@
    "b_mkt": 0.115
   },
   "equity": {
-   "n": 54,
-   "n_dates": 2,
+   "n": 89,
+   "n_dates": 3,
    "active": false,
-   "reason": "donn\u00e9es insuffisantes (54/150 lignes, 2/8 dates)",
+   "reason": "donn\u00e9es insuffisantes (89/150 lignes, 3/8 dates)",
    "b_raw": null,
    "b_ml": null,
    "b_mkt": null
@@ -33206,7 +31045,7 @@
   "2026-12-13",
   "2026-12-14"
  ],
- "weather_events": 611,
+ "weather_events": 615,
  "weather_cal": {
   "KLAX": [
    [
@@ -33797,6 +31636,10 @@
    ],
    [
     0.367,
+    1.2
+   ],
+   [
+    1.067,
     1.2
    ]
   ],
@@ -34527,6 +32370,10 @@
    ],
    [
     1.9,
+    1.2
+   ],
+   [
+    1.367,
     1.2
    ]
   ],
@@ -35314,6 +33161,10 @@
    [
     1.0,
     1.2
+   ],
+   [
+    0.1,
+    1.2
    ]
   ],
   "CYYZ": [
@@ -35471,6 +33322,10 @@
    ],
    [
     -0.1,
+    1.2
+   ],
+   [
+    0.7,
     1.2
    ]
   ],
@@ -35737,7 +33592,8 @@
  },
  "equity_days": [
   "2026-11-30",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-14"
  ],
  "sim": {
   "weather|0.02": {
@@ -35843,22 +33699,22 @@
    "sq": 4.111111111111111
   },
   "equity|0.02": {
-   "n": 15,
-   "w": 7,
-   "pnl": 2.944869123134471,
-   "sq": 47.32037411302107
+   "n": 24,
+   "w": 12,
+   "pnl": 4.308310202322912,
+   "sq": 59.28572745807329
   },
   "equity|0.03": {
-   "n": 12,
-   "w": 4,
-   "pnl": -1.2653734644666081,
-   "sq": 33.06567287332262
+   "n": 19,
+   "w": 8,
+   "pnl": 0.807745034076671,
+   "sq": 43.94673901754238
   },
   "equity|0.05": {
-   "n": 9,
-   "w": 2,
-   "pnl": -5.177263969171484,
-   "sq": 9.80213542420766
+   "n": 12,
+   "w": 3,
+   "pnl": -4.89857544458132,
+   "sq": 16.994556816306556
   },
   "equity|0.08": {
    "n": 7,
@@ -39172,10 +37028,12 @@
   },
   "equity|px<.15": {
    "r": [
+    -100,
     -100
    ],
    "e": [
-    0
+    0,
+    341626
    ]
   },
   "equity|e>.25": {
@@ -39238,6 +37096,8 @@
     -100,
     376,
     -100,
+    -100,
+    -100,
     -100
    ],
    "e": [
@@ -39245,7 +37105,9 @@
     590731,
     0,
     976468,
-    0
+    0,
+    694227,
+    629066
    ]
   },
   "equity|e<.05": {
@@ -39255,7 +37117,11 @@
     20,
     -100,
     376,
-    26
+    26,
+    90,
+    115,
+    -100,
+    74
    ],
    "e": [
     806418,
@@ -39263,17 +37129,31 @@
     0,
     0,
     0,
-    0
+    0,
+    694227,
+    705111,
+    629066,
+    619006
    ]
   },
   "equity|liq<2k": {
    "r": [
     471,
-    -100
+    -100,
+    -100,
+    90,
+    228,
+    115,
+    74
    ],
    "e": [
     806418,
-    976468
+    976468,
+    629066,
+    694227,
+    341626,
+    705111,
+    619006
    ]
   },
   "equity|spr>=.06": {
@@ -39281,13 +37161,19 @@
     471,
     -100,
     -100,
-    167
+    167,
+    90,
+    -100,
+    74
    ],
    "e": [
     806418,
     976468,
     590731,
-    706406
+    706406,
+    694227,
+    629066,
+    619006
    ]
   },
   "equity|dl<1j": {
@@ -39322,14 +37208,24 @@
     -100,
     376,
     26,
-    167
+    167,
+    -100,
+    90,
+    228,
+    115,
+    74
    ],
    "e": [
     0,
     590731,
     0,
     0,
-    706406
+    706406,
+    629066,
+    694227,
+    341626,
+    705111,
+    619006
    ]
   },
   "equity|px>.70": {
@@ -39337,35 +37233,45 @@
     19,
     -100,
     20,
-    26
+    26,
+    29
    ],
    "e": [
     0,
     976468,
     0,
-    0
+    0,
+    694227
    ]
   },
   "equity|NO&px>.70": {
    "r": [
     19,
-    26
+    26,
+    29
    ],
    "e": [
     0,
-    0
+    0,
+    694227
    ]
   },
   "equity|px.30-.50": {
    "r": [
     -100,
     -100,
-    167
+    167,
+    -100,
+    228,
+    115
    ],
    "e": [
     0,
     0,
-    706406
+    706406,
+    629066,
+    341626,
+    705111
    ]
   },
   "equity|e.12-.25": {
@@ -39390,10 +37296,14 @@
   },
   "equity|px.50-.70": {
    "r": [
-    -100
+    -100,
+    90,
+    74
    ],
    "e": [
-    976468
+    976468,
+    694227,
+    619006
    ]
   },
   "equity|YES&px.50-.70": {
@@ -39481,11 +37391,15 @@
   "equity|e.05-.08": {
    "r": [
     -100,
-    -100
+    -100,
+    -100,
+    228
    ],
    "e": [
     590731,
-    0
+    0,
+    629066,
+    341626
    ]
   },
   "equity|liq<500": {
@@ -39503,11 +37417,15 @@
   "equity|NO&px.15-.30": {
    "r": [
     -100,
-    376
+    376,
+    -100,
+    -100
    ],
    "e": [
     590731,
-    0
+    0,
+    694227,
+    629066
    ]
   },
   "final|e.05-.08": {
@@ -39552,10 +37470,16 @@
   },
   "equity|NO&px.30-.50": {
    "r": [
-    167
+    167,
+    -100,
+    228,
+    115
    ],
    "e": [
-    706406
+    706406,
+    629066,
+    341626,
+    705111
    ]
   },
   "weather|spr<.06": {
@@ -40403,230 +38327,66 @@
    "e": [
     680983
    ]
+  },
+  "equity|spr<.06": {
+   "r": [
+    -100,
+    228,
+    29,
+    115
+   ],
+   "e": [
+    629066,
+    341626,
+    694227,
+    705111
+   ]
+  },
+  "equity|dl<3j": {
+   "r": [
+    -100,
+    90,
+    228,
+    115,
+    74
+   ],
+   "e": [
+    629066,
+    694227,
+    341626,
+    705111,
+    619006
+   ]
+  },
+  "equity|NO&px.50-.70": {
+   "r": [
+    90,
+    74
+   ],
+   "e": [
+    694227,
+    619006
+   ]
+  },
+  "equity|NO&px<.15": {
+   "r": [
+    -100
+   ],
+   "e": [
+    341626
+   ]
+  },
+  "equity|liq>=10k": {
+   "r": [
+    -100
+   ],
+   "e": [
+    629066
+   ]
   }
  },
  "fam_live": {
   "weather": [
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    4e-06
-   ],
-   [
-    2.5e-05,
-    4.7e-05,
-    7.2e-05
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.076417,
-    0.09
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    1e-06
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    2.5e-05
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    1e-06
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    1.2e-05
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.000114,
-    0.000196
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.001537,
-    7.5e-05,
-    0.00011
-   ],
-   [
-    0.711816,
-    0.001652,
-    0.002352
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    4e-06
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    4e-06
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    9e-06
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    0.001537,
-    7e-05,
-    8.1e-05
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    1.2e-05
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    9e-06
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    8.8e-05,
-    0.000132
-   ],
-   [
-    4.4e-05,
-    2.5e-05,
-    2.5e-05
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    9e-06
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    3.4e-05,
-    6.4e-05
-   ],
    [
     2.5e-05,
     0.001668,
@@ -41406,6 +39166,226 @@
     2.5e-05,
     2.5e-05,
     0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.011162,
+    0.000734,
+    0.000784
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    3.6e-05
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    1.6e-05
+   ],
+   [
+    0.213138,
+    0.14766,
+    0.148225
+   ],
+   [
+    0.003089,
+    0.001674,
+    0.006162
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    5.1e-05,
+    0.005388,
+    0.0064
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.426458,
+    0.587248,
+    0.5776
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    4.4e-05,
+    6.4e-05
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    2e-06
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.016527,
+    0.051915,
+    0.055225
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    0.011143,
+    0.00041,
+    0.00065
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    6e-06
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.000196,
+    0.000306
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    3.6e-05
    ]
   ],
   "crypto": [
@@ -41931,18 +39911,18 @@
   },
   "2026-12-14": {
    "audit:APPROVE": 1,
-   "postmortem:OK": 4
+   "postmortem:OK": 11
   }
  },
  "versions": {
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 264,
-  "pool": 483,
+  "scored_total": 315,
+  "pool": 466,
   "gen_items": 0,
   "gen_scored": 0,
-  "ts": "2026-12-14 21:01 UTC",
+  "ts": "2026-12-14 22:02 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
