@@ -56,6 +56,25 @@ import family_gate as fg
 import analysis_context as ac
 from dataclasses import replace as _dc_replace
 
+_FLAG_TRUE = {"1", "true", "yes", "on", "oui"}
+_FLAG_FALSE = {"0", "false", "no", "off", "non"}
+
+
+def _flag(name, default="0"):
+    """Drapeau booléen tolérant: 1/true/yes/on/oui = vrai, 0/false/no/off/non = faux (casse et espaces ignorés).
+    Variable absente ou vide -> défaut. Valeur inconnue -> défaut, avec un avertissement visible dans le log
+    (avant: toute valeur autre que "1" exact désactivait silencieusement la fonction)."""
+    raw = os.environ.get(name)
+    if raw is None or raw.strip() == "":
+        return default.strip().lower() in _FLAG_TRUE
+    v = raw.strip().lower()
+    if v in _FLAG_TRUE:
+        return True
+    if v in _FLAG_FALSE:
+        return False
+    print(f"[CFG] ATTENTION: {name}={raw!r} non reconnu -> défaut {default!r} appliqué")
+    return default.strip().lower() in _FLAG_TRUE
+
 try:
     from google import genai
     from google.genai import types
@@ -68,15 +87,15 @@ except ImportError:
 GAMMA = "https://gamma-api.polymarket.com"
 CLOB = "https://clob.polymarket.com"
 
-DRY_RUN = os.environ.get("DRY_RUN", "0") == "1"
+DRY_RUN = _flag("DRY_RUN", "0")
 BANKROLL0 = float(os.environ.get("PAPER_BANKROLL", "1000"))
 STRATEGY_VERSION = os.environ.get("STRATEGY_VERSION", "2026-12-08-learn1")   # étiquette portée par chaque pari: permet de comparer avant/après un changement
 # Exploration = collecte de données: par défaut RIEN n'y est retiré (zones « à éviter » et quarantaine ne s'appliquent qu'au livre principal). 1 pour les activer.
 REAL_MONEY = os.environ.get("REAL_MONEY", "0") == "1"      # passer à 1 en argent réel: active les filtres d'exploration ci-dessous
-EXPLORE_ANTI_NICHE = os.environ.get("EXPLORE_ANTI_NICHE", "1") == "1"
-EXPLORE_QUARANTINE = os.environ.get("EXPLORE_QUARANTINE", "1") == "1"
-EXPLORE_BANDIT = os.environ.get("EXPLORE_BANDIT", "1") == "1"   # coupe/favorise les familles d'exploration selon les bornes d'ROI (family_gate.py)
-EXPLORE_BREAKER = os.environ.get("EXPLORE_BREAKER", "1") == "1"   # frein de sécurité: pas de nouvelles positions d'exploration si les pertes dépassent 5 % du capital sur 30 j
+EXPLORE_ANTI_NICHE = _flag("EXPLORE_ANTI_NICHE", "1")
+EXPLORE_QUARANTINE = _flag("EXPLORE_QUARANTINE", "1")
+EXPLORE_BANDIT = _flag("EXPLORE_BANDIT", "1")   # coupe/favorise les familles d'exploration selon les bornes d'ROI (family_gate.py)
+EXPLORE_BREAKER = _flag("EXPLORE_BREAKER", "1")   # frein de sécurité: pas de nouvelles positions d'exploration si les pertes dépassent 5 % du capital sur 30 j
 PROFILE = _dc_replace(sbr.BOT_2_PROFILE, bankroll=BANKROLL0)   # règles communes: shared_bot_rules.py
 STATE_FILE = "state/polymarket_state.json"
 TRAIN_FILE = "data/train.csv"
@@ -85,7 +104,7 @@ TRADES_FILE = "data/trades.csv"
 REPORT_FILE = "data/report.md"
 
 # Univers (filtres de liquidité et d'horizon)
-GENERIC_ENABLED = os.environ.get("GENERIC", "1") == "1"
+GENERIC_ENABLED = _flag("GENERIC", "1")
 SCAN_MAX = int(os.environ.get("SCAN_MAX", "300"))   # marchés lus par cycle (triés par volume 24h)
 HIST_MAX = int(os.environ.get("HIST_MAX", "25"))    # marchés avec historique de prix (évite le timeout CLOB)
 MIN_LIQ, MIN_VOL = 5_000.0, 20_000.0
@@ -118,7 +137,7 @@ SIM_EDGES = (0.02, 0.03, 0.05, 0.08, 0.12, 0.25)
 SIM_MIN_N = 30                 # observations avant de juger une cellule (source, seuil)
 SIM_MIN_ROI = 0.03             # ROI contrefactuel minimal pour déclarer une cellule "prouvée"
 SIM_MIN_T = 1.0                # et t-stat minimal (les tranches d'un même événement sont corrélées: rester prudent)
-EXPLORE_ENABLED = os.environ.get("EXPLORE_BETS", "1") == "1"
+EXPLORE_ENABLED = _flag("EXPLORE_BETS", "1")
 EXPLORE_FRAC = float(os.environ.get("EXPLORE_FRAC", "0.002"))   # mise = 0.2% de l'equity (min EXPLORE_MIN_BET)
 EXPLORE_MIN_BET = float(os.environ.get("EXPLORE_MIN_BET", "1.0"))   # plancher propre à l'exploration: on veut du NOMBRE de paris, pas de la taille
 EXPLORE_LIQ_FRAC = 0.04       # mise max = 4% de la liquidité du marché (papier)
@@ -144,43 +163,43 @@ EVAL_KEEP = 500
 # Gemini
 GEMINI_MODE = os.environ.get("GEMINI_MODE", "blend")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "auto")
-GEMINI_PROBS = os.environ.get("GEMINI_PROBS", "1") == "1"   # 0 = plus d'appels de probabilité (le veto/audit reste actif)
+GEMINI_PROBS = _flag("GEMINI_PROBS", "1")   # 0 = plus d'appels de probabilité (le veto/audit reste actif)
 GEMINI_N, GEMINI_EXPLORE, GEMINI_TTL_DAYS = 12, 4, 3
-EXPLORE_AUDIT = os.environ.get("EXPLORE_AUDIT", "1") == "1"            # veto Gemini aussi sur certaines familles d'exploration
+EXPLORE_AUDIT = _flag("EXPLORE_AUDIT", "1")            # veto Gemini aussi sur certaines familles d'exploration
 EXPLORE_AUDIT_SRCS = set(os.environ.get("EXPLORE_AUDIT_SRCS", "equity").split(","))
 EXPLORE_AUDIT_MAX = int(os.environ.get("EXPLORE_AUDIT_MAX", "3"))          # audits d'exploration max par cycle
 GEMINI_HARM_SKILL = float(os.environ.get("GEMINI_HARM_SKILL", "-0.30"))     # skill live sous ce seuil (n >= GEMINI_HARM_N): plus d'appels de probabilité
 GEMINI_HARM_N = int(os.environ.get("GEMINI_HARM_N", "30"))
 WEATHER_BLOCK_SKILL = float(os.environ.get("WEATHER_BLOCK_SKILL", "-0.50"))   # skill météo live sous ce seuil (n >= 100): pas de pari météo au livre principal
-GEMINI_AUDIT = os.environ.get("GEMINI_AUDIT", "1") == "1"   # Gemini peut OPPOSER SON VETO à un pari (jamais en ajouter)
+GEMINI_AUDIT = _flag("GEMINI_AUDIT", "1")   # Gemini peut OPPOSER SON VETO à un pari (jamais en ajouter)
 AUDIT_MAX_PER_CYCLE = int(os.environ.get("AUDIT_MAX_PER_CYCLE", "8"))
-AUDIT_FAIL_CLOSED = os.environ.get("AUDIT_FAIL_CLOSED", "1") == "1"   # Gemini configuré mais audit indisponible: PAS de pari
+AUDIT_FAIL_CLOSED = _flag("AUDIT_FAIL_CLOSED", "1")   # Gemini configuré mais audit indisponible: PAS de pari
 
-FAM_ML_ENABLED = os.environ.get("FAM_ML", "1") == "1"                  # ML correcteur des familles météo/crypto/actions
+FAM_ML_ENABLED = _flag("FAM_ML", "1")                  # ML correcteur des familles météo/crypto/actions
 FAM_ML_FILE = "data/train_fam.csv"
 EMAIL_HOUR_UTC = int(os.environ.get("EMAIL_HOUR_UTC", "23"))     # 23h UTC = 18h EST
-FORCE_EMAIL = os.environ.get("FORCE_EMAIL", "0") == "1"
+FORCE_EMAIL = _flag("FORCE_EMAIL", "0")
 
 BOOT_MARKETS, BOOT_MONTHS, BOOT_MIN_VOL = 250, 6, 50_000.0
 
 # Météo (marchés "Highest temperature in <ville> on <date>?")
-WEATHER_ENABLED = os.environ.get("WEATHER", "1") == "1"
+WEATHER_ENABLED = _flag("WEATHER", "1")
 WEATHER_MIN_LIQ = 50.0        # les tranches météo sont peu profondes: seuil bien plus bas que l'univers générique
 WEATHER_MAX_SPREAD = 0.12
 WEATHER_EXPLORE_W = float(os.environ.get("WEATHER_EXPLORE_W", "0.30"))   # poids d'exploration (paper) avant d'avoir LIVE_MIN_N événements résolus
 W_WEATHER_MAX = 0.80
 WEATHER_MIN_Q = 0.10           # pas de pari sur une issue que le modèle juge < 10% (queues de loi normale peu fiables)
-METAR_ENABLED = os.environ.get("METAR", "1") == "1"     # marchés météo du jour même: tient compte du maximum déjà observé (METAR)
+METAR_ENABLED = _flag("METAR", "1")     # marchés météo du jour même: tient compte du maximum déjà observé (METAR)
 
 # Crypto (marchés de prix BTC/ETH/SOL/XRP/DOGE) — OPT-IN: CRYPTO=1. Les marchés les plus arbitrés: poids bas au départ.
-CRYPTO_ENABLED = os.environ.get("CRYPTO", "0") == "1"
+CRYPTO_ENABLED = _flag("CRYPTO", "0")
 CRYPTO_MIN_LIQ = 150.0
 CRYPTO_MAX_SPREAD = 0.08
 CRYPTO_EXPLORE_W = float(os.environ.get("CRYPTO_EXPLORE_W", "0.30"))
 W_CRYPTO_MAX = 0.50
 
 # Actions / indices (clôtures à une date) — OPT-IN: EQUITY=1 (matières premières: en plus EQUITY_COMMODITIES=1, approximatif)
-EQUITY_ENABLED = os.environ.get("EQUITY", "0") == "1"
+EQUITY_ENABLED = _flag("EQUITY", "0")
 EQUITY_MIN_LIQ = 100.0
 EQUITY_MAX_SPREAD = 0.10
 EQUITY_EXPLORE_W = float(os.environ.get("EQUITY_EXPLORE_W", "0.30"))
@@ -1226,6 +1245,7 @@ def run_cycle():
     weights = source_weights(state, models)
     print(f"[WEIGHTS] {weights} | Gemini mode: {GEMINI_MODE}")
 
+    print(f"[CFG] GENERIC={os.environ.get('GENERIC')!r} -> GENERIC_ENABLED={GENERIC_ENABLED} | HIST_MAX={HIST_MAX}")
     raw = fetch_open_markets() if GENERIC_ENABLED else []
     cands = [mk for mk in (parse_market(m) for m in raw) if tradable(mk)]
     cands.sort(key=lambda m: -m["liq"])
