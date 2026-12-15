@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-15 10:04 UTC
+## Polymarket paper — 2026-12-15 11:04 UTC
 
-Equity $987.59 (départ $1,000, -1.2%) | cash $961.25 | 11 paris ouverts | exposition $21.75
+Equity $984.05 (départ $1,000, -1.6%) | cash $957.31 | 13 paris ouverts | exposition $25.69
 Paris clos: 104 | taux de réussite 43% | ROI sur mises -5.2%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -13,7 +13,7 @@ Paris clos: 104 | taux de réussite 43% | ROI sur mises -5.2%
 
 **Livre principal:** 13 clos | réussite 54% | P&L $-2.87 | ROI -2.0%
 **Livre exploration:** 91 clos | réussite 42% | P&L $-14.16 | ROI -7.7%
-Exploration ouverte: 11 paris, $21.75 exposés
+Exploration ouverte: 13 paris, $25.69 exposés
 **ROI réalisé par edge d'entrée:** <0.05: n=18, ROI +16.6% | 0.05-0.10: n=33, ROI +22.4% | >=0.10: n=53, ROI -26.6%
 
 **Laboratoire contrefactuel** (1$ par marché résolu, premier instantané, jusqu'au règlement; ✔ VALIDÉ = n≥30, ROI≥3%, t≥1.0; ⚡ SIGNAL = ROI≥15%, n≥5, edge≥0.12)
@@ -56,7 +56,7 @@ Exploration ouverte: 11 paris, $21.75 exposés
 
 | Poche | État | Détail |
 |---|---|---|
-| explore_crypto | QUARANTINED | encore 1916 min — ROI -22.1% < -20% sur 27 clos |
+| explore_crypto | QUARANTINED | encore 1856 min — ROI -22.1% < -20% sur 27 clos |
 | explore_weather | PROBATION | 5 paris restants, mise <= $2 |
 
 **Niches détectées** (labo contrefactuel, 50 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=3.09; 2 moitiés chronologiques positives requises)
@@ -83,23 +83,25 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will the price of Bitcoin be above $50,000 on December 15? | NO | $2.00 | 0.44 | $4.48 | 12-15 | exploration crypto edge +0.161 |
-| Will the price of Ethereum be above $1,500 on December 15? | NO | $2.00 | 0.52 | $3.85 | 12-15 | exploration crypto edge +0.093 |
-| Will the price of Ethereum be above $1,300 on December 16? | NO | $2.00 | 0.16 | $1.73 | 12-16 | exploration crypto edge +0.115 |
-| Will the price of Bitcoin be above $44,000 on December 16? | NO | $2.00 | 0.24 | $2.61 | 12-16 | exploration crypto edge +0.217 |
-| Will the price of Ethereum be between $1,200 and $1,300 on December 15? | YES | $1.99 | 0.14 | $0.37 | 12-15 | exploration crypto edge +0.045 |
-| Will the price of Ethereum be between $1,400 and $1,500 on December 17? | NO | $1.98 | 0.71 | $1.80 | 12-17 | exploration crypto edge +0.049 |
-| Will the price of Bitcoin be above $42,000 on December 17? | NO | $1.98 | 0.12 | $2.53 | 12-17 | exploration crypto edge +0.231 |
-| Will the highest temperature in Paris be 12°C on December 15? | YES | $1.98 | 0.33 | $1.98 | 12-15 | exploration weather edge +0.094 |
-| Will the price of Bitcoin be between $48,000 and $50,000 on December 15? | NO | $1.94 | 0.72 | $2.61 | 12-15 | exploration crypto edge +0.088 |
-| Will the price of Ethereum be between $1,500 and $1,600 on December 18? | NO | $1.94 | 0.79 | $2.20 | 12-18 | exploration crypto edge +0.086 |
-| Will the price of Bitcoin be above $52,000 on December 18? | NO | $1.94 | 0.85 | $2.18 | 12-18 | exploration crypto edge +0.083 |
+| Will the price of Bitcoin be above $50,000 on December 15? | NO | $2.00 | 0.44 | $4.47 | 12-15 | exploration crypto edge +0.161 |
+| Will the price of Ethereum be above $1,500 on December 15? | NO | $2.00 | 0.52 | $3.86 | 12-15 | exploration crypto edge +0.093 |
+| Will the price of Ethereum be above $1,300 on December 16? | NO | $2.00 | 0.16 | $1.10 | 12-16 | exploration crypto edge +0.115 |
+| Will the price of Bitcoin be above $44,000 on December 16? | NO | $2.00 | 0.24 | $1.88 | 12-16 | exploration crypto edge +0.217 |
+| Will the price of Ethereum be between $1,200 and $1,300 on December 15? | YES | $1.99 | 0.14 | $0.19 | 12-15 | exploration crypto edge +0.045 |
+| Will the price of Ethereum be between $1,400 and $1,500 on December 17? | NO | $1.98 | 0.71 | $1.69 | 12-17 | exploration crypto edge +0.049 |
+| Will the price of Bitcoin be above $42,000 on December 17? | NO | $1.98 | 0.12 | $1.74 | 12-17 | exploration crypto edge +0.231 |
+| Will the highest temperature in Paris be 12°C on December 15? | YES | $1.98 | 0.33 | $0.85 | 12-15 | exploration weather edge +0.094 |
+| Will the highest temperature in Munich be 10°C on December 15? | NO | $1.97 | 0.22 | $1.97 | 12-15 | exploration weather edge +0.249 |
+| Will the highest temperature in Madrid be 14°C on December 15? | NO | $1.97 | 0.81 | $1.97 | 12-15 | exploration weather edge +0.104 |
+| Will the price of Bitcoin be between $48,000 and $50,000 on December 15? | NO | $1.94 | 0.72 | $2.60 | 12-15 | exploration crypto edge +0.088 |
+| Will the price of Ethereum be between $1,500 and $1,600 on December 18? | NO | $1.94 | 0.79 | $2.22 | 12-18 | exploration crypto edge +0.086 |
+| Will the price of Bitcoin be above $52,000 on December 18? | NO | $1.94 | 0.85 | $2.19 | 12-18 | exploration crypto edge +0.083 |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2026-12-15 10:04 UTC
+Généré: 2026-12-15 11:04 UTC
 
 Bot: bot2_multifamily | version stratégie: 2026-12-08-learn1
 
@@ -119,7 +121,7 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
 Réglages actifs: GEMINI_MODE=blend, GEMINI_PROBS=True, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'equity'}, WEATHER_BLOCK_SKILL=-0.5, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2026-12-15 10:04 UTC): marchés scorés 359/631, génériques 0/15, nouveaux paris principal 0 + exploration 1
+Dernier cycle (2026-12-15 11:04 UTC): marchés scorés 456/654, génériques 0/15, nouveaux paris principal 0 + exploration 2
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-08; aujourd'hui rien; hier {'postmortem:OK': 5}
 Vetos d'exploration en attente de résolution: 0
 Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=30 grappes=17 ROI/grappe -26% IC95 unilat [-56%, +4%]); explore_equity: keep (n=14 grappes=14 ROI/grappe +58% IC95 unilat [-24%, +139%]); explore_weather: keep (n=47 grappes=47 ROI/grappe -13% IC95 unilat [-54%, +27%])
