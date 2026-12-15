@@ -141,7 +141,7 @@ EXPLORE_ENABLED = _flag("EXPLORE_BETS", "1")
 EXPLORE_FRAC = float(os.environ.get("EXPLORE_FRAC", "0.002"))   # mise = 0.2% de l'equity (min EXPLORE_MIN_BET)
 EXPLORE_MIN_BET = float(os.environ.get("EXPLORE_MIN_BET", "1.0"))   # plancher propre à l'exploration: on veut du NOMBRE de paris, pas de la taille
 EXPLORE_LIQ_FRAC = 0.04       # mise max = 4% de la liquidité du marché (papier)
-EXPLORE_EDGE_MIN = 0.04        # seuil tant que la cellule (source, seuil) n'est pas prouvée par SIM
+EXPLORE_EDGE_MIN = 0.10        # seuil tant que la cellule (source, seuil) n'est pas prouvée par SIM
 EXPLORE_EDGE_MAX = 0.25        # au-delà: probable erreur de données, pas un edge
 EXPLORE_MAX_OPEN = 30
 EXPLORE_MAX_NEW = 8            # par cycle
@@ -170,7 +170,7 @@ EXPLORE_AUDIT_SRCS = set(os.environ.get("EXPLORE_AUDIT_SRCS", "equity").split(",
 EXPLORE_AUDIT_MAX = int(os.environ.get("EXPLORE_AUDIT_MAX", "3"))          # audits d'exploration max par cycle
 GEMINI_HARM_SKILL = float(os.environ.get("GEMINI_HARM_SKILL", "-0.30"))     # skill live sous ce seuil (n >= GEMINI_HARM_N): plus d'appels de probabilité
 GEMINI_HARM_N = int(os.environ.get("GEMINI_HARM_N", "30"))
-WEATHER_BLOCK_SKILL = float(os.environ.get("WEATHER_BLOCK_SKILL", "-0.50"))   # skill météo live sous ce seuil (n >= 100): pas de pari météo au livre principal
+WEATHER_BLOCK_SKILL = float(os.environ.get("WEATHER_BLOCK_SKILL", "-0.15"))   # skill météo live sous ce seuil (n >= 30): pas de pari météo au livre principal
 GEMINI_AUDIT = _flag("GEMINI_AUDIT", "1")   # Gemini peut OPPOSER SON VETO à un pari (jamais en ajouter)
 AUDIT_MAX_PER_CYCLE = int(os.environ.get("AUDIT_MAX_PER_CYCLE", "8"))
 AUDIT_FAIL_CLOSED = _flag("AUDIT_FAIL_CLOSED", "1")   # Gemini configuré mais audit indisponible: PAS de pari
@@ -188,7 +188,7 @@ WEATHER_MIN_LIQ = 50.0        # les tranches météo sont peu profondes: seuil b
 WEATHER_MAX_SPREAD = 0.12
 WEATHER_EXPLORE_W = float(os.environ.get("WEATHER_EXPLORE_W", "0.30"))   # poids d'exploration (paper) avant d'avoir LIVE_MIN_N événements résolus
 W_WEATHER_MAX = 0.80
-WEATHER_MIN_Q = 0.10           # pas de pari sur une issue que le modèle juge < 10% (queues de loi normale peu fiables)
+WEATHER_MIN_Q = 0.20           # pas de pari sur une issue que le modèle juge < 20% (queues de loi normale peu fiables)
 METAR_ENABLED = _flag("METAR", "1")     # marchés météo du jour même: tient compte du maximum déjà observé (METAR)
 
 # Crypto (marchés de prix BTC/ETH/SOL/XRP/DOGE) — OPT-IN: CRYPTO=1. Les marchés les plus arbitrés: poids bas au départ.
@@ -737,7 +737,7 @@ def weather_blocked(state, ws):
     if ((ws or {}).get("kind") or "weather") != "weather":
         return False
     sk, n = live_skill(state, "weather")
-    return sk is not None and n >= 100 and sk < WEATHER_BLOCK_SKILL
+    return sk is not None and n >= 30 and sk < WEATHER_BLOCK_SKILL
 
 
 def source_weights(state, models):
@@ -784,7 +784,7 @@ def _family_weight(state, fam, explore, wmax, unit_n):
         return {fam: wmax * min(1.0, sk / SKILL_FULL)}
     if leg_n >= LIVE_MIN_N and leg_sk is not None and leg_sk < LEGACY_BROKEN_SKILL:
         return {fam: 0.0}
-    return {fam: explore}
+    return {fam: 0.0}
 
 
 def weather_weights(state):
@@ -834,7 +834,7 @@ def exposure(state, key=None, val=None):
     return sum(p["cost"] for p in state["positions"].values() if key is None or p.get(key) == val)
 
 
-MIN_SIDE_PROB = 0.12           # pas de pari si notre modèle estime < 12% de chance de gagner
+MIN_SIDE_PROB = 0.18           # pas de pari si notre modèle estime < 18% de chance de gagner
 
 def stake_for(state, mk, side_info, equity, pos_frac=None):
     side, cost, q, edge = side_info
@@ -2058,7 +2058,7 @@ def selftest():
            "wspec": {"city": "nyc", "icao": "KLGA", "unit": "F", "lo": 76, "hi": 77, "mu_c": 26.0, "lead": 1}}}}
     evaluate_snapshot(sw_, "w1", "YES")
     assert sw_["weather_events"] == 1 and len(sw_["eval"]["weather"]) == 1 and abs(sw_["weather_cal"]["KLGA"][0][0] + 1.28) < 0.01
-    assert weather_weights({}) == {"weather": WEATHER_EXPLORE_W}
+    assert weather_weights({}) == {"weather": 0.0}
     assert weather_weights({"weather_events": 30, "eval": {"weather": [[0.0, 0.25]] * 40}})["weather"] == W_WEATHER_MAX
     assert weather_weights({"weather_events": 30, "eval": {"weather": [[0.25, 0.0]] * 40}})["weather"] == 0.0
 
@@ -2071,7 +2071,7 @@ def selftest():
     evaluate_snapshot(sc_, "c1", "YES")
     evaluate_snapshot(sc_, "c2", "NO")
     assert sc_["crypto_days"] == ["2026-11-30"] and len(sc_["eval"]["crypto"]) == 2 and "weather_events" not in sc_   # 1 jour, 2 marchés
-    assert crypto_weights({}) == {"crypto": CRYPTO_EXPLORE_W}
+    assert crypto_weights({}) == {"crypto": 0.0}
     assert crypto_weights({"crypto_days": [str(i) for i in range(30)], "eval": {"crypto": [[0.0, 0.25]] * 40}})["crypto"] == W_CRYPTO_MAX
     assert crypto_weights({"crypto_days": [str(i) for i in range(30)], "eval": {"crypto": [[0.25, 0.0]] * 40}})["crypto"] == 0.0
     ctx_ = audit_context({"positions": {}}, {"q": "q", "desc": "d", "p": 0.4, "spread": 0.02, "liq": 1000.0, "days_left": 1.0, "event": "E"},
@@ -2083,7 +2083,7 @@ def selftest():
            "wspec": {"kind": "equity", "asset": "SPX", "date": "2026-11-30"}}}}
     evaluate_snapshot(se_, "e1", "NO")
     assert se_["equity_days"] == ["2026-11-30"] and len(se_["eval"]["equity"]) == 1 and "crypto_days" not in se_ and "weather_events" not in se_
-    assert equity_weights({}) == {"equity": EQUITY_EXPLORE_W}
+    assert equity_weights({}) == {"equity": 0.0}
     assert equity_weights({"equity_days": [str(i) for i in range(30)], "eval": {"equity": [[0.0, 0.25]] * 40}})["equity"] == W_EQUITY_MAX
     assert equity_weights({"equity_days": [str(i) for i in range(30)], "eval": {"equity": [[0.25, 0.0]] * 40}})["equity"] == 0.0
     ce_ = audit_context({"positions": {}}, {"q": "q", "desc": "d", "p": 0.4, "spread": 0.02, "liq": 1000.0, "days_left": 1.0, "event": "E"},
