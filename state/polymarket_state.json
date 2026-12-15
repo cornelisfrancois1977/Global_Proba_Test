@@ -55,7 +55,7 @@
    "opened": "2026-12-10",
    "p_final": 0.7295622046331055,
    "edge": 0.11543779536689447,
-   "mark": 0.10499999999999998,
+   "mark": 0.10299999999999998,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -76,7 +76,7 @@
    "opened": "2026-12-10",
    "p_final": 0.5378943195799908,
    "edge": 0.21710568042000922,
-   "mark": 0.28,
+   "mark": 0.25,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -97,7 +97,7 @@
    "opened": "2026-12-11",
    "p_final": 0.17966799060946134,
    "edge": 0.04466799060946133,
-   "mark": 0.023,
+   "mark": 0.019,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -118,7 +118,7 @@
    "opened": "2026-12-11",
    "p_final": 0.23560851143603811,
    "edge": 0.049391488563961916,
-   "mark": 0.62,
+   "mark": 0.63,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -139,7 +139,7 @@
    "opened": "2026-12-11",
    "p_final": 0.6444642694718677,
    "edge": 0.23053573052813225,
-   "mark": 0.13,
+   "mark": 0.12,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -19783,6 +19783,12 @@
    "equity": 986.17,
    "cash": 963.23,
    "open": 10
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 985.71,
+   "cash": 963.23,
+   "open": 10
   }
  ],
  "eval": {
@@ -33759,7 +33765,7 @@
    }
   },
   "2026-12-15": {
-   "equity": 986.17,
+   "equity": 985.71,
    "skill": {
     "stat": null,
     "ml": null,
@@ -42934,11 +42940,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 362,
-  "pool": 513,
-  "gen_items": 0,
+  "scored_total": 449,
+  "pool": 527,
+  "gen_items": 15,
   "gen_scored": 0,
-  "ts": "2026-12-15 03:07 UTC",
+  "ts": "2026-12-15 03:14 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -42955,14 +42961,14 @@
     "equity"
    ],
    "WEATHER_BLOCK_SKILL": -0.5,
-   "HIST_MAX": 40,
+   "HIST_MAX": 25,
    "SCORE_TIMEOUT": null,
    "SKILL_GATE": null,
-   "GENERIC_ENABLED": false,
+   "GENERIC_ENABLED": true,
    "GENERIC_BET": null,
    "STRATEGY_VERSION": "2026-12-08-learn1"
   },
-  "raw": 0,
-  "cands": 0
+  "raw": 300,
+  "cands": 25
  }
 }
