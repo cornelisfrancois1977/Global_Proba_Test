@@ -1315,14 +1315,20 @@ def run_cycle():
     ex = ThreadPoolExecutor(max_workers=8)
     try:
         futs = {ex.submit(score_market, mk, models, now_ts): mid for mid, mk in gen_items}
-        for fut in as_completed(futs, timeout=float(os.environ.get("SCORE_TIMEOUT", "90"))):
+        t_gen0 = time.monotonic()
+        gen_errs = 0
+        for fut in as_completed(futs, timeout=float(os.environ.get("SCORE_TIMEOUT", "120"))):
             mid = futs[fut]
             try:
                 s = fut.result(timeout=1)
                 if s:
                     scored[mid] = s
-            except Exception:
-                pass
+            except Exception as _ge:
+                gen_errs += 1
+                if gen_errs <= 3:
+                    print(f"[SCORE-GEN-ERR] {mid}: {_ge}", flush=True)
+        state.setdefault("runtime_cache", []).append({"date": today, "gen_ms": round((time.monotonic() - t_gen0) * 1000), "gen_scored": sum(1 for _m in scored if _m not in wspec), "gen_total": len(gen_items), "gen_errs": gen_errs})
+        state["runtime_cache"] = state["runtime_cache"][-30:]
     except TimeoutError:
         print("[SCORE] Timeout partiel sur le scoring générique, poursuite du cycle...", flush=True)
     finally:
