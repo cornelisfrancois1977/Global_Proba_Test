@@ -581,6 +581,8 @@ def _ask_gemini(client, mk, today):
 
 
 def gemini_probs(state, mks, today):
+    if not GEMINI_PROBS or gemini_harmful(state):
+        return {}
     client = get_gemini()
     if not client:
         return {}
@@ -1120,10 +1122,17 @@ def settle_all(state):
 # 7. CYCLE
 # ==========================================
 def score_market(mk, models, now_ts):
-    hist = fetch_history(mk["yes_token"], now_ts - 8 * 86400, now_ts)
+    try:
+        d = http_get(f"{CLOB}/prices-history",
+                     {"market": mk["yes_token"], "startTs": int(now_ts - 8 * 86400), "endTs": int(now_ts), "fidelity": 60},
+                     retries=1, timeout=6)
+        hist = sorted((int(x["t"]), float(x["p"])) for x in (d or {}).get("history", []))
+    except Exception:
+        hist = []
     x = feature_vector(hist, now_ts, mk["days_left"], mk["p"])
     if x is None:
-        return None
+        # Repli minimal si CLOB/prices-history est lent ou bloqué: utilise uniquement logit_p (suffisant pour Platt / ML / Gemini)
+        x = {"logit_p": logit(mk["p"]), "chg_1d": 0.0, "chg_7d": 0.0, "std_7d": 0.0, "log_days": math.log1p(max(mk["days_left"], 0.0))}
     out = {"x": x, "srcs": {"stat": None, "ml": None}}
     if models:
         out["srcs"]["stat"] = predict(models, "platt", x)
@@ -1254,7 +1263,7 @@ def run_cycle():
     weights = source_weights(state, models)
     print(f"[WEIGHTS] {weights} | Gemini mode: {GEMINI_MODE}")
 
-    print(f"[CFG] GENERIC={os.environ.get('GENERIC')!r} -> GENERIC_ENABLED={GENERIC_ENABLED} | HIST_MAX={HIST_MAX}")
+    print(f"[CFG] GENERIC={os.environ.get('GENERIC')!r} -> GENERIC_ENABLED={GENERIC_ENABLED} | HIST_MAX={HIST_MAX} | GEMINI_PROBS={GEMINI_PROBS} | GEMINI_AUDIT={GEMINI_AUDIT} | GEMINI_HARM_SKILL={GEMINI_HARM_SKILL} | WEATHER_BLOCK_SKILL={WEATHER_BLOCK_SKILL}")
     raw = fetch_open_markets() if GENERIC_ENABLED else []
     cands = [mk for mk in (parse_market(m) for m in raw) if tradable(mk)]
     cands.sort(key=lambda m: -m["liq"])

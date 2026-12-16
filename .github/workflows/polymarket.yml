@@ -117,7 +117,7 @@ jobs:
         if: steps.schedule_gate.outputs.should_run == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'cycle'))
         env:
           SCAN_MAX: ${{ vars.SCAN_MAX || '300' }}
-          HIST_MAX: ${{ vars.HIST_MAX || '60' }}
+          HIST_MAX: ${{ vars.HIST_MAX || '25' }}
           MAX_NEW_BETS_PER_CYCLE: ${{ vars.MAX_NEW_BETS_PER_CYCLE || '6' }}
           MAX_OPEN_BETS: ${{ vars.MAX_OPEN_BETS || '30' }}
           MAX_BETS_PER_EVENT: ${{ vars.MAX_BETS_PER_EVENT || '1' }}
