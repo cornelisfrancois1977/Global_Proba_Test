@@ -13,7 +13,7 @@
    "opened": "2026-12-10",
    "p_final": 0.7295622046331055,
    "edge": 0.11543779536689447,
-   "mark": 0.02300000000000002,
+   "mark": 0.07399999999999995,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -34,7 +34,7 @@
    "opened": "2026-12-10",
    "p_final": 0.5378943195799908,
    "edge": 0.21710568042000922,
-   "mark": 0.55,
+   "mark": 0.77,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -55,7 +55,7 @@
    "opened": "2026-12-11",
    "p_final": 0.23560851143603811,
    "edge": 0.049391488563961916,
-   "mark": 0.7,
+   "mark": 0.84,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -76,7 +76,7 @@
    "opened": "2026-12-11",
    "p_final": 0.6444642694718677,
    "edge": 0.23053573052813225,
-   "mark": 0.18000000000000005,
+   "mark": 0.24,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -97,7 +97,7 @@
    "opened": "2026-12-12",
    "p_final": 0.12909508611308335,
    "edge": 0.08590491388691668,
-   "mark": 0.94,
+   "mark": 0.953,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -21761,6 +21761,39 @@
    "spread": 0.050000000000000044,
    "dl": 0.3742917765042296,
    "ev": "1565716"
+  },
+  "7837725": {
+   "ts": 1797433254.641885,
+   "p_mkt": 0.125,
+   "crypto": 0.19078093193968107,
+   "crypto_raw": 0.19078093193968107,
+   "crypto_ml": 0.09714188119409371,
+   "gemini": null,
+   "final": 0.125,
+   "x": null,
+   "wspec": {
+    "kind": "crypto",
+    "asset": "BTC",
+    "mode": "between",
+    "lo": 40000.0,
+    "hi": 42000.0,
+    "strike": null,
+    "end_ts": 1797958800.0,
+    "date": "2026-12-22",
+    "start_ts": null,
+    "src": "binance",
+    "spot": 43311.61,
+    "tau_h": 145.95,
+    "vol_ann": 0.712,
+    "iv_ann": 0.774,
+    "ml_active": false
+   },
+   "ask": 0.16,
+   "bid": 0.09,
+   "liq": 427.3688,
+   "spread": 0.07,
+   "dl": 6.082508144792583,
+   "ev": "1566735"
   }
  },
  "cooldown": {
@@ -24002,6 +24035,12 @@
   {
    "date": "2026-12-16",
    "equity": 980.17,
+   "cash": 966.03,
+   "open": 6
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 983.99,
    "cash": 966.03,
    "open": 6
   }
@@ -38488,7 +38527,7 @@
    }
   },
   "2026-12-16": {
-   "equity": 980.17,
+   "equity": 983.99,
    "skill": {
     "stat": null,
     "ml": null,
@@ -48438,11 +48477,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 510,
-  "pool": 632,
+  "scored_total": 330,
+  "pool": 626,
   "gen_items": 15,
   "gen_scored": 0,
-  "ts": "2026-12-16 14:09 UTC",
+  "ts": "2026-12-16 15:04 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
