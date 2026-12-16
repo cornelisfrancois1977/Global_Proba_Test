@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-16 04:05 UTC
+## Polymarket paper — 2026-12-16 05:03 UTC
 
-Equity $975.89 (départ $1,000, -2.4%) | cash $966.03 | 6 paris ouverts | exposition $11.84
+Equity $975.15 (départ $1,000, -2.5%) | cash $966.03 | 6 paris ouverts | exposition $11.84
 Paris clos: 114 | taux de réussite 43% | ROI sur mises -6.4%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -56,7 +56,7 @@ Exploration ouverte: 6 paris, $11.84 exposés
 
 | Poche | État | Détail |
 |---|---|---|
-| explore_crypto | QUARANTINED | encore 835 min — ROI -22.1% < -20% sur 27 clos |
+| explore_crypto | QUARANTINED | encore 777 min — ROI -22.1% < -20% sur 27 clos |
 | explore_weather | PROBATION | -1 paris restants, mise <= $2 |
 
 **Niches détectées** (labo contrefactuel, 56 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=3.12; 2 moitiés chronologiques positives requises)
@@ -86,30 +86,30 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Poche | État | Mult | Raison |
 |---|---|---|---|
 | crypto | STOPPED | x0.00 | skill crypto -30.4% < -15% (n=100) |
-| explore_crypto | STOPPED | x0.00 | QUARANTAINE explore_crypto (835 min) |
+| explore_crypto | STOPPED | x0.00 | QUARANTAINE explore_crypto (777 min) |
 | explore_equity | STOPPED | x0.00 | skill equity -48.3% < -15% (n=98) |
 | explore_weather | STOPPED | x0.00 | ROI explore_weather -40.3% < -15% (n=30) |
 | weather | CONTAINED | x0.65 | skill incertain weather -9.6% (n=100) |
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will the price of Ethereum be above $1,300 on December 16? | NO | $2.00 | 0.16 | $0.21 | 12-16 | exploration crypto edge +0.115 |
-| Will the price of Bitcoin be above $44,000 on December 16? | NO | $2.00 | 0.24 | $2.04 | 12-16 | exploration crypto edge +0.217 |
-| Will the price of Ethereum be between $1,400 and $1,500 on December 17? | NO | $1.98 | 0.71 | $1.38 | 12-17 | exploration crypto edge +0.049 |
-| Will the price of Bitcoin be above $42,000 on December 17? | NO | $1.98 | 0.12 | $1.74 | 12-17 | exploration crypto edge +0.231 |
-| Will the price of Ethereum be between $1,500 and $1,600 on December 18? | NO | $1.94 | 0.79 | $2.25 | 12-18 | exploration crypto edge +0.086 |
+| Will the price of Ethereum be above $1,300 on December 16? | NO | $2.00 | 0.16 | $0.14 | 12-16 | exploration crypto edge +0.115 |
+| Will the price of Bitcoin be above $44,000 on December 16? | NO | $2.00 | 0.24 | $1.63 | 12-16 | exploration crypto edge +0.217 |
+| Will the price of Ethereum be between $1,400 and $1,500 on December 17? | NO | $1.98 | 0.71 | $1.30 | 12-17 | exploration crypto edge +0.049 |
+| Will the price of Bitcoin be above $42,000 on December 17? | NO | $1.98 | 0.12 | $1.58 | 12-17 | exploration crypto edge +0.231 |
+| Will the price of Ethereum be between $1,500 and $1,600 on December 18? | NO | $1.94 | 0.79 | $2.22 | 12-18 | exploration crypto edge +0.086 |
 | Will the price of Bitcoin be above $52,000 on December 18? | NO | $1.94 | 0.85 | $2.24 | 12-18 | exploration crypto edge +0.083 |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2026-12-16 04:05 UTC
+Généré: 2026-12-16 05:03 UTC
 
 Bot: bot2_multifamily | version stratégie: 2026-12-08-learn1
 
 Alertes automatiques: 
-- Scoring générique vide (0/17): aucun marché générique scoré, donc ni stat, ni ML, ni Gemini-probabilités. Vérifier les historiques de prix (HIST_MAX, SCORE_TIMEOUT).
+- Scoring générique vide (0/18): aucun marché générique scoré, donc ni stat, ni ML, ni Gemini-probabilités. Vérifier les historiques de prix (HIST_MAX, SCORE_TIMEOUT).
 
 Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-11 — Coupe/boost des familles d'exploration par GRAPPES (sous-jacent x jour de clôture), pas par pari [EXPLORE_BANDIT=0]
@@ -124,7 +124,7 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
 Réglages actifs: GEMINI_MODE=blend, GEMINI_PROBS=True, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'equity'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2026-12-16 04:05 UTC): marchés scorés 397/521, génériques 0/17, nouveaux paris principal 0 + exploration 0
+Dernier cycle (2026-12-16 05:03 UTC): marchés scorés 419/533, génériques 0/18, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-08; aujourd'hui {'postmortem:OK': 4, 'postmortem:EMPTY': 1}; hier {'postmortem:OK': 6, 'audit:REJECT': 1}
 Vetos d'exploration en attente de résolution: 0
 Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=34 grappes=19 ROI/grappe -19% IC95 unilat [-48%, +9%]); explore_equity: keep (n=14 grappes=14 ROI/grappe +58% IC95 unilat [-24%, +139%]); explore_weather: keep (n=53 grappes=53 ROI/grappe -20% IC95 unilat [-57%, +17%])
