@@ -34,7 +34,7 @@
    "opened": "2026-12-11",
    "p_final": 0.6444642694718677,
    "edge": 0.23053573052813225,
-   "mark": 0.31000000000000005,
+   "mark": 0.35,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -55,7 +55,7 @@
    "opened": "2026-12-12",
    "p_final": 0.12909508611308335,
    "edge": 0.08590491388691668,
-   "mark": 0.958,
+   "mark": 0.962,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -76,7 +76,7 @@
    "opened": "2026-12-12",
    "p_final": 0.06232069591666316,
    "edge": 0.0826793040833369,
-   "mark": 0.988,
+   "mark": 0.989,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -97,7 +97,7 @@
    "opened": "2026-12-16",
    "p_final": 0.40353892304495315,
    "edge": 0.18146107695504687,
-   "mark": 0.41500000000000004,
+   "mark": 0.37,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -123,7 +123,7 @@
    "opened": "2026-12-16",
    "p_final": 0.49824853239841393,
    "edge": 0.22675146760158604,
-   "mark": 0.275,
+   "mark": 0.22999999999999998,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -149,7 +149,7 @@
    "opened": "2026-12-16",
    "p_final": 0.6070260251620659,
    "edge": 0.1879739748379341,
-   "mark": 0.20499999999999996,
+   "mark": 0.17000000000000004,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -175,7 +175,7 @@
    "opened": "2026-12-16",
    "p_final": 0.171971853554108,
    "edge": 0.18302814644589205,
-   "mark": 0.645,
+   "mark": 0.5900000000000001,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -19583,6 +19583,12 @@
    "equity": 986.26,
    "cash": 968.79,
    "open": 8
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 986.2,
+   "cash": 968.79,
+   "open": 8
   }
  ],
  "eval": {
@@ -34458,7 +34464,7 @@
    }
   },
   "2026-12-16": {
-   "equity": 986.26,
+   "equity": 986.2,
    "skill": {
     "stat": null,
     "ml": null,
@@ -44764,13 +44770,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 383,
-  "pool": 479,
+  "scored_total": 401,
+  "pool": 475,
   "gen_items": 16,
   "gen_scored": 0,
-  "ts": "2026-12-16 18:04 UTC",
+  "ts": "2026-12-16 18:38 UTC",
   "opened": 0,
-  "explored": 4,
+  "explored": 0,
   "flags": {
    "GEMINI_MODE": "blend",
    "GEMINI_PROBS": true,
