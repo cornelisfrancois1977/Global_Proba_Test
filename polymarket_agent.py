@@ -54,7 +54,6 @@ import weather_markets as wm
 import shared_bot_rules as sbr
 import family_gate as fg
 import analysis_context as ac
-import api_signals as apis
 from dataclasses import replace as _dc_replace
 
 _FLAG_TRUE = {"1", "true", "yes", "on", "oui"}
@@ -142,7 +141,7 @@ EXPLORE_ENABLED = _flag("EXPLORE_BETS", "1")
 EXPLORE_FRAC = float(os.environ.get("EXPLORE_FRAC", "0.002"))   # mise = 0.2% de l'equity (min EXPLORE_MIN_BET)
 EXPLORE_MIN_BET = float(os.environ.get("EXPLORE_MIN_BET", "1.0"))   # plancher propre à l'exploration: on veut du NOMBRE de paris, pas de la taille
 EXPLORE_LIQ_FRAC = 0.04       # mise max = 4% de la liquidité du marché (papier)
-EXPLORE_EDGE_MIN = 0.10        # seuil tant que la cellule (source, seuil) n'est pas prouvée par SIM
+EXPLORE_EDGE_MIN = 0.04        # seuil tant que la cellule (source, seuil) n'est pas prouvée par SIM
 EXPLORE_EDGE_MAX = 0.25        # au-delà: probable erreur de données, pas un edge
 EXPLORE_MAX_OPEN = 30
 EXPLORE_MAX_NEW = 8            # par cycle
@@ -164,14 +163,14 @@ EVAL_KEEP = 500
 # Gemini
 GEMINI_MODE = os.environ.get("GEMINI_MODE", "blend")
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "auto")
-GEMINI_PROBS = _flag("GEMINI_PROBS", "1")   # 0 = plus d'appels de probabilité (le veto/audit reste actif)
+GEMINI_PROBS = _flag("GEMINI_PROBS", "0")   # 0 = plus d'appels de probabilité (veto/audit reste actif, aligné Bot 1/3)
 GEMINI_N, GEMINI_EXPLORE, GEMINI_TTL_DAYS = 12, 4, 3
 EXPLORE_AUDIT = _flag("EXPLORE_AUDIT", "1")            # veto Gemini aussi sur certaines familles d'exploration
 EXPLORE_AUDIT_SRCS = set(os.environ.get("EXPLORE_AUDIT_SRCS", "equity").split(","))
 EXPLORE_AUDIT_MAX = int(os.environ.get("EXPLORE_AUDIT_MAX", "3"))          # audits d'exploration max par cycle
 GEMINI_HARM_SKILL = float(os.environ.get("GEMINI_HARM_SKILL", "-0.30"))     # skill live sous ce seuil (n >= GEMINI_HARM_N): plus d'appels de probabilité
 GEMINI_HARM_N = int(os.environ.get("GEMINI_HARM_N", "30"))
-WEATHER_BLOCK_SKILL = float(os.environ.get("WEATHER_BLOCK_SKILL", "-0.15"))   # skill météo live sous ce seuil (n >= 30): pas de pari météo au livre principal
+WEATHER_BLOCK_SKILL = float(os.environ.get("WEATHER_BLOCK_SKILL", "-0.15"))   # skill météo live sous ce seuil (n >= 100): pas de pari météo au livre principal (aligné Bot 1)
 GEMINI_AUDIT = _flag("GEMINI_AUDIT", "1")   # Gemini peut OPPOSER SON VETO à un pari (jamais en ajouter)
 AUDIT_MAX_PER_CYCLE = int(os.environ.get("AUDIT_MAX_PER_CYCLE", "8"))
 AUDIT_FAIL_CLOSED = _flag("AUDIT_FAIL_CLOSED", "1")   # Gemini configuré mais audit indisponible: PAS de pari
@@ -189,7 +188,7 @@ WEATHER_MIN_LIQ = 50.0        # les tranches météo sont peu profondes: seuil b
 WEATHER_MAX_SPREAD = 0.12
 WEATHER_EXPLORE_W = float(os.environ.get("WEATHER_EXPLORE_W", "0.30"))   # poids d'exploration (paper) avant d'avoir LIVE_MIN_N événements résolus
 W_WEATHER_MAX = 0.80
-WEATHER_MIN_Q = 0.20           # pas de pari sur une issue que le modèle juge < 20% (queues de loi normale peu fiables)
+WEATHER_MIN_Q = 0.10           # pas de pari sur une issue que le modèle juge < 10% (queues de loi normale peu fiables)
 METAR_ENABLED = _flag("METAR", "1")     # marchés météo du jour même: tient compte du maximum déjà observé (METAR)
 
 # Crypto (marchés de prix BTC/ETH/SOL/XRP/DOGE) — OPT-IN: CRYPTO=1. Les marchés les plus arbitrés: poids bas au départ.
@@ -625,7 +624,7 @@ def _gemini_json(client, prompt, search=False):
     return json.loads(m.group(0))
 
 
-def audit_context(state, mk, si, stake, srcs, wts, wsp, gov=None, collab=None, api_sig=None):
+def audit_context(state, mk, si, stake, srcs, wts, wsp):
     ctx = {"question": mk["q"], "rules": mk["desc"][:800], "market_yes_price": round(mk["p"], 3),
            "spread": round(mk["spread"], 3), "liquidity_usd": round(mk["liq"]), "days_left": round(mk["days_left"], 1),
            "proposed_side": si[0], "entry_price": round(si[1], 3), "model_prob_of_side": round(si[2], 3),
@@ -641,14 +640,6 @@ def audit_context(state, mk, si, stake, srcs, wts, wsp, gov=None, collab=None, a
                                "ml_corrected_prob_yes": r3(srcs.get(fam_ + "_ml")),
                                "ml_correction_is_active": bool(wsp.get("ml_active")),
                                "open_positions_same_family": sum(1 for q in state["positions"].values() if q.get("family") == fam_)}
-    if gov:
-        ctx["governance"] = {"state": gov.get("state"), "mult": gov.get("mult"), "reason": gov.get("reason"),
-                             "niche_status": gov.get("niche_status"), "niche_cell": gov.get("niche_cell")}
-    if collab:
-        ctx["ml_collaboration"] = collab
-    if api_sig and (api_sig.get("signals") or api_sig.get("flags")):
-        ctx["api_signals"] = {"metrics": api_sig.get("signals"), "flags": api_sig.get("flags"),
-                              "stake_mult": api_sig.get("stake_mult")}
     if wsp and wsp.get("kind") == "crypto":
         ctx["crypto"] = {"asset": wsp["asset"], "mode": wsp["mode"], "lo": wsp["lo"], "hi": wsp["hi"], "strike": wsp["strike"],
                          "resolution_date": wsp["date"], "spot_now": round(wsp.get("spot", 0.0), 2), "hours_left": wsp.get("tau_h"),
@@ -668,28 +659,28 @@ def audit_context(state, mk, si, stake, srcs, wts, wsp, gov=None, collab=None, a
 
 
 def gemini_audit(ctx):
-    """Veto des ABERRATIONS uniquement (question mal lue, unité / date / station incohérentes, signaux API adverses,
-    divergence ML non justifiée ou niche faible). Gemini ne rejette pas pour une simple différence de probabilité."""
+    """Veto des ABERRATIONS uniquement (question mal lue, unité / date / station incohérentes, edge peu crédible vu la liquidité,
+    règles ambiguës, doublon corrélé). Gemini ne rejette pas parce qu'il aurait une autre probabilité. Échec = on laisse passer."""
     client = get_gemini()
     if not client or not GEMINI_AUDIT:
         return {"verdict": "SKIP", "comment": ""}
     prompt = (
-        f"Today is {now_utc():%Y-%m-%d}. You are the risk and niche reviewer of a PAPER-trading bot on Polymarket. "
-        "A quantitative model + ML pipeline proposes the bet below, with governance, ML-divergence, and live API signals. "
-        "Reject if you see obvious data bugs (stale spot >10%, wrong C/F unit, contradictory intraday weather obs), "
-        "adverse live API anomalies (e.g. adverse_book_flow, extreme_funding, high_vix_regime, high_ens_spread), "
-        "or uncompensated ML-vs-raw divergence on a weak/contained niche. "
-        "Do NOT reject because of the year 2026, short time left, or mild probability disagreement. "
-        'Reply ONLY with JSON: {"verdict": "APPROVE" or "REJECT", "niche_tag": "validated|candidate|unclear|avoid", "comment": "<in French, max 35 words>"}\n'
+        "You are the risk reviewer of a PAPER-trading bot on Polymarket. A quantitative model proposes the bet below. "
+        "Your only job is to catch aberrations: a misread question or rules, a unit/date/station mismatch, stale or "
+        "implausible inputs, an edge too large to be credible given the liquidity, a market likely to resolve ambiguously "
+        "or on a different source, or a correlated duplicate of an existing position. Red flags in quant_checks: a model "
+        "probability far from the market price with nothing in the inputs to explain it, a large gap between "
+        "raw_model_prob_yes and ml_corrected_prob_yes, a strike/band many standard deviations from the spot/forecast, an "
+        "intraday observation contradicting the proposed side. If the inputs look internally inconsistent, REJECT: you are "
+        "the last safeguard. Do NOT reject merely because you would estimate a different probability. Reply ONLY with JSON: "
+        '{"verdict": "APPROVE" or "REJECT", "comment": "<in French, max 35 words: why this bet is coherent, or what is aberrant>"}\n'
         + json.dumps(ctx, ensure_ascii=False))
     last = None
     for attempt in range(2):                         # une relance: une erreur réseau ponctuelle ne doit pas suspendre l'audit
         try:
             d = _gemini_json(client, prompt)
             v = str(d.get("verdict", "")).upper()
-            return {"verdict": v if v in ("APPROVE", "REJECT") else "SKIP",
-                    "niche_tag": str(d.get("niche_tag", ""))[:24],
-                    "comment": str(d.get("comment", ""))[:400]}
+            return {"verdict": v if v in ("APPROVE", "REJECT") else "SKIP", "comment": str(d.get("comment", ""))[:400]}
         except Exception as e:
             last = e
             if attempt == 0:
@@ -748,7 +739,7 @@ def weather_blocked(state, ws):
     if ((ws or {}).get("kind") or "weather") != "weather":
         return False
     sk, n = live_skill(state, "weather")
-    return sk is not None and n >= 30 and sk < WEATHER_BLOCK_SKILL
+    return sk is not None and n >= 100 and sk < WEATHER_BLOCK_SKILL
 
 
 def source_weights(state, models):
@@ -795,7 +786,7 @@ def _family_weight(state, fam, explore, wmax, unit_n):
         return {fam: wmax * min(1.0, sk / SKILL_FULL)}
     if leg_n >= LIVE_MIN_N and leg_sk is not None and leg_sk < LEGACY_BROKEN_SKILL:
         return {fam: 0.0}
-    return {fam: 0.0}
+    return {fam: explore}
 
 
 def weather_weights(state):
@@ -845,7 +836,7 @@ def exposure(state, key=None, val=None):
     return sum(p["cost"] for p in state["positions"].values() if key is None or p.get(key) == val)
 
 
-MIN_SIDE_PROB = 0.18           # pas de pari si notre modèle estime < 18% de chance de gagner
+MIN_SIDE_PROB = 0.12           # pas de pari si notre modèle estime < 12% de chance de gagner
 
 def stake_for(state, mk, side_info, equity, pos_frac=None):
     side, cost, q, edge = side_info
@@ -1331,26 +1322,25 @@ def run_cycle():
     # 3. Scorer les marchés génériques en parallèle (8 threads au lieu de 80 appels séquentiels)
     gen_items = [(mid, mk) for mid, mk in pool.items() if mid not in wspec]
     ex = ThreadPoolExecutor(max_workers=8)
+    gen_err, gen_first_err = 0, None
     try:
         futs = {ex.submit(score_market, mk, models, now_ts): mid for mid, mk in gen_items}
-        t_gen0 = time.monotonic()
-        gen_errs = 0
-        for fut in as_completed(futs, timeout=float(os.environ.get("SCORE_TIMEOUT", "120"))):
+        for fut in as_completed(futs, timeout=float(os.environ.get("SCORE_TIMEOUT", "90"))):
             mid = futs[fut]
             try:
                 s = fut.result(timeout=1)
                 if s:
                     scored[mid] = s
-            except Exception as _ge:
-                gen_errs += 1
-                if gen_errs <= 3:
-                    print(f"[SCORE-GEN-ERR] {mid}: {_ge}", flush=True)
-        state.setdefault("runtime_cache", []).append({"date": today, "gen_ms": round((time.monotonic() - t_gen0) * 1000), "gen_scored": sum(1 for _m in scored if _m not in wspec), "gen_total": len(gen_items), "gen_errs": gen_errs})
-        state["runtime_cache"] = state["runtime_cache"][-30:]
+            except Exception as _e:
+                gen_err += 1
+                if gen_first_err is None:
+                    gen_first_err = f"{type(_e).__name__}: {_e}"
     except TimeoutError:
         print("[SCORE] Timeout partiel sur le scoring générique, poursuite du cycle...", flush=True)
     finally:
         ex.shutdown(wait=False, cancel_futures=True)
+    if gen_err:
+        print(f"[SCORE] {gen_err} erreur(s) sur le scoring générique (ex: {gen_first_err})", flush=True)
     print(f"[SCORE] Total scorés : {len(scored)}/{len(pool)}", flush=True)
     ac.record_cycle(state, scored_total=len(scored), pool=len(pool), gen_items=len(gen_items),
                     gen_scored=sum(1 for _m in scored if _m not in wspec))
@@ -1447,7 +1437,6 @@ def run_cycle():
         fn["candidat_valide"] += 1
         ranked.append((si[3], mid, si))
     audits = 0
-    api_cache = {}
     for _, mid, si in sorted(ranked, reverse=True):
         if opened >= MAX_NEW_PER_CYCLE or len(state["positions"]) >= MAX_OPEN:
             fn["plafond_cycle_ou_max_open"] += 1
@@ -1481,8 +1470,7 @@ def run_cycle():
             print(f"[SKILL-GATE] {mk['q'][:60]} | {_s_why}")
             stake = min(stake, _s_cap)
         _w = scored[mid].get("wspec")
-        feats_ = sbr.candidate_features(fam, si, mk, _w)
-        tier, tier_why = sbr.evidence_tier(state, fam, _w, feats_, niche_found)
+        tier, tier_why = sbr.evidence_tier(state, fam, _w, sbr.candidate_features(fam, si, mk, _w), niche_found)
         if tier < 0:
             print(f"[SKIP-NICHE] {mk['q'][:60]} | zone à éviter: {tier_why}")
             fn["zone_a_eviter"] += 1
@@ -1494,30 +1482,14 @@ def run_cycle():
         stake = sbr.high_px_cap(si[1], stake, equity)      # prix > 0.75: gain max ~+15 %, perte max -100 % -> mise <= 0.5 % de l'equity
         if stake < _st0:
             print(f"[CAP-PRIX-ELEVE] {mk['q'][:60]} | prix {si[1]:.2f} > {sbr.HIGH_PX}: mise ${_st0:.2f} -> ${stake:.2f}")
-        gov = sbr.signal_governance(state, fam, _w, feats_, found=niche_found, profile=PROFILE, sim_proven=(tier == 2), now=now_utc().timestamp())
-        if gov["state"] == "STOPPED":
-            print(f"[SKIP-GOV] {mk['q'][:60]} | {gov['reason']}")
-            fn["gov_stop"] += 1
-            continue
-        if gov["state"] == "PROMOTED":
-            stake = round(min(stake * gov["mult"], MAX_POS_FRAC * equity, 0.02 * mk["liq"], state["cash"]), 2)
-            print(f"[PROMOTE] {mk['q'][:60]} | x{gov['mult']:.2f} ({gov['reason']})")
-        elif gov["state"] == "CONTAINED":
-            stake = min(stake, gov["cap"]) if gov["cap"] else round(stake * gov["mult"], 2)
-            print(f"[CONTAIN] {mk['q'][:60]} | mise <= ${stake:.2f} ({gov['reason']})")
-        api_sig = apis.collect_signals(http_get, mk, si[0], _w, cache=api_cache)
-        if api_sig["stake_mult"] != 1.0:
-            stake = round(stake * api_sig["stake_mult"], 2)
-            print(f"[API-SIGNAL] {mk['q'][:60]} | {api_sig['flags']} -> mult x{api_sig['stake_mult']:.2f}")
         if stake < MIN_BET:
             continue
         wts = w_weights if is_w else weights
         srcs_m = {**scored[mid]["srcs"], "gemini": None if is_w else g.get(mid)}
-        collab = sbr.ml_gemini_collaboration(srcs_m, mk["p"], _w, gov=gov, api_sig=api_sig)
         audit = {"verdict": "SKIP", "comment": ""}
         if audits < AUDIT_MAX_PER_CYCLE and GEMINI_AUDIT and get_gemini():
             audits += 1
-            audit = gemini_audit(audit_context(state, mk, si, stake, srcs_m, wts, scored[mid].get("wspec"), gov=gov, collab=collab, api_sig=api_sig))
+            audit = gemini_audit(audit_context(state, mk, si, stake, srcs_m, wts, scored[mid].get("wspec")))
             sbr.gemini_usage(state, "audit", audit["verdict"], today)
             time.sleep(0.5)
         elif GEMINI_AUDIT and get_gemini():
@@ -1549,7 +1521,6 @@ def run_cycle():
 
         open_position(state, mk, si, stake, finals[mid], extra={
             "why": audit["comment"] or "(audit Gemini indisponible)", "family": fam, "audit": audit["verdict"], "tier": tier,
-            "gov": gov["state"], "api_flags": api_sig["flags"],
             "srcs": {k: round(v, 4) for k, v in srcs_m.items() if v is not None}})
         opened += 1
         fn["OUVERT"] += 1
@@ -1639,7 +1610,6 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             cands.append((best[0], mid, best[1], best[2], best[3], best[4], best[5]))
     opened = 0
     x_audits = 0
-    api_cache = {}
     niche_found = sbr.discover_niches(state)      # niches confirmées d'abord, puis edge décroissant
     for edge, mid, src, p, si, proven, wsig in sorted(
             cands, reverse=True,
@@ -1652,8 +1622,7 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             fx["evenement_deja_pris"] += 1
             continue
         _w = scored[mid].get("wspec")
-        feats_ = sbr.candidate_features(src, si, mk, _w)
-        anti = sbr.in_anti_niche(state, src, _w, feats_, niche_found) if EXPLORE_ANTI_NICHE else None
+        anti = sbr.in_anti_niche(state, src, _w, sbr.candidate_features(src, si, mk, _w), niche_found) if EXPLORE_ANTI_NICHE else None
         if anti:
             fx["zone_a_eviter"] += 1
             print(f"[SKIP-NICHE] {mk['q'][:60]} | zone à éviter: {anti}")
@@ -1668,23 +1637,11 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             fx["famille_a_couper"] += 1
             print(f"[SKIP-FAMILLE] explore_{src} coupée: {g_info}")
             continue
-        gov = sbr.signal_governance(state, f"explore_{src}", _w, feats_, found=niche_found, profile=PROFILE, sim_proven=proven, now=now_utc().timestamp())
-        if gov["state"] == "STOPPED":
-            fx["gov_stop"] += 1
-            print(f"[SKIP-GOV] {mk['q'][:60]} | {gov['reason']}")
-            continue
         stake = sbr.explore_stake(PROFILE, equity, EXPLORE_MIN_BET, EXPLORE_FRAC, proven, wsig)
         stake = min(stake, q_cap) if q_cap else stake
         if g_mult > 1.0:
             stake = min(stake * g_mult, max(stake, PROFILE.max_explore_stake))
             print(f"[BOOST-FAMILLE] explore_{src} x{g_mult}: {g_info}")
-        if gov["state"] == "PROMOTED":
-            stake = min(stake * gov["mult"], max(stake * 1.5, PROFILE.max_explore_stake))
-        elif gov["state"] == "CONTAINED" and gov["cap"]:
-            stake = min(stake, gov["cap"])
-        api_sig = apis.collect_signals(http_get, mk, si[0], _w, cache=api_cache)
-        if api_sig["stake_mult"] != 1.0:
-            stake = stake * api_sig["stake_mult"]
         stake = round(min(stake, state["cash"], EXPLORE_LIQ_FRAC * mk["liq"]), 2)
         if stake < EXPLORE_MIN_BET:
             fx["mise<min(liquidite)"] += 1
@@ -1695,10 +1652,9 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
         if sbr.correlation_error(mk["q"], mk["event"], stake, state["positions"].values(), equity, PROFILE, skip_event=True, end_ts=mk.get("end_ts")):
             fx["correlation"] += 1
             continue
-        collab = sbr.ml_gemini_collaboration({src: p}, mk["p"], _w, gov=gov, api_sig=api_sig)
-        if ((EXPLORE_AUDIT and src in EXPLORE_AUDIT_SRCS) or collab["force_audit"]) and x_audits < EXPLORE_AUDIT_MAX and GEMINI_AUDIT and get_gemini():
+        if EXPLORE_AUDIT and src in EXPLORE_AUDIT_SRCS and x_audits < EXPLORE_AUDIT_MAX and GEMINI_AUDIT and get_gemini():
             x_audits += 1
-            _au = gemini_audit(audit_context(state, mk, si, stake, {src: p}, {}, _w, gov=gov, collab=collab, api_sig=api_sig))
+            _au = gemini_audit(audit_context(state, mk, si, stake, {src: p}, {}, scored[mid].get("wspec")))
             sbr.gemini_usage(state, "audit", _au["verdict"], today)
             if _au["verdict"] == "REJECT":
                 fx["audit_explore_veto"] += 1
@@ -1707,7 +1663,6 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
                 continue
         open_position(state, mk, si, stake, p, extra={
             "family": f"explore_{src}", "explore": True, "audit": "NONE",
-            "gov": gov["state"], "api_flags": api_sig["flags"],
             "why": f"exploration {src} edge {si[3]:+.3f}" + (" (cellule SIM prouvée, mise x2)" if proven else ""),
             "srcs": {src: round(p, 4)}})
         exp_x += stake
@@ -1807,7 +1762,6 @@ def _report_books_and_lab(state):
             out.append(f"| {name} | {thr} | {n} | {wr:.0%} | {roi:+.1%} | {'n/a' if t is None else format(t, '.1f')} | {sbr.sim_badge(name, thr, n, roi, t, ok, SIM_MIN_N, SIM_MIN_T)} |")
     out += sbr.quarantine_report(state, now_utc().timestamp())
     out += sbr.niche_report(state)
-    out += sbr.governance_report(state, now_utc().timestamp())
     return out
 
 
@@ -2112,7 +2066,7 @@ def selftest():
            "wspec": {"city": "nyc", "icao": "KLGA", "unit": "F", "lo": 76, "hi": 77, "mu_c": 26.0, "lead": 1}}}}
     evaluate_snapshot(sw_, "w1", "YES")
     assert sw_["weather_events"] == 1 and len(sw_["eval"]["weather"]) == 1 and abs(sw_["weather_cal"]["KLGA"][0][0] + 1.28) < 0.01
-    assert weather_weights({}) == {"weather": 0.0}
+    assert weather_weights({}) == {"weather": WEATHER_EXPLORE_W}
     assert weather_weights({"weather_events": 30, "eval": {"weather": [[0.0, 0.25]] * 40}})["weather"] == W_WEATHER_MAX
     assert weather_weights({"weather_events": 30, "eval": {"weather": [[0.25, 0.0]] * 40}})["weather"] == 0.0
 
@@ -2125,7 +2079,7 @@ def selftest():
     evaluate_snapshot(sc_, "c1", "YES")
     evaluate_snapshot(sc_, "c2", "NO")
     assert sc_["crypto_days"] == ["2026-11-30"] and len(sc_["eval"]["crypto"]) == 2 and "weather_events" not in sc_   # 1 jour, 2 marchés
-    assert crypto_weights({}) == {"crypto": 0.0}
+    assert crypto_weights({}) == {"crypto": CRYPTO_EXPLORE_W}
     assert crypto_weights({"crypto_days": [str(i) for i in range(30)], "eval": {"crypto": [[0.0, 0.25]] * 40}})["crypto"] == W_CRYPTO_MAX
     assert crypto_weights({"crypto_days": [str(i) for i in range(30)], "eval": {"crypto": [[0.25, 0.0]] * 40}})["crypto"] == 0.0
     ctx_ = audit_context({"positions": {}}, {"q": "q", "desc": "d", "p": 0.4, "spread": 0.02, "liq": 1000.0, "days_left": 1.0, "event": "E"},
@@ -2137,7 +2091,7 @@ def selftest():
            "wspec": {"kind": "equity", "asset": "SPX", "date": "2026-11-30"}}}}
     evaluate_snapshot(se_, "e1", "NO")
     assert se_["equity_days"] == ["2026-11-30"] and len(se_["eval"]["equity"]) == 1 and "crypto_days" not in se_ and "weather_events" not in se_
-    assert equity_weights({}) == {"equity": 0.0}
+    assert equity_weights({}) == {"equity": EQUITY_EXPLORE_W}
     assert equity_weights({"equity_days": [str(i) for i in range(30)], "eval": {"equity": [[0.0, 0.25]] * 40}})["equity"] == W_EQUITY_MAX
     assert equity_weights({"equity_days": [str(i) for i in range(30)], "eval": {"equity": [[0.25, 0.0]] * 40}})["equity"] == 0.0
     ce_ = audit_context({"positions": {}}, {"q": "q", "desc": "d", "p": 0.4, "spread": 0.02, "liq": 1000.0, "days_left": 1.0, "event": "E"},
