@@ -13,7 +13,7 @@
    "opened": "2026-12-11",
    "p_final": 0.23560851143603811,
    "edge": 0.049391488563961916,
-   "mark": 0.39,
+   "mark": 0.41000000000000003,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -34,7 +34,7 @@
    "opened": "2026-12-11",
    "p_final": 0.6444642694718677,
    "edge": 0.23053573052813225,
-   "mark": 0.02200000000000002,
+   "mark": 0.01200000000000001,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -175,7 +175,7 @@
    "opened": "2026-12-16",
    "p_final": 0.171971853554108,
    "edge": 0.18302814644589205,
-   "mark": 0.28,
+   "mark": 0.29000000000000004,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -201,7 +201,7 @@
    "opened": "2026-12-16",
    "p_final": 0.5357884425685475,
    "edge": 0.12078844256854754,
-   "mark": 0.1,
+   "mark": 0.12,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -227,7 +227,7 @@
    "opened": "2026-12-16",
    "p_final": 0.17498116693296234,
    "edge": 0.12001883306703764,
-   "mark": 0.39,
+   "mark": 0.4,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -253,7 +253,7 @@
    "opened": "2026-12-16",
    "p_final": 0.11101330853946274,
    "edge": 0.1239866914605372,
-   "mark": 0.5800000000000001,
+   "mark": 0.6,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -17125,6 +17125,58 @@
    "spread": 0.010000000000000009,
    "dl": 3.520234688517672,
    "ev": "1550282"
+  },
+  "7830081": {
+   "ts": 1797490854.009426,
+   "p_mkt": 0.505,
+   "weather": 0.4610791506288832,
+   "weather_raw": 0.34954643665026175,
+   "weather_ml": 0.49975312711281444,
+   "gemini": null,
+   "final": 0.505,
+   "x": null,
+   "wspec": {
+    "city": "warsaw",
+    "icao": "EPWA",
+    "unit": "C",
+    "date": "2026-12-17",
+    "lo": 4,
+    "hi": 4,
+    "mu_c": 4.366666666666666,
+    "lead": 0,
+    "sigma_c": 0.7616615189123137,
+    "intraday": true,
+    "obs_max_c": 4.0,
+    "ml_active": true
+   },
+   "ask": 0.55,
+   "bid": 0.46,
+   "liq": 182.4785,
+   "spread": 0.09000000000000002,
+   "dl": 0.20763578608908034,
+   "ev": "1564058"
+  },
+  "7107374": {
+   "ts": 1797490854.009426,
+   "p_mkt": 0.7625,
+   "stat": 0.8209245928091728,
+   "ml": 0.8171179166822037,
+   "gemini": 0.85,
+   "final": 0.7991156631997783,
+   "x": {
+    "logit_p": 1.1664348850068706,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 2.7354044613979704
+   },
+   "wspec": null,
+   "ask": 0.763,
+   "bid": 0.762,
+   "liq": 82963.002158507,
+   "spread": 0.0010000000000000009,
+   "dl": 14.415977342904165,
+   "ev": "1405873"
   }
  },
  "cooldown": {
@@ -19480,6 +19532,12 @@
   {
    "date": "2026-12-17",
    "equity": 973.71,
+   "cash": 959.32,
+   "open": 14
+  },
+  {
+   "date": "2026-12-17",
+   "equity": 973.75,
    "cash": 959.32,
    "open": 14
   }
@@ -32009,6 +32067,12 @@
    "p": 0.05,
    "conf": "high",
    "q": "US strike on Cuba by December 31?"
+  },
+  "7107374": {
+   "date": "2026-12-17",
+   "p": 0.85,
+   "conf": "high",
+   "q": "Marine Le Pen French presidential odds leader on December 31?"
   }
  },
  "model_info": {
@@ -34655,7 +34719,7 @@
    }
   },
   "2026-12-17": {
-   "equity": 973.71,
+   "equity": 973.75,
    "skill": {
     "stat": null,
     "ml": null,
@@ -45270,21 +45334,21 @@
    "audit:REJECT": 4
   },
   "2026-12-17": {
-   "probs:OK": 20,
+   "probs:OK": 21,
    "audit:REJECT": 7,
    "audit:APPROVE": 3,
-   "probs:CACHE": 109
+   "probs:CACHE": 125
   }
  },
  "versions": {
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 313,
-  "pool": 571,
-  "gen_items": 16,
-  "gen_scored": 16,
-  "ts": "2026-12-17 06:52 UTC",
+  "scored_total": 336,
+  "pool": 570,
+  "gen_items": 17,
+  "gen_scored": 17,
+  "ts": "2026-12-17 07:02 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
@@ -45366,6 +45430,13 @@
    "gen_ms": 255,
    "gen_scored": 16,
    "gen_total": 16,
+   "gen_errs": 0
+  },
+  {
+   "date": "2026-12-17",
+   "gen_ms": 171,
+   "gen_scored": 17,
+   "gen_total": 17,
    "gen_errs": 0
   }
  ]
