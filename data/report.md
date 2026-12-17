@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-17 01:02 UTC
+## Polymarket paper — 2026-12-17 02:03 UTC
 
-Equity $978.21 (départ $1,000, -2.2%) | cash $963.22 | 12 paris ouverts | exposition $18.81
+Equity $975.97 (départ $1,000, -2.4%) | cash $963.22 | 12 paris ouverts | exposition $18.81
 Paris clos: 116 | taux de réussite 43% | ROI sur mises -5.1%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -95,24 +95,24 @@ Exploration ouverte: 12 paris, $18.81 exposés
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will the price of Ethereum be between $1,400 and $1,500 on December 17? | NO | $1.98 | 0.71 | $2.10 | 12-17 | exploration crypto edge +0.049 |
-| Will the price of Bitcoin be above $42,000 on December 17? | NO | $1.98 | 0.12 | $0.95 | 12-17 | exploration crypto edge +0.231 |
-| Will the price of Ethereum be between $1,500 and $1,600 on December 18? | NO | $1.94 | 0.79 | $2.35 | 12-18 | exploration crypto edge +0.086 |
+| Will the price of Ethereum be between $1,400 and $1,500 on December 17? | NO | $1.98 | 0.71 | $1.63 | 12-17 | exploration crypto edge +0.049 |
+| Will the price of Bitcoin be above $42,000 on December 17? | NO | $1.98 | 0.12 | $0.48 | 12-17 | exploration crypto edge +0.231 |
+| Will the price of Ethereum be between $1,500 and $1,600 on December 18? | NO | $1.94 | 0.79 | $2.31 | 12-18 | exploration crypto edge +0.086 |
 | Will the price of Bitcoin be above $52,000 on December 18? | NO | $1.94 | 0.85 | $2.25 | 12-18 | exploration crypto edge +0.083 |
-| Will the price of Ethereum be above $1,300 on December 19? | NO | $1.50 | 0.42 | $0.58 | 12-19 | exploration crypto edge +0.181 (cellule SIM prouvée, mise x2) |
-| Will the price of Bitcoin be between $42,000 and $44,000 on December 17? | YES | $1.50 | 0.41 | $1.08 | 12-17 | exploration crypto edge +0.121 (cellule SIM prouvée, mise x2) |
-| Will Bitcoin dip to $35,000 by December 31, 2026? | NO | $1.47 | 0.84 | $1.45 | 01-01 | exploration gemini edge +0.105 |
-| Will the price of Bitcoin be above $40,000 on December 22? | NO | $1.30 | 0.28 | $0.57 | 12-22 | exploration crypto edge +0.227 (cellule SIM prouvée, mise x2) |
+| Will the price of Ethereum be above $1,300 on December 19? | NO | $1.50 | 0.42 | $0.40 | 12-19 | exploration crypto edge +0.181 (cellule SIM prouvée, mise x2) |
+| Will the price of Bitcoin be between $42,000 and $44,000 on December 17? | YES | $1.50 | 0.41 | $0.65 | 12-17 | exploration crypto edge +0.121 (cellule SIM prouvée, mise x2) |
+| Will Bitcoin dip to $35,000 by December 31, 2026? | NO | $1.47 | 0.84 | $1.53 | 01-01 | exploration gemini edge +0.105 |
+| Will the price of Bitcoin be above $40,000 on December 22? | NO | $1.30 | 0.28 | $0.43 | 12-22 | exploration crypto edge +0.227 (cellule SIM prouvée, mise x2) |
 | Will the price of Ethereum be above $1,200 on December 22? | NO | $1.30 | 0.20 | $0.57 | 12-22 | exploration crypto edge +0.188 (cellule SIM prouvée, mise x2) |
-| Will the price of Bitcoin be above $44,000 on December 21? | NO | $1.30 | 0.65 | $0.81 | 12-21 | exploration crypto edge +0.183 (cellule SIM prouvée, mise x2) |
-| Will the price of Ethereum be above $1,400 on December 20? | NO | $1.30 | 0.70 | $1.09 | 12-20 | exploration crypto edge +0.120 (cellule SIM prouvée, mise x2) |
-| Will the price of Bitcoin be above $46,000 on December 20? | NO | $1.30 | 0.77 | $1.19 | 12-20 | exploration crypto edge +0.124 (cellule SIM prouvée, mise x2) |
+| Will the price of Bitcoin be above $44,000 on December 21? | NO | $1.30 | 0.65 | $0.62 | 12-21 | exploration crypto edge +0.183 (cellule SIM prouvée, mise x2) |
+| Will the price of Ethereum be above $1,400 on December 20? | NO | $1.30 | 0.70 | $0.89 | 12-20 | exploration crypto edge +0.120 (cellule SIM prouvée, mise x2) |
+| Will the price of Bitcoin be above $46,000 on December 20? | NO | $1.30 | 0.77 | $1.00 | 12-20 | exploration crypto edge +0.124 (cellule SIM prouvée, mise x2) |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2026-12-17 01:02 UTC
+Généré: 2026-12-17 02:03 UTC
 
 Bot: bot2_multifamily | version stratégie: 2026-12-08-learn1
 
@@ -131,7 +131,7 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
 Réglages actifs: GEMINI_MODE=blend, GEMINI_PROBS=True, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'equity'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2026-12-17 01:02 UTC): marchés scorés 419/526, génériques 17/17, nouveaux paris principal 0 + exploration 0
-Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-17; aujourd'hui {'probs:OK': 17, 'audit:REJECT': 2, 'audit:APPROVE': 1, 'probs:CACHE': 16}; hier {'postmortem:OK': 6, 'postmortem:EMPTY': 1, 'audit:APPROVE': 4, 'audit:REJECT': 4}
+Dernier cycle (2026-12-17 02:03 UTC): marchés scorés 367/525, génériques 16/16, nouveaux paris principal 0 + exploration 0
+Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-17; aujourd'hui {'probs:OK': 17, 'audit:REJECT': 3, 'audit:APPROVE': 1, 'probs:CACHE': 32}; hier {'postmortem:OK': 6, 'postmortem:EMPTY': 1, 'audit:APPROVE': 4, 'audit:REJECT': 4}
 Vetos d'exploration en attente de résolution: 5
 Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=36 grappes=21 ROI/grappe -8% IC95 unilat [-45%, +29%]); explore_equity: keep (n=14 grappes=14 ROI/grappe +58% IC95 unilat [-24%, +139%]); explore_weather: keep (n=53 grappes=53 ROI/grappe -20% IC95 unilat [-57%, +17%])
