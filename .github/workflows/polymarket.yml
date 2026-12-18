@@ -105,13 +105,13 @@ jobs:
       # Garde-fou: les tests internes (sans réseau) tournent à chaque push et à la demande, pas à chaque cycle planifié.
       - name: Tests internes
         if: steps.schedule_gate.outputs.should_run == 'true' && github.event_name != 'schedule' && (github.event_name == 'push' || inputs.mode == 'selftest')
-        run: python polymarket_agent.py --selftest
+        run: python polymarket_agent_llm_arena.py --selftest
 
       - name: Bootstrap (data/train.csv)
         if: steps.schedule_gate.outputs.should_run == 'true' && github.event_name == 'workflow_dispatch' && inputs.mode == 'bootstrap'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python polymarket_agent.py --bootstrap
+        run: python polymarket_agent_llm_arena.py --bootstrap
 
       - name: Cycle de l'agent
         if: steps.schedule_gate.outputs.should_run == 'true' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'cycle'))
@@ -150,7 +150,7 @@ jobs:
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
           EMAIL_RECIPIENT: ${{ secrets.EMAIL_RECIPIENT }}
           FORCE_EMAIL: ${{ inputs.force_email && '1' || '0' }}
-        run: python polymarket_agent.py
+        run: python polymarket_agent_llm_arena.py
 
       - name: Commit de l'état et des données
         if: ${{ steps.schedule_gate.outputs.should_run == 'true' && always() && github.event_name != 'push' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
