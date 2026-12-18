@@ -123,6 +123,8 @@ jobs:
           MAX_BETS_PER_EVENT: ${{ vars.MAX_BETS_PER_EVENT || '1' }}
           # --- Gemini (commente et peut OPPOSER SON VETO; sans clé: ancien filet de sécurité, mise réduite) ---
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'auto' }}
           GEMINI_MODE: ${{ vars.GEMINI_MODE || 'blend' }}
           GEMINI_AUDIT: ${{ vars.GEMINI_AUDIT || '1' }}
