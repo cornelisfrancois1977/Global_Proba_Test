@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-18 20:01 UTC
+## Polymarket paper — 2026-12-18 21:01 UTC
 
-Equity $966.91 (départ $1,000, -3.3%) | cash $938.99 | 24 paris ouverts | exposition $40.34
+Equity $966.39 (départ $1,000, -3.4%) | cash $936.99 | 25 paris ouverts | exposition $42.34
 Paris clos: 126 | taux de réussite 44% | ROI sur mises -5.6%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -13,7 +13,7 @@ Paris clos: 126 | taux de réussite 44% | ROI sur mises -5.6%
 
 **Livre principal:** 13 clos | réussite 54% | P&L $-2.87 | ROI -2.0%
 **Livre exploration:** 113 clos | réussite 43% | P&L $-17.84 | ROI -7.9%
-Exploration ouverte: 24 paris, $40.34 exposés
+Exploration ouverte: 25 paris, $42.34 exposés
 **ROI réalisé par edge d'entrée:** <0.05: n=22, ROI +11.5% | 0.05-0.10: n=40, ROI +19.4% | >=0.10: n=64, ROI -24.6%
 
 **Laboratoire contrefactuel** (1$ par marché résolu, premier instantané, jusqu'au règlement; ✔ VALIDÉ = n≥30, ROI≥3%, t≥1.0; ⚡ SIGNAL = ROI≥15%, n≥5, edge≥0.12)
@@ -84,27 +84,27 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will the price of Ethereum be between $1,400 and $1,500 on December 20? | NO | $2.00 | 0.41 | $2.67 | 12-20 | exploration crypto edge +0.121 (cellule SIM prouvée, mise x2) |
+| Will the price of Ethereum be between $1,400 and $1,500 on December 20? | NO | $2.00 | 0.41 | $2.52 | 12-20 | exploration crypto edge +0.121 (cellule SIM prouvée, mise x2) |
+| Will the price of Bitcoin be between $44,000 and $46,000 on December 19? | NO | $2.00 | 0.35 | $2.00 | 12-19 | exploration crypto edge +0.122 (cellule SIM prouvée, mise x2) |
 | Will Manchester United FC win on 2026-12-20? | YES | $1.95 | 0.14 | $1.88 | 12-20 | exploration gemini edge +0.145 |
 | Will FC Barcelona win on 2026-12-19? | NO | $1.95 | 0.14 | $1.88 | 12-19 | exploration gemini edge +0.215 |
 | Will Manchester City FC win on 2026-12-19? | YES | $1.95 | 0.80 | $1.91 | 12-19 | exploration ml edge +0.060 |
 | Will the highest temperature in Milan be 6°C on December 18? | NO | $1.95 | 0.72 | $0.01 | 12-18 | exploration weather edge +0.045 |
-| Will the highest temperature in Warsaw be 5°C on December 18? | NO | $1.95 | 0.69 | $1.82 | 12-18 | exploration weather edge +0.040 |
+| Will the highest temperature in Warsaw be 5°C on December 18? | NO | $1.95 | 0.69 | $1.46 | 12-18 | exploration weather edge +0.040 |
 | Will the highest temperature in Ankara be 5°C on December 18? | NO | $1.95 | 0.56 | $0.00 | 12-18 | exploration weather edge +0.060 |
-| Will the highest temperature in Munich be 3°C on December 18? | NO | $1.95 | 0.76 | $2.55 | 12-18 | exploration weather edge +0.050 |
-| Will Nicolás Maduro be the leader of Venezuela end of 2026? | YES | $1.94 | 0.85 | $1.94 | 01-01 | exploration ml edge +0.041 |
+| Will the highest temperature in Munich be 3°C on December 18? | NO | $1.95 | 0.76 | $2.50 | 12-18 | exploration weather edge +0.050 |
+| Will Nicolás Maduro be the leader of Venezuela end of 2026? | YES | $1.94 | 0.85 | $1.93 | 01-01 | exploration ml edge +0.041 |
 | Will the highest temperature in London be 12°C on December 18? | NO | $1.94 | 0.78 | $2.50 | 12-18 | exploration weather edge +0.086 |
 | Will the highest temperature in Madrid be 11°C on December 18? | NO | $1.94 | 0.40 | $0.05 | 12-18 | exploration weather edge +0.081 |
 | Will the highest temperature in Amsterdam be 10°C on December 18? | YES | $1.94 | 0.15 | $0.13 | 12-18 | exploration weather edge +0.071 |
 | Will the highest temperature in Tel Aviv be 19°C on December 18? | NO | $1.94 | 0.93 | $2.08 | 12-18 | exploration weather edge +0.040 |
 | Will the price of Ethereum be above $1,300 on December 19? | NO | $1.50 | 0.42 | $0.01 | 12-19 | exploration crypto edge +0.181 (cellule SIM prouvée, mise x2) |
-| Will Bitcoin dip to $35,000 by December 31, 2026? | NO | $1.47 | 0.84 | $1.60 | 01-01 | exploration gemini edge +0.105 |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2026-12-18 20:01 UTC
+Généré: 2026-12-18 21:01 UTC
 
 Bot: bot2_multifamily | version stratégie: 2026-12-08-learn1
 
@@ -123,7 +123,7 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
 Réglages actifs: GEMINI_MODE=blend, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'equity'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2026-12-18 20:01 UTC): marchés scorés 460/513, génériques 23/23, nouveaux paris principal 0 + exploration 0
+Dernier cycle (2026-12-18 21:01 UTC): marchés scorés 428/525, génériques 22/22, nouveaux paris principal 0 + exploration 1
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-17; aujourd'hui {'postmortem:OK': 6, 'postmortem:EMPTY': 1}; hier {'probs:OK': 25, 'audit:REJECT': 9, 'audit:APPROVE': 8, 'probs:CACHE': 273, 'probs:ERR': 3, 'postmortem:OK': 4}
 Vetos d'exploration en attente de résolution: 7
 Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=42 grappes=25 ROI/grappe -12% IC95 unilat [-44%, +21%]); explore_equity: keep (n=15 grappes=15 ROI/grappe +47% IC95 unilat [-31%, +125%]); explore_weather: keep (n=56 grappes=56 ROI/grappe -17% IC95 unilat [-52%, +18%])
