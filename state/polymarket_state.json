@@ -1,5 +1,5 @@
 {
- "cash": 944.1519083750189,
+ "cash": 942.1519083750189,
  "bankroll0": 1000.0,
  "positions": {
   "7775463": {
@@ -117,7 +117,7 @@
    "opened": "2026-12-16",
    "p_final": 0.17498116693296234,
    "edge": 0.12001883306703764,
-   "mark": 0.01200000000000001,
+   "mark": 0.008000000000000007,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -143,7 +143,7 @@
    "opened": "2026-12-16",
    "p_final": 0.11101330853946274,
    "edge": 0.1239866914605372,
-   "mark": 0.20999999999999996,
+   "mark": 0.24,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -169,7 +169,7 @@
    "opened": "2026-12-17",
    "p_final": 0.05,
    "edge": 0.10499999999999998,
-   "mark": 0.9410000000000001,
+   "mark": 0.94,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -265,7 +265,7 @@
    "opened": "2026-12-17",
    "p_final": 0.07648324391963032,
    "edge": 0.14851675608036963,
-   "mark": 0.62,
+   "mark": 0.65,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -291,7 +291,7 @@
    "opened": "2026-12-17",
    "p_final": 0.097430943959916,
    "edge": 0.13756905604008396,
-   "mark": 0.28,
+   "mark": 0.30000000000000004,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -342,7 +342,7 @@
    "opened": "2026-12-17",
    "p_final": 0.8926260501881732,
    "edge": 0.040626050188173224,
-   "mark": 0.839,
+   "mark": 0.84,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -384,7 +384,7 @@
    "opened": "2026-12-18",
    "p_final": 0.47416441737070864,
    "edge": 0.12083558262929128,
-   "mark": 0.87,
+   "mark": 0.86,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -405,7 +405,7 @@
    "opened": "2026-12-18",
    "p_final": 0.523028273580018,
    "edge": 0.121971726419982,
-   "mark": 0.86,
+   "mark": 0.84,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -413,6 +413,27 @@
    "why": "exploration crypto edge +0.122 (cellule SIM prouv\u00e9e, mise x2)",
    "srcs": {
     "crypto": 0.523
+   }
+  },
+  "7799393": {
+   "side": "NO",
+   "shares": 4.597701149425287,
+   "cost": 2.0,
+   "entry_price": 0.43500000000000005,
+   "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",
+   "event": "1555645",
+   "end_ts": 1797786000.0,
+   "opened": "2026-12-19",
+   "p_final": 0.41736603422128105,
+   "edge": 0.1476339657787189,
+   "mark": 0.43500000000000005,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_crypto",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration crypto edge +0.148 (cellule SIM prouv\u00e9e, mise x2)",
+   "srcs": {
+    "crypto": 0.4174
    }
   }
  },
@@ -19994,6 +20015,149 @@
    "spread": 0.009999999999999995,
    "dl": 13.123581129676765,
    "ev": "556382"
+  },
+  "7859092": {
+   "ts": 1797649262.170769,
+   "p_mkt": 0.993,
+   "weather": 0.9947118720490126,
+   "weather_raw": 0.995,
+   "weather_ml": 0.9946122056009401,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.993,
+   "x": null,
+   "wspec": {
+    "city": "san francisco",
+    "icao": "KSFO",
+    "unit": "F",
+    "date": "2026-12-18",
+    "lo": 56,
+    "hi": 57,
+    "mu_c": 15.166666666666666,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 13.9,
+    "ml_active": true
+   },
+   "ask": 0.996,
+   "bid": 0.99,
+   "liq": 684.1113,
+   "spread": 0.006000000000000005,
+   "dl": -0.6258297047681278,
+   "ev": "1570750"
+  },
+  "7859093": {
+   "ts": 1797649262.170769,
+   "p_mkt": 0.007,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.006999999999999998,
+   "x": null,
+   "wspec": {
+    "city": "san francisco",
+    "icao": "KSFO",
+    "unit": "F",
+    "date": "2026-12-18",
+    "lo": 58,
+    "hi": 59,
+    "mu_c": 15.166666666666666,
+    "lead": 0,
+    "sigma_c": 0.4,
+    "intraday": true,
+    "obs_max_c": 13.9,
+    "ml_active": true
+   },
+   "ask": 0.009,
+   "bid": 0.005,
+   "liq": 1059.66874,
+   "spread": 0.003999999999999999,
+   "dl": -0.6258297050468348,
+   "ev": "1570750"
+  },
+  "7899724": {
+   "ts": 1797649262.170769,
+   "p_mkt": 0.963,
+   "equity": 0.9912481720389906,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.9630000000000001,
+   "x": null,
+   "wspec": {
+    "kind": "equity",
+    "asset": "TSLA",
+    "atype": "stock",
+    "mode": "above",
+    "lo": 350.0,
+    "hi": null,
+    "end_ts": 1797886800.0,
+    "date": "2026-12-21",
+    "src": "",
+    "spot": 393.33,
+    "n_days": 1.0,
+    "sigma_d": 0.04365,
+    "px_source": "yahoo"
+   },
+   "ask": 0.999,
+   "bid": 0.927,
+   "liq": 140.17863,
+   "spread": 0.07199999999999995,
+   "dl": 2.74914226166628,
+   "ev": "1582075"
+  },
+  "7751490": {
+   "ts": 1797649262.170769,
+   "p_mkt": 0.14,
+   "stat": 0.1083648186327435,
+   "ml": 0.11399118792358488,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.1270336241669401,
+   "x": {
+    "logit_p": -1.8152899666382492,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 3.808479169210339
+   },
+   "wspec": null,
+   "ask": 0.15,
+   "bid": 0.13,
+   "liq": 113792.99553308,
+   "spread": 0.01999999999999999,
+   "dl": 44.08182487708275,
+   "ev": "326604"
+  },
+  "7278006": {
+   "ts": 1797649262.170769,
+   "p_mkt": 0.315,
+   "stat": 0.3008458122201919,
+   "ml": 0.3013556696302841,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.3084551158129141,
+   "x": {
+    "logit_p": -0.7768461994365923,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 3.808479169229069
+   },
+   "wspec": null,
+   "ask": 0.32,
+   "bid": 0.31,
+   "liq": 93051.59088481,
+   "spread": 0.010000000000000009,
+   "dl": 44.08182487792715,
+   "ev": "1445760"
   }
  },
  "cooldown": {
@@ -22621,6 +22785,12 @@
    "equity": 967.84,
    "cash": 944.15,
    "open": 17
+  },
+  {
+   "date": "2026-12-19",
+   "equity": 967.81,
+   "cash": 942.15,
+   "open": 18
   }
  ],
  "eval": {
@@ -38205,6 +38375,20 @@
    "edge": 0.122,
    "comment": "exploration crypto edge +0.122 (cellule SIM prouv\u00e9e, mise x2)",
    "family": "explore_crypto"
+  },
+  {
+   "ts": 1797649305.904974,
+   "kind": "open",
+   "id": "7799393",
+   "q": "Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",
+   "side": "NO",
+   "stake": 2.0,
+   "price": 0.435,
+   "p_side": 0.5826,
+   "p_mkt_side": 0.42,
+   "edge": 0.1476,
+   "comment": "exploration crypto edge +0.148 (cellule SIM prouv\u00e9e, mise x2)",
+   "family": "explore_crypto"
   }
  ],
  "vetoes_open": {
@@ -38945,7 +39129,7 @@
    }
   },
   "2026-12-19": {
-   "equity": 967.84,
+   "equity": 967.81,
    "skill": {
     "stat": null,
     "ml": null,
@@ -50620,13 +50804,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 436,
-  "pool": 533,
-  "gen_items": 24,
-  "gen_scored": 24,
-  "ts": "2026-12-19 02:03 UTC",
+  "scored_total": 460,
+  "pool": 535,
+  "gen_items": 26,
+  "gen_scored": 26,
+  "ts": "2026-12-19 03:01 UTC",
   "opened": 0,
-  "explored": 0,
+  "explored": 1,
   "flags": {
    "GEMINI_MODE": "blend",
    "GEMINI_PROBS": false,
