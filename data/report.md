@@ -1,6 +1,6 @@
-## Polymarket paper — 2026-12-19 13:06 UTC
+## Polymarket paper — 2026-12-19 14:03 UTC
 
-Equity $960.26 (départ $1,000, -4.0%) | cash $928.59 | 25 paris ouverts | exposition $42.34
+Equity $964.44 (départ $1,000, -3.6%) | cash $928.59 | 25 paris ouverts | exposition $42.34
 Paris clos: 134 | taux de réussite 44% | ROI sur mises -7.5%
 
 **Poids appris:** stat 0%, ml 48%, gemini 10% (le prix garde 42%)
@@ -84,27 +84,27 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| Will the price of Ethereum be between $1,400 and $1,500 on December 20? | NO | $2.00 | 0.41 | $4.54 | 12-20 | exploration crypto edge +0.121 (cellule SIM prouvée, mise x2) |
-| Will the price of Bitcoin be between $44,000 and $46,000 on December 19? | NO | $2.00 | 0.35 | $5.45 | 12-19 | exploration crypto edge +0.122 (cellule SIM prouvée, mise x2) |
-| Will the price of Bitcoin be between $46,000 and $48,000 on December 20? | NO | $2.00 | 0.44 | $1.89 | 12-20 | exploration crypto edge +0.148 (cellule SIM prouvée, mise x2) |
+| Will the price of Ethereum be between $1,400 and $1,500 on December 20? | NO | $2.00 | 0.41 | $4.44 | 12-20 | exploration crypto edge +0.121 (cellule SIM prouvée, mise x2) |
+| Will the price of Bitcoin be between $44,000 and $46,000 on December 19? | NO | $2.00 | 0.35 | $5.55 | 12-19 | exploration crypto edge +0.122 (cellule SIM prouvée, mise x2) |
+| Will the price of Bitcoin be between $46,000 and $48,000 on December 20? | NO | $2.00 | 0.44 | $1.93 | 12-20 | exploration crypto edge +0.148 (cellule SIM prouvée, mise x2) |
 | Will Manchester United FC win on 2026-12-20? | YES | $1.95 | 0.14 | $1.88 | 12-20 | exploration gemini edge +0.145 |
 | Will FC Barcelona win on 2026-12-19? | NO | $1.95 | 0.14 | $2.02 | 12-19 | exploration gemini edge +0.215 |
-| Will Manchester City FC win on 2026-12-19? | YES | $1.95 | 0.80 | $1.94 | 12-19 | exploration ml edge +0.060 |
-| Will Nicolás Maduro be the leader of Venezuela end of 2026? | YES | $1.94 | 0.85 | $1.93 | 01-01 | exploration ml edge +0.041 |
-| Will the highest temperature in London be 10°C on December 19? | NO | $1.94 | 0.44 | $0.96 | 12-19 | exploration weather edge +0.083 |
-| Will the highest temperature in Ankara be 5°C on December 19? | YES | $1.94 | 0.34 | $0.87 | 12-19 | exploration weather edge +0.338 |
-| Will the highest temperature in Milan be 8°C on December 19? | NO | $1.94 | 0.48 | $0.36 | 12-19 | exploration weather edge +0.330 |
+| Will Manchester City FC win on 2026-12-19? | YES | $1.95 | 0.80 | $1.96 | 12-19 | exploration ml edge +0.060 |
+| Will Nicolás Maduro be the leader of Venezuela end of 2026? | YES | $1.94 | 0.85 | $1.94 | 01-01 | exploration ml edge +0.041 |
+| Will the highest temperature in London be 10°C on December 19? | NO | $1.94 | 0.44 | $0.09 | 12-19 | exploration weather edge +0.083 |
+| Will the highest temperature in Ankara be 5°C on December 19? | YES | $1.94 | 0.34 | $5.70 | 12-19 | exploration weather edge +0.338 |
+| Will the highest temperature in Milan be 8°C on December 19? | NO | $1.94 | 0.48 | $0.20 | 12-19 | exploration weather edge +0.330 |
 | Will the highest temperature in Paris be 11°C on December 19? | YES | $1.94 | 0.12 | $0.17 | 12-19 | exploration weather edge +0.092 |
 | Will the highest temperature in Madrid be 13°C on December 19? | YES | $1.94 | 0.35 | $0.05 | 12-19 | exploration weather edge +0.049 |
-| Will the highest temperature in Tel Aviv be 20°C on December 19? | NO | $1.94 | 0.95 | $2.02 | 12-19 | exploration weather edge +0.046 |
-| Will the highest temperature in Munich be 2°C or below on December 19? | NO | $1.92 | 0.53 | $0.87 | 12-19 | exploration weather edge +0.307 |
+| Will the highest temperature in Tel Aviv be 20°C on December 19? | NO | $1.94 | 0.95 | $2.03 | 12-19 | exploration weather edge +0.046 |
+| Will the highest temperature in Munich be 2°C or below on December 19? | NO | $1.92 | 0.53 | $1.20 | 12-19 | exploration weather edge +0.307 |
 | Will the price of Ethereum be above $1,300 on December 19? | NO | $1.50 | 0.42 | $0.00 | 12-19 | exploration crypto edge +0.181 (cellule SIM prouvée, mise x2) |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2026-12-19 13:06 UTC
+Généré: 2026-12-19 14:03 UTC
 
 Bot: bot2_multifamily | version stratégie: 2026-12-08-learn1
 
@@ -123,7 +123,7 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
 Réglages actifs: GEMINI_MODE=blend, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'equity'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2026-12-19 13:06 UTC): marchés scorés 516/613, génériques 24/24, nouveaux paris principal 0 + exploration 0
+Dernier cycle (2026-12-19 14:03 UTC): marchés scorés 462/612, génériques 24/24, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-17; aujourd'hui {'audit:REJECT': 3, 'postmortem:OK': 6}; hier {'postmortem:OK': 8, 'postmortem:EMPTY': 1}
 Vetos d'exploration en attente de résolution: 10
 Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=42 grappes=25 ROI/grappe -12% IC95 unilat [-44%, +21%]); explore_equity: keep (n=15 grappes=15 ROI/grappe +47% IC95 unilat [-31%, +125%]); explore_weather: keep (n=64 grappes=64 ROI/grappe -21% IC95 unilat [-52%, +10%])
