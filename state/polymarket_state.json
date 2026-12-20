@@ -1,5 +1,5 @@
 {
- "cash": 931.0738432694693,
+ "cash": 923.4338432694694,
  "bankroll0": 1000.0,
  "positions": {
   "7837770": {
@@ -39,7 +39,7 @@
    "opened": "2026-12-16",
    "p_final": 0.6070260251620659,
    "edge": 0.1879739748379341,
-   "mark": 0.007000000000000006,
+   "mark": 0.0050000000000000044,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -65,7 +65,7 @@
    "opened": "2026-12-16",
    "p_final": 0.171971853554108,
    "edge": 0.18302814644589205,
-   "mark": 0.07999999999999996,
+   "mark": 0.040000000000000036,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -117,7 +117,7 @@
    "opened": "2026-12-16",
    "p_final": 0.11101330853946274,
    "edge": 0.1239866914605372,
-   "mark": 0.15000000000000002,
+   "mark": 0.041000000000000036,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -143,7 +143,7 @@
    "opened": "2026-12-17",
    "p_final": 0.05,
    "edge": 0.10499999999999998,
-   "mark": 0.9299999999999999,
+   "mark": 0.94,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -216,7 +216,7 @@
    "opened": "2026-12-17",
    "p_final": 0.07648324391963032,
    "edge": 0.14851675608036963,
-   "mark": 0.7,
+   "mark": 0.6599999999999999,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -242,7 +242,7 @@
    "opened": "2026-12-17",
    "p_final": 0.097430943959916,
    "edge": 0.13756905604008396,
-   "mark": 0.27,
+   "mark": 0.24,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -314,7 +314,7 @@
    "opened": "2026-12-18",
    "p_final": 0.47416441737070864,
    "edge": 0.12083558262929128,
-   "mark": 0.97,
+   "mark": 0.975,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -335,7 +335,7 @@
    "opened": "2026-12-19",
    "p_final": 0.41736603422128105,
    "edge": 0.1476339657787189,
-   "mark": 0.16000000000000003,
+   "mark": 0.12,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -356,7 +356,7 @@
    "opened": "2026-12-20",
    "p_final": 0.5958020446801782,
    "edge": 0.04080204468017812,
-   "mark": 0.57,
+   "mark": 0.54,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -377,7 +377,7 @@
    "opened": "2026-12-20",
    "p_final": 0.1001320306996261,
    "edge": 0.08486796930037388,
-   "mark": 0.65,
+   "mark": 0.0030000000000000027,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -398,7 +398,7 @@
    "opened": "2026-12-20",
    "p_final": 0.17015697157374798,
    "edge": 0.04884302842625199,
-   "mark": 0.75,
+   "mark": 0.696,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -419,7 +419,7 @@
    "opened": "2026-12-20",
    "p_final": 0.08901381223979703,
    "edge": 0.04598618776020302,
-   "mark": 0.986,
+   "mark": 0.981,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -440,7 +440,7 @@
    "opened": "2026-12-20",
    "p_final": 0.17861283546957607,
    "edge": 0.06638716453042393,
-   "mark": 0.0020000000000000018,
+   "mark": 0.0010000000000000009,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -461,7 +461,7 @@
    "opened": "2026-12-20",
    "p_final": 0.2099252671490411,
    "edge": 0.06507473285095888,
-   "mark": 0.982,
+   "mark": 0.978,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -490,6 +490,90 @@
    "why": "exploration weather edge +0.064",
    "srcs": {
     "weather": 0.1053
+   }
+  },
+  "7819093": {
+   "side": "YES",
+   "shares": 8.883720930232558,
+   "cost": 1.91,
+   "entry_price": 0.215,
+   "q": "Will the price of Bitcoin be between $44,000 and $46,000 on December 21?",
+   "event": "1561069",
+   "end_ts": 1797872400.0,
+   "opened": "2026-12-20",
+   "p_final": 0.32767392747047,
+   "edge": 0.11267392747046998,
+   "mark": 0.215,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_crypto",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration crypto edge +0.113",
+   "srcs": {
+    "crypto": 0.3277
+   }
+  },
+  "7837780": {
+   "side": "NO",
+   "shares": 2.45186136071887,
+   "cost": 1.91,
+   "entry_price": 0.779,
+   "q": "Will the price of Ethereum be between $1,600 and $1,700 on December 22?",
+   "event": "1566736",
+   "end_ts": 1797958800.0,
+   "opened": "2026-12-20",
+   "p_final": 0.15652664056823995,
+   "edge": 0.06447335943176002,
+   "mark": 0.779,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_crypto",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration crypto edge +0.064",
+   "srcs": {
+    "crypto": 0.1565
+   }
+  },
+  "7882174": {
+   "side": "NO",
+   "shares": 2.3435582822085887,
+   "cost": 1.91,
+   "entry_price": 0.8150000000000001,
+   "q": "Will the price of Bitcoin be above $50,000 on December 24?",
+   "event": "1577845",
+   "end_ts": 1798131600.0,
+   "opened": "2026-12-20",
+   "p_final": 0.11204756722236742,
+   "edge": 0.07295243277763253,
+   "mark": 0.8150000000000001,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_crypto",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration crypto edge +0.073",
+   "srcs": {
+    "crypto": 0.112
+   }
+  },
+  "7866373": {
+   "side": "NO",
+   "shares": 2.40251572327044,
+   "cost": 1.91,
+   "entry_price": 0.795,
+   "q": "Will the price of Bitcoin be between $48,000 and $50,000 on December 23?",
+   "event": "1572327",
+   "end_ts": 1798045200.0,
+   "opened": "2026-12-20",
+   "p_final": 0.16477378719270086,
+   "edge": 0.0402262128072991,
+   "mark": 0.795,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_crypto",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration crypto edge +0.040",
+   "srcs": {
+    "crypto": 0.1648
    }
   }
  },
@@ -23542,6 +23626,30 @@
    "spread": 0.010000000000000009,
    "dl": 42.66522215954959,
    "ev": "1445760"
+  },
+  "7746052": {
+   "ts": 1797775247.634777,
+   "p_mkt": 0.08,
+   "stat": 0.05336234856921603,
+   "ml": 0.05745551553389121,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.06953056789386472,
+   "x": {
+    "logit_p": -2.4423470353692043,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 3.7755983157442006
+   },
+   "wspec": null,
+   "ask": 0.09,
+   "bid": 0.07,
+   "liq": 67113.26414701,
+   "spread": 0.01999999999999999,
+   "dl": 42.62360119646898,
+   "ev": "1320942"
   }
  },
  "cooldown": {
@@ -26391,6 +26499,12 @@
    "equity": 959.73,
    "cash": 931.07,
    "open": 21
+  },
+  {
+   "date": "2026-12-20",
+   "equity": 957.4,
+   "cash": 923.43,
+   "open": 25
   }
  ],
  "eval": {
@@ -42560,6 +42674,62 @@
    "edge": 0.0637,
    "comment": "exploration weather edge +0.064",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1797775487.381564,
+   "kind": "open",
+   "id": "7819093",
+   "q": "Will the price of Bitcoin be between $44,000 and $46,000 on December 21?",
+   "side": "YES",
+   "stake": 1.91,
+   "price": 0.215,
+   "p_side": 0.3277,
+   "p_mkt_side": 0.2,
+   "edge": 0.1127,
+   "comment": "exploration crypto edge +0.113",
+   "family": "explore_crypto"
+  },
+  {
+   "ts": 1797775487.383153,
+   "kind": "open",
+   "id": "7837780",
+   "q": "Will the price of Ethereum be between $1,600 and $1,700 on December 22?",
+   "side": "NO",
+   "stake": 1.91,
+   "price": 0.779,
+   "p_side": 0.8435,
+   "p_mkt_side": 0.748,
+   "edge": 0.0645,
+   "comment": "exploration crypto edge +0.064",
+   "family": "explore_crypto"
+  },
+  {
+   "ts": 1797775487.384526,
+   "kind": "open",
+   "id": "7882174",
+   "q": "Will the price of Bitcoin be above $50,000 on December 24?",
+   "side": "NO",
+   "stake": 1.91,
+   "price": 0.815,
+   "p_side": 0.888,
+   "p_mkt_side": 0.8,
+   "edge": 0.073,
+   "comment": "exploration crypto edge +0.073",
+   "family": "explore_crypto"
+  },
+  {
+   "ts": 1797775487.387893,
+   "kind": "open",
+   "id": "7866373",
+   "q": "Will the price of Bitcoin be between $48,000 and $50,000 on December 23?",
+   "side": "NO",
+   "stake": 1.91,
+   "price": 0.795,
+   "p_side": 0.8352,
+   "p_mkt_side": 0.775,
+   "edge": 0.0402,
+   "comment": "exploration crypto edge +0.040",
+   "family": "explore_crypto"
   }
  ],
  "vetoes_open": {
@@ -43340,7 +43510,7 @@
    }
   },
   "2026-12-20": {
-   "equity": 959.73,
+   "equity": 957.4,
    "skill": {
     "stat": null,
     "ml": null,
@@ -55885,13 +56055,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 492,
-  "pool": 578,
+  "scored_total": 446,
+  "pool": 542,
   "gen_items": 24,
   "gen_scored": 24,
-  "ts": "2026-12-20 13:03 UTC",
+  "ts": "2026-12-20 14:04 UTC",
   "opened": 0,
-  "explored": 0,
+  "explored": 4,
   "flags": {
    "GEMINI_MODE": "blend",
    "GEMINI_PROBS": false,
