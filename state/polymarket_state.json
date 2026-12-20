@@ -1,5 +1,5 @@
 {
- "cash": 932.9938432694693,
+ "cash": 931.0738432694693,
  "bankroll0": 1000.0,
  "positions": {
   "7837770": {
@@ -39,7 +39,7 @@
    "opened": "2026-12-16",
    "p_final": 0.6070260251620659,
    "edge": 0.1879739748379341,
-   "mark": 0.009000000000000008,
+   "mark": 0.008000000000000007,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -65,7 +65,7 @@
    "opened": "2026-12-16",
    "p_final": 0.171971853554108,
    "edge": 0.18302814644589205,
-   "mark": 0.08999999999999997,
+   "mark": 0.07999999999999996,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -117,7 +117,7 @@
    "opened": "2026-12-16",
    "p_final": 0.11101330853946274,
    "edge": 0.1239866914605372,
-   "mark": 0.18000000000000005,
+   "mark": 0.19999999999999996,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -216,7 +216,7 @@
    "opened": "2026-12-17",
    "p_final": 0.07648324391963032,
    "edge": 0.14851675608036963,
-   "mark": 0.7,
+   "mark": 0.69,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -293,7 +293,7 @@
    "opened": "2026-12-17",
    "p_final": 0.8926260501881732,
    "edge": 0.040626050188173224,
-   "mark": 0.853,
+   "mark": 0.85,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -314,7 +314,7 @@
    "opened": "2026-12-18",
    "p_final": 0.47416441737070864,
    "edge": 0.12083558262929128,
-   "mark": 0.94,
+   "mark": 0.95,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -377,7 +377,7 @@
    "opened": "2026-12-20",
    "p_final": 0.1001320306996261,
    "edge": 0.08486796930037388,
-   "mark": 0.86,
+   "mark": 0.88,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -398,7 +398,7 @@
    "opened": "2026-12-20",
    "p_final": 0.17015697157374798,
    "edge": 0.04884302842625199,
-   "mark": 0.753,
+   "mark": 0.736,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -419,7 +419,7 @@
    "opened": "2026-12-20",
    "p_final": 0.08901381223979703,
    "edge": 0.04598618776020302,
-   "mark": 0.94,
+   "mark": 0.86,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -440,7 +440,7 @@
    "opened": "2026-12-20",
    "p_final": 0.17861283546957607,
    "edge": 0.06638716453042393,
-   "mark": 0.755,
+   "mark": 0.69,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -461,7 +461,7 @@
    "opened": "2026-12-20",
    "p_final": 0.2099252671490411,
    "edge": 0.06507473285095888,
-   "mark": 0.725,
+   "mark": 0.83,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -469,6 +469,27 @@
    "why": "exploration weather edge +0.065",
    "srcs": {
     "weather": 0.2099
+   }
+  },
+  "7895844": {
+   "side": "NO",
+   "shares": 2.310469314079422,
+   "cost": 1.92,
+   "entry_price": 0.8310000000000001,
+   "q": "Will the highest temperature in Milan be 7\u00b0C on December 20?",
+   "event": "1580735",
+   "end_ts": 1797768000.0,
+   "opened": "2026-12-20",
+   "p_final": 0.10534801485447993,
+   "edge": 0.06365198514551995,
+   "mark": 0.8310000000000001,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_weather",
+   "explore": true,
+   "audit": "NONE",
+   "why": "exploration weather edge +0.064",
+   "srcs": {
+    "weather": 0.1053
    }
   }
  },
@@ -15150,70 +15171,6 @@
    "dl": 43.29036789944326,
    "ev": "1445749"
   },
-  "7878306": {
-   "ts": 1797724854.243685,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "seattle",
-    "icao": "KSEA",
-    "unit": "F",
-    "date": "2026-12-19",
-    "lo": null,
-    "hi": 35,
-    "mu_c": 6.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.46580262724117,
-    "intraday": true,
-    "obs_max_c": 7.2,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 4341.38174,
-   "spread": -0.009000000000000001,
-   "dl": -0.5007071248276366,
-   "ev": "1576350"
-  },
-  "7878316": {
-   "ts": 1797724854.243685,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "seattle",
-    "icao": "KSEA",
-    "unit": "F",
-    "date": "2026-12-19",
-    "lo": 54,
-    "hi": null,
-    "mu_c": 6.766666666666667,
-    "lead": 0,
-    "sigma_c": 0.46580261892521824,
-    "intraday": true,
-    "obs_max_c": 7.2,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 1964.91274,
-   "spread": -0.009000000000000001,
-   "dl": -0.500707127255974,
-   "ev": "1576350"
-  },
   "7895868": {
    "ts": 1797724854.243685,
    "p_mkt": 0.0005,
@@ -15589,134 +15546,6 @@
    "spread": 0.009999999999999995,
    "dl": 43.20693947193247,
    "ev": "1461526"
-  },
-  "7878328": {
-   "ts": 1797728451.583504,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "los angeles",
-    "icao": "KLAX",
-    "unit": "F",
-    "date": "2026-12-19",
-    "lo": null,
-    "hi": 67,
-    "mu_c": 23.733333333333334,
-    "lead": 0,
-    "sigma_c": 0.4319817656477292,
-    "intraday": true,
-    "obs_max_c": 24.4,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 5615.19131,
-   "spread": -0.009000000000000001,
-   "dl": -0.5424068769095121,
-   "ev": "1576352"
-  },
-  "7878338": {
-   "ts": 1797728451.583504,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "los angeles",
-    "icao": "KLAX",
-    "unit": "F",
-    "date": "2026-12-19",
-    "lo": 86,
-    "hi": null,
-    "mu_c": 23.733333333333334,
-    "lead": 0,
-    "sigma_c": 0.43198175778433134,
-    "intraday": true,
-    "obs_max_c": 24.4,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 3165.10616,
-   "spread": -0.009000000000000001,
-   "dl": -0.542406880242957,
-   "ev": "1576352"
-  },
-  "7878339": {
-   "ts": 1797728451.583504,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "san francisco",
-    "icao": "KSFO",
-    "unit": "F",
-    "date": "2026-12-19",
-    "lo": null,
-    "hi": 51,
-    "mu_c": 16.033333333333335,
-    "lead": 0,
-    "sigma_c": 0.4319792348168515,
-    "intraday": true,
-    "obs_max_c": 15.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 4837.16817,
-   "spread": -0.009000000000000001,
-   "dl": -0.5424068806016886,
-   "ev": "1576353"
-  },
-  "7878349": {
-   "ts": 1797728451.583504,
-   "p_mkt": 0.0005,
-   "weather": 0.005000000000000001,
-   "weather_raw": 0.005,
-   "weather_ml": 0.005,
-   "gemini": null,
-   "groq": null,
-   "openrouter": null,
-   "final": 0.0009999999999999996,
-   "x": null,
-   "wspec": {
-    "city": "san francisco",
-    "icao": "KSFO",
-    "unit": "F",
-    "date": "2026-12-19",
-    "lo": 70,
-    "hi": null,
-    "mu_c": 16.033333333333335,
-    "lead": 0,
-    "sigma_c": 0.4319792271587584,
-    "intraday": true,
-    "obs_max_c": 15.0,
-    "ml_active": true
-   },
-   "ask": 0.001,
-   "bid": 0.01,
-   "liq": 1804.04072,
-   "spread": -0.009000000000000001,
-   "dl": -0.5424068842000431,
-   "ev": "1576353"
   },
   "1919737": {
    "ts": 1797739251.922861,
@@ -21751,6 +21580,1126 @@
    "spread": 0.031,
    "dl": 6.3325600109718465,
    "ev": "1587489"
+  },
+  "7895760": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.9295,
+   "weather": 0.7537467718157919,
+   "weather_raw": 0.0265710188045446,
+   "weather_ml": 0.9365487307012584,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.9294999999999999,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 19,
+    "hi": 19,
+    "mu_c": 20.766666666666666,
+    "lead": 0,
+    "sigma_c": 0.4949594534745923,
+    "intraday": true,
+    "obs_max_c": 19.0,
+    "ml_active": true
+   },
+   "ask": 0.959,
+   "bid": 0.9,
+   "liq": 206.22708,
+   "spread": 0.05899999999999994,
+   "dl": 0.09794211508223304,
+   "ev": "1580723"
+  },
+  "7895761": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.05,
+   "weather": 0.08095731852877096,
+   "weather_raw": 0.5079353113651377,
+   "weather_ml": 0.03733424444631861,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.05000000000000001,
+   "x": null,
+   "wspec": {
+    "city": "lucknow",
+    "icao": "VILK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 20,
+    "hi": 20,
+    "mu_c": 20.766666666666666,
+    "lead": 0,
+    "sigma_c": 0.49495945039722655,
+    "intraday": true,
+    "obs_max_c": 19.0,
+    "ml_active": true
+   },
+   "ask": 0.06,
+   "bid": 0.04,
+   "liq": 193.8036362,
+   "spread": 0.019999999999999997,
+   "dl": 0.0979421148504372,
+   "ev": "1580723"
+  },
+  "7895884": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "chongqing",
+    "icao": "ZUCK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": null,
+    "hi": 3,
+    "mu_c": 7.933333333333333,
+    "lead": 0,
+    "sigma_c": 0.41159452482506076,
+    "intraday": true,
+    "obs_max_c": 8.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 6305.1873,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208471145895,
+   "ev": "1580750"
+  },
+  "7895886": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "chongqing",
+    "icao": "ZUCK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 4,
+    "hi": 4,
+    "mu_c": 7.933333333333333,
+    "lead": 0,
+    "sigma_c": 0.41159451846723205,
+    "intraday": true,
+    "obs_max_c": 8.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 15514.43892,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208444378995,
+   "ev": "1580750"
+  },
+  "7895887": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "chongqing",
+    "icao": "ZUCK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 5,
+    "hi": 5,
+    "mu_c": 7.933333333333333,
+    "lead": 0,
+    "sigma_c": 0.41159451521105234,
+    "intraday": true,
+    "obs_max_c": 8.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 21723.599234,
+   "spread": -0.009000000000000001,
+   "dl": 0.0979420842119941,
+   "ev": "1580750"
+  },
+  "7895888": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "chongqing",
+    "icao": "ZUCK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 6,
+    "hi": 6,
+    "mu_c": 7.933333333333333,
+    "lead": 0,
+    "sigma_c": 0.411594511921759,
+    "intraday": true,
+    "obs_max_c": 8.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 21589.46471,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208396916036,
+   "ev": "1580750"
+  },
+  "7895889": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "chongqing",
+    "icao": "ZUCK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 7,
+    "hi": 7,
+    "mu_c": 7.933333333333333,
+    "lead": 0,
+    "sigma_c": 0.4115945089591874,
+    "intraday": true,
+    "obs_max_c": 8.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 17695.46889,
+   "spread": -0.009000000000000001,
+   "dl": 0.0979420837511619,
+   "ev": "1580750"
+  },
+  "7895890": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.9585,
+   "weather": 0.9540249685228969,
+   "weather_raw": 0.8952866794402068,
+   "weather_ml": 0.9653819733804831,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.9585,
+   "x": null,
+   "wspec": {
+    "city": "chongqing",
+    "icao": "ZUCK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 8,
+    "hi": 8,
+    "mu_c": 7.933333333333333,
+    "lead": 0,
+    "sigma_c": 0.4115945061423161,
+    "intraday": true,
+    "obs_max_c": 8.0,
+    "ml_active": true
+   },
+   "ask": 0.997,
+   "bid": 0.92,
+   "liq": 1365.94312,
+   "spread": 0.07699999999999996,
+   "dl": 0.09794208353040396,
+   "ev": "1580750"
+  },
+  "7895891": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0395,
+   "weather": 0.040403870171744884,
+   "weather_raw": 0.10459884338077563,
+   "weather_ml": 0.02909291461244462,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.03950000000000001,
+   "x": null,
+   "wspec": {
+    "city": "chongqing",
+    "icao": "ZUCK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 9,
+    "hi": 9,
+    "mu_c": 7.933333333333333,
+    "lead": 0,
+    "sigma_c": 0.4115945030296291,
+    "intraday": true,
+    "obs_max_c": 8.0,
+    "ml_active": true
+   },
+   "ask": 0.074,
+   "bid": 0.005,
+   "liq": 762.47996,
+   "spread": 0.06899999999999999,
+   "dl": 0.09794208329860811,
+   "ev": "1580750"
+  },
+  "7895892": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0025,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.002499999999999999,
+   "x": null,
+   "wspec": {
+    "city": "chongqing",
+    "icao": "ZUCK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 10,
+    "hi": 10,
+    "mu_c": 7.933333333333333,
+    "lead": 0,
+    "sigma_c": 0.41159450027898503,
+    "intraday": true,
+    "obs_max_c": 8.0,
+    "ml_active": true
+   },
+   "ask": 0.005,
+   "bid": 0.01,
+   "liq": 1238.90327,
+   "spread": -0.005,
+   "dl": 0.09794208306681226,
+   "ev": "1580750"
+  },
+  "7895893": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "chongqing",
+    "icao": "ZUCK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 11,
+    "hi": 11,
+    "mu_c": 7.933333333333333,
+    "lead": 0,
+    "sigma_c": 0.4115944975614548,
+    "intraday": true,
+    "obs_max_c": 8.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 950.18081,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208282397852,
+   "ev": "1580750"
+  },
+  "7895894": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "chongqing",
+    "icao": "ZUCK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 12,
+    "hi": 12,
+    "mu_c": 7.933333333333333,
+    "lead": 0,
+    "sigma_c": 0.4115944946739409,
+    "intraday": true,
+    "obs_max_c": 8.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 1468.00601,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208259218269,
+   "ev": "1580750"
+  },
+  "7895895": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "chongqing",
+    "icao": "ZUCK",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 13,
+    "hi": null,
+    "mu_c": 7.933333333333333,
+    "lead": 0,
+    "sigma_c": 0.4115944918349937,
+    "intraday": true,
+    "obs_max_c": 8.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 2263.9436,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208237142475,
+   "ev": "1580750"
+  },
+  "7895896": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "beijing",
+    "icao": "ZBAA",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": null,
+    "hi": -5,
+    "mu_c": 0.0666666666666667,
+    "lead": 0,
+    "sigma_c": 0.4115917243118639,
+    "intraday": true,
+    "obs_max_c": 2.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 13908.58389,
+   "spread": -0.009000000000000001,
+   "dl": 0.0979420821175531,
+   "ev": "1580752"
+  },
+  "7895897": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "beijing",
+    "icao": "ZBAA",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": -4,
+    "hi": -4,
+    "mu_c": 0.0666666666666667,
+    "lead": 0,
+    "sigma_c": 0.41159171849047693,
+    "intraday": true,
+    "obs_max_c": 2.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 13789.58044,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208186368147,
+   "ev": "1580752"
+  },
+  "7895898": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "beijing",
+    "icao": "ZBAA",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": -3,
+    "hi": -3,
+    "mu_c": 0.0666666666666667,
+    "lead": 0,
+    "sigma_c": 0.4115917147640829,
+    "intraday": true,
+    "obs_max_c": 2.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 13368.65628,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208162084773,
+   "ev": "1580752"
+  },
+  "7895899": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "beijing",
+    "icao": "ZBAA",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": -2,
+    "hi": -2,
+    "mu_c": 0.0666666666666667,
+    "lead": 0,
+    "sigma_c": 0.41159171135558026,
+    "intraday": true,
+    "obs_max_c": 2.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 12609.11168,
+   "spread": -0.009000000000000001,
+   "dl": 0.0979420813890519,
+   "ev": "1580752"
+  },
+  "7895900": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "beijing",
+    "icao": "ZBAA",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": -1,
+    "hi": -1,
+    "mu_c": 0.0666666666666667,
+    "lead": 0,
+    "sigma_c": 0.41159170814134455,
+    "intraday": true,
+    "obs_max_c": 2.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 12232.27319,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208115725606,
+   "ev": "1580752"
+  },
+  "7895901": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "beijing",
+    "icao": "ZBAA",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 0,
+    "hi": 0,
+    "mu_c": 0.0666666666666667,
+    "lead": 0,
+    "sigma_c": 0.4115917048675043,
+    "intraday": true,
+    "obs_max_c": 2.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 22511.5188,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208092546021,
+   "ev": "1580752"
+  },
+  "7895902": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "beijing",
+    "icao": "ZBAA",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 1,
+    "hi": 1,
+    "mu_c": 0.0666666666666667,
+    "lead": 0,
+    "sigma_c": 0.41159170182104465,
+    "intraday": true,
+    "obs_max_c": 2.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 21068.32366,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208070470227,
+   "ev": "1580752"
+  },
+  "7895903": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.9995,
+   "weather": 0.995,
+   "weather_raw": 0.995,
+   "weather_ml": 0.995,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.9989999999999999,
+   "x": null,
+   "wspec": {
+    "city": "beijing",
+    "icao": "ZBAA",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 2,
+    "hi": 2,
+    "mu_c": 0.0666666666666667,
+    "lead": 0,
+    "sigma_c": 0.4115916987922457,
+    "intraday": true,
+    "obs_max_c": 2.0,
+    "ml_active": true
+   },
+   "ask": 1.0,
+   "bid": 0.999,
+   "liq": 2224.40351,
+   "spread": 0.0010000000000000009,
+   "dl": 0.09794208047566591,
+   "ev": "1580752"
+  },
+  "7895904": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "beijing",
+    "icao": "ZBAA",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 3,
+    "hi": 3,
+    "mu_c": 0.0666666666666667,
+    "lead": 0,
+    "sigma_c": 0.4115916955139902,
+    "intraday": true,
+    "obs_max_c": 2.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 3160.727085,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208024387006,
+   "ev": "1580752"
+  },
+  "7895905": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "beijing",
+    "icao": "ZBAA",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 4,
+    "hi": 4,
+    "mu_c": 0.0666666666666667,
+    "lead": 0,
+    "sigma_c": 0.4115916924079259,
+    "intraday": true,
+    "obs_max_c": 2.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 2504.16355,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794208001207422,
+   "ev": "1580752"
+  },
+  "7895906": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "beijing",
+    "icao": "ZBAA",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 5,
+    "hi": null,
+    "mu_c": 0.0666666666666667,
+    "lead": 0,
+    "sigma_c": 0.4115916890457824,
+    "intraday": true,
+    "obs_max_c": 2.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 3221.24237,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794207979131628,
+   "ev": "1580752"
+  },
+  "7895907": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wuhan",
+    "icao": "ZHHH",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": null,
+    "hi": -1,
+    "mu_c": 5.566666666666666,
+    "lead": 0,
+    "sigma_c": 0.41158974921041064,
+    "intraday": true,
+    "obs_max_c": 6.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 13485.31719,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794207954848254,
+   "ev": "1580753"
+  },
+  "7895908": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wuhan",
+    "icao": "ZHHH",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 0,
+    "hi": 0,
+    "mu_c": 5.566666666666666,
+    "lead": 0,
+    "sigma_c": 0.4115897426914287,
+    "intraday": true,
+    "obs_max_c": 6.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 23224.43347,
+   "spread": -0.009000000000000001,
+   "dl": 0.0979420793056488,
+   "ev": "1580753"
+  },
+  "7895909": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wuhan",
+    "icao": "ZHHH",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 1,
+    "hi": 1,
+    "mu_c": 5.566666666666666,
+    "lead": 0,
+    "sigma_c": 0.411589737561014,
+    "intraday": true,
+    "obs_max_c": 6.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 23135.86247,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794207906281506,
+   "ev": "1580753"
+  },
+  "7895910": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wuhan",
+    "icao": "ZHHH",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 2,
+    "hi": 2,
+    "mu_c": 5.566666666666666,
+    "lead": 0,
+    "sigma_c": 0.4115897325012419,
+    "intraday": true,
+    "obs_max_c": 6.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 22506.31936,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794207883101923,
+   "ev": "1580753"
+  },
+  "7895911": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wuhan",
+    "icao": "ZHHH",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 3,
+    "hi": 3,
+    "mu_c": 5.566666666666666,
+    "lead": 0,
+    "sigma_c": 0.41158972927817594,
+    "intraday": true,
+    "obs_max_c": 6.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 22402.583362,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794207859922338,
+   "ev": "1580753"
+  },
+  "7895912": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wuhan",
+    "icao": "ZHHH",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 4,
+    "hi": 4,
+    "mu_c": 5.566666666666666,
+    "lead": 0,
+    "sigma_c": 0.4115897246599198,
+    "intraday": true,
+    "obs_max_c": 6.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 22087.99182,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794207837846544,
+   "ev": "1580753"
+  },
+  "7895913": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wuhan",
+    "icao": "ZHHH",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 5,
+    "hi": 5,
+    "mu_c": 5.566666666666666,
+    "lead": 0,
+    "sigma_c": 0.4115897214368538,
+    "intraday": true,
+    "obs_max_c": 6.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 21113.82948,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794207814942907,
+   "ev": "1580753"
+  },
+  "7895914": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.9975,
+   "weather": 0.995,
+   "weather_raw": 0.995,
+   "weather_ml": 0.995,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.9975,
+   "x": null,
+   "wspec": {
+    "city": "wuhan",
+    "icao": "ZHHH",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 6,
+    "hi": 6,
+    "mu_c": 5.566666666666666,
+    "lead": 0,
+    "sigma_c": 0.4115897167457475,
+    "intraday": true,
+    "obs_max_c": 6.0,
+    "ml_active": true
+   },
+   "ask": 0.999,
+   "bid": 0.996,
+   "liq": 1152.001215403,
+   "spread": 0.0030000000000000027,
+   "dl": 0.09794207792867113,
+   "ev": "1580753"
+  },
+  "7895915": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.003,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0030000000000000014,
+   "x": null,
+   "wspec": {
+    "city": "wuhan",
+    "icao": "ZHHH",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 7,
+    "hi": 7,
+    "mu_c": 5.566666666666666,
+    "lead": 0,
+    "sigma_c": 0.4115897123040977,
+    "intraday": true,
+    "obs_max_c": 6.0,
+    "ml_active": true
+   },
+   "ask": 0.004,
+   "bid": 0.002,
+   "liq": 1301.06767,
+   "spread": 0.002,
+   "dl": 0.09794207770791319,
+   "ev": "1580753"
+  },
+  "7895916": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wuhan",
+    "icao": "ZHHH",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 8,
+    "hi": 8,
+    "mu_c": 5.566666666666666,
+    "lead": 0,
+    "sigma_c": 0.4115897088271601,
+    "intraday": true,
+    "obs_max_c": 6.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 1299.23852,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794207747611734,
+   "ev": "1580753"
+  },
+  "7895917": {
+   "ts": 1797759524.752489,
+   "p_mkt": 0.0005,
+   "weather": 0.005000000000000001,
+   "weather_raw": 0.005,
+   "weather_ml": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.0009999999999999996,
+   "x": null,
+   "wspec": {
+    "city": "wuhan",
+    "icao": "ZHHH",
+    "unit": "C",
+    "date": "2026-12-20",
+    "lo": 9,
+    "hi": null,
+    "mu_c": 5.566666666666666,
+    "lead": 0,
+    "sigma_c": 0.4115897040919021,
+    "intraday": true,
+    "obs_max_c": 6.0,
+    "ml_active": true
+   },
+   "ask": 0.001,
+   "bid": 0.01,
+   "liq": 1440.64285,
+   "spread": -0.009000000000000001,
+   "dl": 0.09794207724432151,
+   "ev": "1580753"
   }
  },
  "cooldown": {
@@ -24570,6 +25519,12 @@
    "equity": 961.11,
    "cash": 932.99,
    "open": 20
+  },
+  {
+   "date": "2026-12-20",
+   "equity": 961.08,
+   "cash": 931.07,
+   "open": 21
   }
  ],
  "eval": {
@@ -24600,30 +25555,6 @@
    ]
   ],
   "final": [
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
-   [
-    1e-06,
-    0.0
-   ],
    [
     1e-06,
     0.0
@@ -26591,6 +27522,30 @@
    [
     4e-06,
     4e-06
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
+   ],
+   [
+    1e-06,
+    0.0
    ],
    [
     1e-06,
@@ -28604,36 +29559,6 @@
    ]
   ],
   "weather": [
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
-   [
-    2.5e-05,
-    0.0,
-    0
-   ],
    [
     2.5e-05,
     0.0,
@@ -31103,6 +32028,36 @@
     2.5e-05,
     0.0,
     0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
+   ],
+   [
+    2.5e-05,
+    0.0,
+    0
    ]
   ],
   "equity": [
@@ -31544,30 +32499,6 @@
    ]
   ],
   "weather_raw": [
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
    [
     2.5e-05,
     0.0
@@ -33543,33 +34474,33 @@
    [
     2.5e-05,
     0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
    ]
   ],
   "weather_ml": [
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.0
-   ],
    [
     2.5e-05,
     0.0
@@ -35537,6 +36468,30 @@
    [
     2.5e-05,
     4e-06
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    0.0
    ],
    [
     2.5e-05,
@@ -40725,6 +41680,20 @@
    "edge": 0.0651,
    "comment": "exploration weather edge +0.065",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1797759548.628461,
+   "kind": "open",
+   "id": "7895844",
+   "q": "Will the highest temperature in Milan be 7\u00b0C on December 20?",
+   "side": "NO",
+   "stake": 1.92,
+   "price": 0.831,
+   "p_side": 0.8947,
+   "p_mkt_side": 0.793,
+   "edge": 0.0637,
+   "comment": "exploration weather edge +0.064",
+   "family": "explore_weather"
   }
  ],
  "vetoes_open": {
@@ -41505,7 +42474,7 @@
    }
   },
   "2026-12-20": {
-   "equity": 961.11,
+   "equity": 961.08,
    "skill": {
     "stat": null,
     "ml": null,
@@ -41540,13 +42509,13 @@
  },
  "fam_ml": {
   "weather": {
-   "n": 9463,
+   "n": 9469,
    "n_dates": 21,
    "active": true,
    "reason": "valid\u00e9 hors \u00e9chantillon",
    "b_raw": 0.0238,
    "b_ml": 0.0115,
-   "b_mkt": 0.0115
+   "b_mkt": 0.0114
   },
   "crypto": {
    "n": 968,
@@ -51992,36 +52961,6 @@
     0.0
    ],
    [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    0.000922,
-    0.001444
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
-    2.5e-05,
-    2.5e-05,
-    0.0
-   ],
-   [
     0.012874,
     0.007854,
     0.011025
@@ -52965,6 +53904,36 @@
     2.5e-05,
     2.5e-05,
     4e-06
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
+   ],
+   [
+    2.5e-05,
+    2.5e-05,
+    0.0
    ],
    [
     2.5e-05,
@@ -54046,13 +55015,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 486,
-  "pool": 557,
-  "gen_items": 26,
-  "gen_scored": 26,
-  "ts": "2026-12-20 09:01 UTC",
+  "scored_total": 517,
+  "pool": 582,
+  "gen_items": 24,
+  "gen_scored": 24,
+  "ts": "2026-12-20 09:39 UTC",
   "opened": 0,
-  "explored": 2,
+  "explored": 1,
   "flags": {
    "GEMINI_MODE": "blend",
    "GEMINI_PROBS": false,
