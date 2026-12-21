@@ -39,7 +39,7 @@
    "opened": "2026-12-16",
    "p_final": 0.6070260251620659,
    "edge": 0.1879739748379341,
-   "mark": 0.009000000000000008,
+   "mark": 0.010000000000000009,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -65,7 +65,7 @@
    "opened": "2026-12-16",
    "p_final": 0.171971853554108,
    "edge": 0.18302814644589205,
-   "mark": 0.13,
+   "mark": 0.12,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -91,7 +91,7 @@
    "opened": "2026-12-17",
    "p_final": 0.05,
    "edge": 0.10499999999999998,
-   "mark": 0.907,
+   "mark": 0.905,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -141,7 +141,7 @@
    "opened": "2026-12-17",
    "p_final": 0.07648324391963032,
    "edge": 0.14851675608036963,
-   "mark": 0.86,
+   "mark": 0.88,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -167,7 +167,7 @@
    "opened": "2026-12-17",
    "p_final": 0.097430943959916,
    "edge": 0.13756905604008396,
-   "mark": 0.51,
+   "mark": 0.55,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -218,7 +218,7 @@
    "opened": "2026-12-17",
    "p_final": 0.8926260501881732,
    "edge": 0.040626050188173224,
-   "mark": 0.875,
+   "mark": 0.88,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -239,7 +239,7 @@
    "opened": "2026-12-20",
    "p_final": 0.5958020446801782,
    "edge": 0.04080204468017812,
-   "mark": 0.43,
+   "mark": 0.31,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -281,7 +281,7 @@
    "opened": "2026-12-20",
    "p_final": 0.32767392747047,
    "edge": 0.11267392747046998,
-   "mark": 0.68,
+   "mark": 0.71,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -302,7 +302,7 @@
    "opened": "2026-12-20",
    "p_final": 0.15652664056823995,
    "edge": 0.06447335943176002,
-   "mark": 0.927,
+   "mark": 0.937,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -323,7 +323,7 @@
    "opened": "2026-12-20",
    "p_final": 0.11204756722236742,
    "edge": 0.07295243277763253,
-   "mark": 0.9299999999999999,
+   "mark": 0.94,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -344,7 +344,7 @@
    "opened": "2026-12-20",
    "p_final": 0.16477378719270086,
    "edge": 0.0402262128072991,
-   "mark": 0.89,
+   "mark": 0.9,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -365,7 +365,7 @@
    "opened": "2026-12-20",
    "p_final": 0.3932439968921001,
    "edge": 0.04824399689210007,
-   "mark": 0.25,
+   "mark": 0.24,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -386,7 +386,7 @@
    "opened": "2026-12-21",
    "p_final": 0.45128769732997476,
    "edge": 0.1237123026700252,
-   "mark": 0.13,
+   "mark": 0.0,
    "ver": "2026-12-08-learn1",
    "family": "explore_equity",
    "explore": true,
@@ -449,7 +449,7 @@
    "opened": "2026-12-21",
    "p_final": 0.31856329084972335,
    "edge": 0.046436709150276645,
-   "mark": 0.7030000000000001,
+   "mark": 0.7010000000000001,
    "ver": "2026-12-08-learn1",
    "family": "explore_equity",
    "explore": true,
@@ -27191,6 +27191,12 @@
    "equity": 954.19,
    "cash": 924.09,
    "open": 21
+  },
+  {
+   "date": "2026-12-21",
+   "equity": 953.57,
+   "cash": 924.09,
+   "open": 21
   }
  ],
  "eval": {
@@ -43933,7 +43939,7 @@
   },
   "7899699": {
    "side": "NO",
-   "cost": 0.5750000000000001,
+   "cost": 0.6749999999999999,
    "q": "Will Microsoft (MSFT) close above $460 on December 21?",
    "date": "2026-12-21",
    "explore": true
@@ -44706,7 +44712,7 @@
    }
   },
   "2026-12-21": {
-   "equity": 954.19,
+   "equity": 953.57,
    "skill": {
     "stat": null,
     "ml": null,
@@ -57587,7 +57593,7 @@
    "postmortem:OK": 12
   },
   "2026-12-21": {
-   "audit:REJECT": 12,
+   "audit:REJECT": 13,
    "audit:APPROVE": 2,
    "postmortem:OK": 3
   }
@@ -57596,11 +57602,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 554,
-  "pool": 617,
-  "gen_items": 17,
-  "gen_scored": 17,
-  "ts": "2026-12-21 12:04 UTC",
+  "scored_total": 444,
+  "pool": 614,
+  "gen_items": 18,
+  "gen_scored": 18,
+  "ts": "2026-12-21 13:04 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
