@@ -13,7 +13,7 @@
    "opened": "2026-12-16",
    "p_final": 0.49824853239841393,
    "edge": 0.22675146760158604,
-   "mark": 0.013000000000000012,
+   "mark": 0.01200000000000001,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -65,7 +65,7 @@
    "opened": "2026-12-16",
    "p_final": 0.171971853554108,
    "edge": 0.18302814644589205,
-   "mark": 0.12,
+   "mark": 0.09999999999999998,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -91,7 +91,7 @@
    "opened": "2026-12-17",
    "p_final": 0.05,
    "edge": 0.10499999999999998,
-   "mark": 0.927,
+   "mark": 0.924,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -141,7 +141,7 @@
    "opened": "2026-12-17",
    "p_final": 0.07648324391963032,
    "edge": 0.14851675608036963,
-   "mark": 0.8200000000000001,
+   "mark": 0.81,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -167,7 +167,7 @@
    "opened": "2026-12-17",
    "p_final": 0.097430943959916,
    "edge": 0.13756905604008396,
-   "mark": 0.49,
+   "mark": 0.47,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -218,7 +218,7 @@
    "opened": "2026-12-17",
    "p_final": 0.8926260501881732,
    "edge": 0.040626050188173224,
-   "mark": 0.865,
+   "mark": 0.874,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -239,7 +239,7 @@
    "opened": "2026-12-20",
    "p_final": 0.5958020446801782,
    "edge": 0.04080204468017812,
-   "mark": 0.48,
+   "mark": 0.52,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -260,7 +260,7 @@
    "opened": "2026-12-20",
    "p_final": 0.17015697157374798,
    "edge": 0.04884302842625199,
-   "mark": 0.95,
+   "mark": 0.94,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -302,7 +302,7 @@
    "opened": "2026-12-20",
    "p_final": 0.15652664056823995,
    "edge": 0.06447335943176002,
-   "mark": 0.901,
+   "mark": 0.9,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -365,7 +365,7 @@
    "opened": "2026-12-20",
    "p_final": 0.3932439968921001,
    "edge": 0.04824399689210007,
-   "mark": 0.28,
+   "mark": 0.3,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -386,7 +386,7 @@
    "opened": "2026-12-21",
    "p_final": 0.45128769732997476,
    "edge": 0.1237123026700252,
-   "mark": 0.18999999999999995,
+   "mark": 0.19999999999999996,
    "ver": "2026-12-08-learn1",
    "family": "explore_equity",
    "explore": true,
@@ -449,7 +449,7 @@
    "opened": "2026-12-21",
    "p_final": 0.31856329084972335,
    "edge": 0.046436709150276645,
-   "mark": 0.637,
+   "mark": 0.75,
    "ver": "2026-12-08-learn1",
    "family": "explore_equity",
    "explore": true,
@@ -470,7 +470,7 @@
    "opened": "2026-12-21",
    "p_final": 0.36452767478714965,
    "edge": 0.10047232521285032,
-   "mark": 0.09999999999999998,
+   "mark": 0.06000000000000005,
    "ver": "2026-12-08-learn1",
    "family": "explore_equity",
    "explore": true,
@@ -18063,6 +18063,37 @@
    "spread": 0.010000000000000009,
    "dl": 34.832639778181914,
    "ev": "203716"
+  },
+  "7899765": {
+   "ts": 1797829259.967669,
+   "p_mkt": 0.94,
+   "equity": 0.9263108277435443,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.9400000000000001,
+   "x": null,
+   "wspec": {
+    "kind": "equity",
+    "asset": "OIL",
+    "atype": "commodity",
+    "mode": "above",
+    "lo": 79.0,
+    "hi": null,
+    "end_ts": 1797890400.0,
+    "date": "2026-12-21",
+    "src": "cme",
+    "spot": 81.36,
+    "n_days": 0.61,
+    "sigma_d": 0.02753,
+    "px_source": "yahoo"
+   },
+   "ask": 0.99,
+   "bid": 0.89,
+   "liq": 463.3,
+   "spread": 0.09999999999999998,
+   "dl": 0.7074951739940378,
+   "ev": "1582091"
   }
  },
  "cooldown": {
@@ -21006,6 +21037,12 @@
   {
    "date": "2026-12-21",
    "equity": 954.5,
+   "cash": 924.09,
+   "open": 21
+  },
+  {
+   "date": "2026-12-21",
+   "equity": 954.89,
    "cash": 924.09,
    "open": 21
   }
@@ -37750,7 +37787,7 @@
   },
   "7899699": {
    "side": "NO",
-   "cost": 0.705,
+   "cost": 0.615,
    "q": "Will Microsoft (MSFT) close above $460 on December 21?",
    "date": "2026-12-21",
    "explore": true
@@ -38523,7 +38560,7 @@
    }
   },
   "2026-12-21": {
-   "equity": 954.5,
+   "equity": 954.89,
    "skill": {
     "stat": null,
     "ml": null,
@@ -51388,7 +51425,7 @@
    "postmortem:OK": 12
   },
   "2026-12-21": {
-   "audit:REJECT": 5,
+   "audit:REJECT": 6,
    "audit:APPROVE": 2,
    "postmortem:OK": 3
   }
@@ -51397,11 +51434,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 379,
-  "pool": 421,
-  "gen_items": 21,
-  "gen_scored": 21,
-  "ts": "2026-12-21 04:01 UTC",
+  "scored_total": 354,
+  "pool": 424,
+  "gen_items": 18,
+  "gen_scored": 18,
+  "ts": "2026-12-21 05:01 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
