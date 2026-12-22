@@ -1,4 +1,4 @@
-## Polymarket paper — 2026-12-22 00:57 UTC
+## Polymarket paper — 2026-12-22 01:03 UTC
 
 Equity $957.59 (départ $1,000, -4.2%) | cash $938.19 | 13 paris ouverts | exposition $21.08
 Paris clos: 166 | taux de réussite 43% | ROI sur mises -9.1%
@@ -67,8 +67,8 @@ Exploration ouverte: 13 paris, $21.08 exposés
 
 | Poche | État | Détail |
 |---|---|---|
-| explore_crypto | QUARANTINED | encore 2463 min — ROI -7.6% < +0% sur 30 clos |
-| explore_weather | QUARANTINED | encore 1263 min — ROI -45.1% < +0% sur 25 clos |
+| explore_crypto | QUARANTINED | encore 2457 min — ROI -7.6% < +0% sur 30 clos |
+| explore_weather | QUARANTINED | encore 1257 min — ROI -45.1% < +0% sur 25 clos |
 
 **Niches détectées** (labo contrefactuel, 66 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=3.17; 2 moitiés chronologiques positives requises)
 
@@ -97,8 +97,8 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | YES | $1.94 | 0.85 | $2.04 | 01-01 | exploration ml edge +0.041 |
 | Will the price of Ethereum be between $1,600 and $1,700 on December 22? | NO | $1.91 | 0.78 | $2.39 | 12-22 | exploration crypto edge +0.064 |
 | Will the price of Bitcoin be above $50,000 on December 24? | NO | $1.91 | 0.82 | $2.28 | 12-24 | exploration crypto edge +0.073 |
-| Will the price of Bitcoin be between $48,000 and $50,000 on December 23? | NO | $1.91 | 0.80 | $2.27 | 12-23 | exploration crypto edge +0.040 |
-| Will the price of Bitcoin be between $46,000 and $48,000 on December 22? | YES | $1.91 | 0.35 | $1.00 | 12-22 | exploration crypto edge +0.048 |
+| Will the price of Bitcoin be between $48,000 and $50,000 on December 23? | NO | $1.91 | 0.80 | $2.28 | 12-23 | exploration crypto edge +0.040 |
+| Will the price of Bitcoin be between $46,000 and $48,000 on December 22? | YES | $1.91 | 0.35 | $0.94 | 12-22 | exploration crypto edge +0.048 |
 | Will the price of Bitcoin be above $42,000 on December 25? | YES | $1.91 | 0.82 | $2.01 | 12-25 | exploration crypto edge +0.048 |
 | Will Bitcoin dip to $35,000 by December 31, 2026? | NO | $1.47 | 0.84 | $1.62 | 01-01 | exploration gemini edge +0.105 |
 | Will Texas Longhorns win the 2027 CFP National Championship? | YES | $1.46 | 0.11 | $1.36 | 01-26 | exploration gemini edge +0.145 |
@@ -106,13 +106,13 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Will the price of Bitcoin be above $40,000 on December 22? | NO | $1.30 | 0.28 | $0.01 | 12-22 | exploration crypto edge +0.227 (cellule SIM prouvée, mise x2) |
 | Will the price of Ethereum be above $1,200 on December 22? | NO | $1.30 | 0.20 | $0.01 | 12-22 | exploration crypto edge +0.188 (cellule SIM prouvée, mise x2) |
 | Will the price of Bitcoin be above $48,000 on December 23? | NO | $1.30 | 0.78 | $1.58 | 12-23 | exploration crypto edge +0.149 (cellule SIM prouvée, mise x2) |
-| Will the price of Ethereum be above $1,500 on December 23? | NO | $1.30 | 0.77 | $0.99 | 12-23 | exploration crypto edge +0.138 (cellule SIM prouvée, mise x2) |
+| Will the price of Ethereum be above $1,500 on December 23? | NO | $1.30 | 0.77 | $1.02 | 12-23 | exploration crypto edge +0.138 (cellule SIM prouvée, mise x2) |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2026-12-22 00:57 UTC
+Généré: 2026-12-22 01:03 UTC
 
 Bot: bot2_multifamily | version stratégie: 2026-12-08-learn1
 
@@ -132,7 +132,7 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
 Réglages actifs: GEMINI_MODE=blend, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'equity'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2026-12-22 00:57 UTC): marchés scorés 369/424, génériques 20/20, nouveaux paris principal 0 + exploration 0
+Dernier cycle (2026-12-22 01:03 UTC): marchés scorés 342/423, génériques 19/19, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-17; aujourd'hui rien; hier {'postmortem:OK': 12}
 Vetos d'exploration en attente de résolution: 2
 Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=52 grappes=31 ROI/grappe -4% IC95 unilat [-34%, +27%]); explore_equity: keep (n=22 grappes=22 ROI/grappe +20% IC95 unilat [-38%, +79%]); explore_gemini: keep (n=2, grappes=2<10); explore_ml: keep (n=1, grappes=1<10); explore_weather: keep (n=76 grappes=76 ROI/grappe -23% IC95 unilat [-50%, +4%])
