@@ -126,12 +126,17 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'auto' }}
-          GEMINI_MODE: ${{ vars.GEMINI_MODE || 'blend' }}
+          GEMINI_MODE: ${{ vars.GEMINI_MODE || 'shadow' }}
+          GEMINI_PROBS: ${{ vars.GEMINI_PROBS || '0' }}
           GEMINI_AUDIT: ${{ vars.GEMINI_AUDIT || '1' }}
           AUDIT_MAX_PER_CYCLE: ${{ vars.AUDIT_MAX_PER_CYCLE || '8' }}
-          AUDIT_FAIL_CLOSED: ${{ vars.AUDIT_FAIL_CLOSED || '0' }}
+          AUDIT_FAIL_CLOSED: ${{ vars.AUDIT_FAIL_CLOSED || '1' }}
+          VETO_COMMITTEE_PROVIDERS: ${{ vars.VETO_COMMITTEE_PROVIDERS || 'gemini,groq,openrouter' }}
+          VETO_COMMITTEE_MIN_REJECT: ${{ vars.VETO_COMMITTEE_MIN_REJECT || '2' }}
+          EXPLORE_AUDIT_SRCS: ${{ vars.EXPLORE_AUDIT_SRCS || 'weather,equity,crypto,gemini,ml' }}
+          ENABLE_HGB: ${{ vars.ENABLE_HGB || '0' }}
           # --- Familles de marchés (à activer/désactiver dans Settings > Variables) ---
-          WEATHER: ${{ vars.WEATHER || '1' }}
+          WEATHER: ${{ vars.WEATHER || '0' }}
           METAR: ${{ vars.METAR || '1' }}
           CRYPTO: ${{ vars.CRYPTO || '1' }}
           EQUITY: ${{ vars.EQUITY || '1' }}
