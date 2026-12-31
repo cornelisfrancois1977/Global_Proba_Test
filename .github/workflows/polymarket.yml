@@ -163,6 +163,7 @@ jobs:
           git config user.name "polymarket-bot"
           git config user.email "328832473+cornelisfrancois1977@users.noreply.github.com"
           mkdir -p state data
+          if [ -f data/snapshots.jsonl ] && [ $(wc -c < data/snapshots.jsonl) -gt 41943040 ]; then tail -n 40000 data/snapshots.jsonl > data/snapshots.jsonl.tmp && mv data/snapshots.jsonl.tmp data/snapshots.jsonl; fi
           git add -A state data
           if git diff --cached --quiet; then
             echo "Rien à committer."
