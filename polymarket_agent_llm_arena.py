@@ -146,7 +146,7 @@ EXPLORE_EDGE_MAX = 0.25        # au-delà: probable erreur de données, pas un e
 EXPLORE_MAX_OPEN = 30
 EXPLORE_MAX_NEW = 8            # par cycle
 EXPLORE_MAX_FRAC = 0.08        # exposition totale du livre d'exploration, en part de l'equity
-EXPLORE_MIN_Q, EXPLORE_MIN_COST = 0.15, 0.10
+EXPLORE_MIN_Q, EXPLORE_MIN_COST = 0.25, 0.25
 COOLDOWN_DAYS = 7
 
 
