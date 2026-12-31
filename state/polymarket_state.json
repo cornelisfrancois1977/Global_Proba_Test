@@ -1,5 +1,5 @@
 {
- "cash": 934.1029407851037,
+ "cash": 932.2029407851037,
  "bankroll0": 1000.0,
  "positions": {
   "701503": {
@@ -13,7 +13,7 @@
    "opened": "2026-12-17",
    "p_final": 0.05,
    "edge": 0.10499999999999998,
-   "mark": 0.999,
+   "mark": 0.998,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -88,7 +88,7 @@
    "opened": "2026-12-17",
    "p_final": 0.8926260501881732,
    "edge": 0.040626050188173224,
-   "mark": 0.993,
+   "mark": 0.994,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -109,7 +109,7 @@
    "opened": "2026-12-31",
    "p_final": 0.6653939894525864,
    "edge": 0.11039398945258638,
-   "mark": 0.81,
+   "mark": 0.8,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -151,7 +151,7 @@
    "opened": "2026-12-31",
    "p_final": 0.8821213805928588,
    "edge": 0.05712138059285887,
-   "mark": 0.9,
+   "mark": 0.88,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -193,7 +193,7 @@
    "opened": "2026-12-31",
    "p_final": 0.8914865305376153,
    "edge": 0.05648653053761532,
-   "mark": 0.93,
+   "mark": 0.91,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -235,7 +235,7 @@
    "opened": "2026-12-31",
    "p_final": 0.4001219377848775,
    "edge": 0.27487806221512256,
-   "mark": 0.03300000000000003,
+   "mark": 0.0030000000000000027,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -256,7 +256,7 @@
    "opened": "2026-12-31",
    "p_final": 0.638002463268153,
    "edge": 0.06699753673184694,
-   "mark": 0.0030000000000000027,
+   "mark": 0.0010000000000000009,
    "ver": "2026-12-08-learn1",
    "family": "explore_weather",
    "explore": true,
@@ -264,6 +264,27 @@
    "why": "exploration weather edge +0.067",
    "srcs": {
     "weather": 0.638
+   }
+  },
+  "8123291": {
+   "side": "YES",
+   "shares": 2.389937106918239,
+   "cost": 1.9,
+   "entry_price": 0.795,
+   "q": "US x Cuba effective ceasefire continues through January 5, 2027?",
+   "event": "1633543",
+   "end_ts": 1799211540.0,
+   "opened": "2026-12-31",
+   "p_final": 0.8456337554708716,
+   "edge": 0.050633755470871566,
+   "mark": 0.795,
+   "ver": "2026-12-08-learn1",
+   "family": "explore_ml",
+   "explore": true,
+   "audit": "APPROVE",
+   "why": "exploration ml edge +0.051",
+   "srcs": {
+    "ml": 0.8456
    }
   }
  },
@@ -22514,6 +22535,116 @@
    "spread": 0.09999999999999998,
    "dl": 4.332630675959367,
    "ev": "1646433"
+  },
+  "8157616": {
+   "ts": 1798729241.565706,
+   "p_mkt": 0.09,
+   "equity": 0.06604823003072013,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.09,
+   "x": null,
+   "wspec": {
+    "kind": "equity",
+    "asset": "OIL",
+    "atype": "commodity",
+    "mode": "above",
+    "lo": 85.0,
+    "hi": null,
+    "end_ts": 1799100000.0,
+    "date": "2027-01-04",
+    "src": "cme",
+    "spot": 80.39,
+    "n_days": 2.184,
+    "sigma_d": 0.0269,
+    "px_source": "yahoo"
+   },
+   "ask": 0.14,
+   "bid": 0.04,
+   "liq": 319.0782,
+   "spread": 0.1,
+   "dl": 4.291082953496112,
+   "ev": "1646433"
+  },
+  "8157626": {
+   "ts": 1798729241.565706,
+   "p_mkt": 0.95,
+   "equity": 0.9305332292903539,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.9499999999999998,
+   "x": null,
+   "wspec": {
+    "kind": "equity",
+    "asset": "OIL",
+    "atype": "commodity",
+    "mode": "above",
+    "lo": 76.0,
+    "hi": null,
+    "end_ts": 1799100000.0,
+    "date": "2027-01-04",
+    "src": "cme",
+    "spot": 80.39,
+    "n_days": 2.184,
+    "sigma_d": 0.0269,
+    "px_source": "yahoo"
+   },
+   "ask": 0.99,
+   "bid": 0.91,
+   "liq": 323.1269,
+   "spread": 0.07999999999999996,
+   "dl": 4.291082950485525,
+   "ev": "1646433"
+  },
+  "8123291": {
+   "ts": 1798729241.565706,
+   "p_mkt": 0.78,
+   "stat": 0.8388765142353817,
+   "ml": 0.8456337554708716,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.8040273380518186,
+   "x": {
+    "logit_p": 1.265666373331276,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 1.8843513944170311
+   },
+   "wspec": null,
+   "ask": 0.79,
+   "bid": 0.77,
+   "liq": 125854.73486205,
+   "spread": 0.020000000000000018,
+   "dl": 5.582083880857185,
+   "ev": "1633543"
+  },
+  "8102656": {
+   "ts": 1798729241.565706,
+   "p_mkt": 0.565,
+   "stat": 0.6075294601139071,
+   "ml": 0.6082014500186609,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.579640969733182,
+   "x": {
+    "logit_p": 0.26147970005775656,
+    "chg_1d": 0.0,
+    "chg_7d": 0.0,
+    "std_7d": 0.0,
+    "log_days": 3.483762563087795
+   },
+   "wspec": null,
+   "ask": 0.57,
+   "bid": 0.56,
+   "liq": 72936.13230268,
+   "spread": 0.009999999999999898,
+   "dl": 31.58208388063643,
+   "ev": "1633543"
   }
  },
  "cooldown": {
@@ -25735,6 +25866,12 @@
    "equity": 950.79,
    "cash": 934.1,
    "open": 12
+  },
+  {
+   "date": "2026-12-31",
+   "equity": 950.47,
+   "cash": 932.2,
+   "open": 13
   }
  ],
  "eval": {
@@ -44046,6 +44183,20 @@
    "edge": 0.067,
    "comment": "exploration weather edge +0.067",
    "family": "explore_weather"
+  },
+  {
+   "ts": 1798729423.092983,
+   "kind": "open",
+   "id": "8123291",
+   "q": "US x Cuba effective ceasefire continues through January 5, 2027?",
+   "side": "YES",
+   "stake": 1.9,
+   "price": 0.795,
+   "p_side": 0.8456,
+   "p_mkt_side": 0.78,
+   "edge": 0.0506,
+   "comment": "exploration ml edge +0.051",
+   "family": "explore_ml"
   }
  ],
  "vetoes_open": {
@@ -44960,7 +45111,7 @@
    }
   },
   "2026-12-31": {
-   "equity": 950.79,
+   "equity": 950.47,
    "skill": {
     "stat": 0.0374,
     "ml": 0.0756,
@@ -58826,7 +58977,7 @@
    "postmortem:OK": 14
   },
   "2026-12-31": {
-   "audit:APPROVE": 7,
+   "audit:APPROVE": 8,
    "audit:REJECT": 1,
    "postmortem:OK": 9
   }
@@ -58835,13 +58986,13 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 504,
-  "pool": 515,
-  "gen_items": 28,
-  "gen_scored": 28,
-  "ts": "2026-12-31 14:03 UTC",
+  "scored_total": 496,
+  "pool": 518,
+  "gen_items": 29,
+  "gen_scored": 29,
+  "ts": "2026-12-31 15:03 UTC",
   "opened": 0,
-  "explored": 0,
+  "explored": 1,
   "flags": {
    "GEMINI_MODE": "shadow",
    "GEMINI_PROBS": false,
@@ -59003,14 +59154,14 @@
  "llm_usage": {
   "groq": {
    "2026-12-31": {
-    "audit:APPROVE": 7,
+    "audit:APPROVE": 8,
     "audit:REJECT": 1
    }
   },
   "openrouter": {
    "2026-12-31": {
     "audit:REJECT": 3,
-    "audit:ERR": 5
+    "audit:ERR": 6
    }
   }
  }
