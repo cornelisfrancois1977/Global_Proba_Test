@@ -1,18 +1,18 @@
-## Polymarket paper — 2026-12-31 06:01 UTC
+## Polymarket paper — 2026-12-31 07:02 UTC
 
-Equity $956.34 (départ $1,000, -4.4%) | cash $943.65 | 7 paris ouverts | exposition $12.06
+Equity $955.84 (départ $1,000, -4.4%) | cash $941.74 | 8 paris ouverts | exposition $13.97
 Paris clos: 175 | taux de réussite 43% | ROI sur mises -9.6%
 
-**Poids appris:** stat 0%, ml 30%, gemini 0% (le prix garde 70%)
-**Skill backtest vs prix (Brier):** {'platt': -0.0111, 'logit': 0.0181, 'hgb': -0.0384} sur 258 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: +3.5% (n=8) | ml: +7.4% (n=8) | gemini: -27.3% (n=5) | groq: n=0, trop tôt | openrouter: n=0, trop tôt | weather: -19.5% (n=500) | crypto: -16.8% (n=500) | equity: -37.8% (n=165) | final: -0.8% (n=500) | weather_raw: -58.2% (n=500) | weather_ml: -0.2% (n=500) | crypto_raw: -3.9% (n=500) | crypto_ml: -82.6% (n=500) | equity_raw: +7.1% (n=11) | equity_ml: +5.4% (n=11)
+**Poids appris:** stat 0%, ml 34%, gemini 0% (le prix garde 66%)
+**Skill backtest vs prix (Brier):** {'platt': -0.0072, 'logit': 0.0201, 'hgb': -0.0307} sur 259 marchés
+**Skill LIVE vs prix (résolutions réelles):** stat: +3.7% (n=9) | ml: +7.6% (n=9) | gemini: -26.6% (n=6) | groq: n=0, trop tôt | openrouter: n=0, trop tôt | weather: -19.5% (n=500) | crypto: -16.8% (n=500) | equity: -37.8% (n=165) | final: -0.8% (n=500) | weather_raw: -58.2% (n=500) | weather_ml: -0.2% (n=500) | crypto_raw: -3.9% (n=500) | crypto_ml: -82.6% (n=500) | equity_raw: +7.1% (n=11) | equity_ml: +5.4% (n=11)
 **Météo:** poids 0% | 943 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.2/x0.69, ZSQD -0.0/x0.95, EHAM +0.1/x0.63, EFHK +0.0/x0.66, KDAL +0.4/x0.79, RJTT +0.2/x0.74, EPWA +0.6/x0.77, WSSS +0.6/x0.78, WMKK +0.5/x0.78, NZWN +1.5/x0.92, VILK -0.3/x0.88, LTAC +0.5/x0.96, MPMG +0.3/x0.76, KORD +0.2/x0.77, LLBG +0.3/x0.87, RCSS +0.9/x0.92, KSFO -0.2/x0.78, KHOU +0.5/x0.78, ZGSZ -0.2/x0.90, ZSPD +0.5/x0.89, KAUS +0.2/x0.78, KMIA +0.4/x0.84, KDEN +0.2/x0.90, EGLC +0.3/x0.71, OEJN +0.7/x0.69, ZUUU +0.3/x0.97, ZUCK -0.1/x0.72, SAEZ +0.2/x0.92, ZGGG -0.0/x1.20, ZHHH +0.0/x0.92, RKPK +0.2/x1.07, VHHH +0.2/x0.88, KSEA +0.3/x0.72, LFPB +0.2/x0.95, OPKC +0.4/x0.80, SBGR +0.2/x0.85, RKSI +0.2/x0.74, ZBAA +0.8/x0.84, EDDM -0.5/x1.20, LTFM +0.3/x0.71, CYYZ +0.5/x0.67, KLGA +0.2/x0.81, UUWW +0.1/x0.72, FACT +0.0/x0.83, MMMX -0.1/x0.79, LIMC +0.6/x0.77, KATL +0.2/x0.78, LEMD +0.3/x1.12, RPLL +0.2/x1.02
 **Crypto:** poids 0% | 30 jours d'échéance résolus (preuve requise: 25)
 **Actions/indices:** poids 0% | 9 jours d'échéance résolus (preuve requise: 25)
 
 **Livre principal:** 13 clos | réussite 54% | P&L $-2.87 | ROI -2.0%
 **Livre exploration:** 162 clos | réussite 43% | P&L $-41.47 | ROI -13.1%
-Exploration ouverte: 7 paris, $12.06 exposés
+Exploration ouverte: 8 paris, $13.97 exposés
 **ROI réalisé par edge d'entrée:** <0.05: n=36, ROI +2.2% | 0.05-0.10: n=55, ROI +7.1% | >=0.10: n=84, ROI -24.0%
 
 **Laboratoire contrefactuel** (1$ par marché résolu, premier instantané, jusqu'au règlement; ✔ VALIDÉ = n≥30, ROI≥3%, t≥1.0; ⚡ SIGNAL = ROI≥15%, n≥5, edge≥0.12)
@@ -37,7 +37,7 @@ Exploration ouverte: 7 paris, $12.06 exposés
 | final | 0.08 | 9 | 22% | -65.0% | -2.8 |  |
 | final | 0.12 | 5 | 20% | -73.3% | -2.8 |  |
 | final | 0.25 | 3 | 0% | -100.0% | n/a |  |
-| gemini | 0.02 | 2 | 0% | -100.0% | n/a |  |
+| gemini | 0.02 | 3 | 33% | -64.0% | -1.8 |  |
 | gemini | 0.03 | 2 | 0% | -100.0% | n/a |  |
 | gemini | 0.05 | 2 | 0% | -100.0% | n/a |  |
 | gemini | 0.08 | 2 | 0% | -100.0% | n/a |  |
@@ -45,7 +45,7 @@ Exploration ouverte: 7 paris, $12.06 exposés
 | ml | 0.02 | 4 | 100% | +46.8% | 2.1 |  |
 | ml | 0.03 | 4 | 100% | +46.8% | 2.1 |  |
 | ml | 0.05 | 2 | 100% | +31.9% | 5.2 |  |
-| stat | 0.02 | 5 | 100% | +19.1% | 3.4 |  |
+| stat | 0.02 | 6 | 100% | +17.3% | 3.4 |  |
 | stat | 0.03 | 3 | 100% | +25.6% | 3.6 |  |
 | weather_L0 | 0.02 | 255 | 41% | -20.3% | -2.4 |  |
 | weather_L0 | 0.03 | 220 | 40% | -21.2% | -2.4 |  |
@@ -67,7 +67,7 @@ Exploration ouverte: 7 paris, $12.06 exposés
 | Poche | État | Détail |
 |---|---|---|
 | explore_crypto | PROBATION | 5 paris restants, mise <= $2 |
-| explore_weather | QUARANTINED | encore 1 min — ROI -45.1% < +0% sur 25 clos |
+| explore_weather | PROBATION | 5 paris restants, mise <= $2 |
 
 **Niches détectées** (labo contrefactuel, 71 cellules évaluées; ROI par $ au prix d'achat; confiance corrigée des tests multiples z=3.19; 2 moitiés chronologiques positives requises)
 
@@ -95,9 +95,10 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
 | Will Nicolás Maduro be the leader of Venezuela end of 2026? | YES | $1.94 | 0.85 | $2.27 | 01-01 | exploration ml edge +0.041 |
-| Will the price of Bitcoin be between $50,000 and $52,000 on December 31? | YES | $1.91 | 0.56 | $1.89 | 12-31 | exploration crypto edge +0.110 |
-| WTI Crude Oil (WTI) closes above $79 on December 31? | NO | $1.91 | 0.47 | $1.53 | 12-31 | exploration equity edge +0.062 |
-| Will the price of Bitcoin be above $50,000 on December 31? | YES | $1.91 | 0.82 | $2.01 | 12-31 | exploration crypto edge +0.057 |
+| Will the price of Bitcoin be between $50,000 and $52,000 on December 31? | YES | $1.91 | 0.56 | $2.10 | 12-31 | exploration crypto edge +0.110 |
+| WTI Crude Oil (WTI) closes above $79 on December 31? | NO | $1.91 | 0.47 | $0.97 | 12-31 | exploration equity edge +0.062 |
+| Will the price of Bitcoin be above $50,000 on December 31? | YES | $1.91 | 0.82 | $1.88 | 12-31 | exploration crypto edge +0.057 |
+| Will the highest temperature in Tokyo be 16°C on January 1? | NO | $1.91 | 0.79 | $1.91 | 01-01 | exploration weather edge +0.081 |
 | Will Bitcoin dip to $35,000 by December 31, 2026? | NO | $1.47 | 0.84 | $1.74 | 01-01 | exploration gemini edge +0.105 |
 | Will Texas Longhorns win the 2027 CFP National Championship? | YES | $1.46 | 0.11 | $1.35 | 01-26 | exploration gemini edge +0.145 |
 | David Lisnard French presidential odds leader on December 31? | NO | $1.46 | 0.77 | $1.89 | 12-31 | exploration gemini edge +0.183 |
@@ -106,7 +107,7 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2026-12-31 06:01 UTC
+Généré: 2026-12-31 07:02 UTC
 
 Bot: bot2_multifamily | version stratégie: 2026-12-08-learn1
 
@@ -125,8 +126,8 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Vetos d'exploration suivis en contrefactuel (veto_results[].explore=True) [-]
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
-Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'gemini', 'equity', 'crypto', 'weather', 'ml'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2026-12-31 06:01 UTC): marchés scorés 365/390, génériques 29/29, nouveaux paris principal 0 + exploration 0
-Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-17; aujourd'hui {'audit:APPROVE': 2, 'audit:REJECT': 1, 'postmortem:OK': 9}; hier {'audit:REJECT': 18, 'audit:APPROVE': 4, 'postmortem:OK': 14}
+Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'gemini', 'weather', 'ml', 'crypto', 'equity'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
+Dernier cycle (2026-12-31 07:02 UTC): marchés scorés 364/387, génériques 29/29, nouveaux paris principal 0 + exploration 1
+Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-17; aujourd'hui {'audit:APPROVE': 3, 'audit:REJECT': 1, 'postmortem:OK': 9}; hier {'audit:REJECT': 18, 'audit:APPROVE': 4, 'postmortem:OK': 14}
 Vetos d'exploration en attente de résolution: 3
-Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=61 grappes=33 ROI/grappe -5% IC95 unilat [-34%, +24%]) [PROBATION]; explore_equity: keep (n=22 grappes=22 ROI/grappe +20% IC95 unilat [-38%, +79%]); explore_gemini: keep (n=2, grappes=2<10); explore_ml: keep (n=1, grappes=1<10); explore_weather: keep (n=76 grappes=76 ROI/grappe -23% IC95 unilat [-50%, +4%]) [QUARANTINED]
+Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=61 grappes=33 ROI/grappe -5% IC95 unilat [-34%, +24%]) [PROBATION]; explore_equity: keep (n=22 grappes=22 ROI/grappe +20% IC95 unilat [-38%, +79%]); explore_gemini: keep (n=2, grappes=2<10); explore_ml: keep (n=1, grappes=1<10); explore_weather: keep (n=76 grappes=76 ROI/grappe -23% IC95 unilat [-50%, +4%]) [PROBATION]
