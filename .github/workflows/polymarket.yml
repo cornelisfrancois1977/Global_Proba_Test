@@ -146,7 +146,7 @@ jobs:
           CRYPTO_EXPLORE_W: ${{ vars.CRYPTO_EXPLORE_W || '0.30' }}
           EQUITY_EXPLORE_W: ${{ vars.EQUITY_EXPLORE_W || '0.30' }}
           # --- ML correcteur des familles (apprend puis agit si validé hors échantillon) ---
-          FAM_ML: ${{ vars.FAM_ML || '0' }}
+          FAM_ML: "0"
           # --- Portefeuille papier ---
           PAPER_BANKROLL: ${{ vars.PAPER_BANKROLL || '1000' }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
