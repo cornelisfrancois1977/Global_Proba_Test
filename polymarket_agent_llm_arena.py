@@ -118,6 +118,7 @@ FEE = 0.0                      # frais par part; la plupart des marchés n'en on
 
 # Décision et risque
 EDGE_MIN = float(os.environ.get("EDGE_MIN", str(PROFILE.min_main_edge)))   # 0.08: élimine la zone bruitée 0.03-0.10
+YES_EDGE_MULT = float(os.environ.get("YES_EDGE_MULT", "1.25"))  # stricter threshold on YES side (historically worse ROI)
 EDGE_SUSPECT = float(os.environ.get("EDGE_SUSPECT", str(PROFILE.max_main_edge)))   # livre principal: edge > 15 pts = probable erreur de parsing/modèle (forts edges météo L0 -> poche signal de l'exploration)
 EXIT_MARGIN = 0.03             # vend si la valeur estimée de la position < prix de sortie - marge
 KELLY_FRAC = 0.25
@@ -1789,7 +1790,8 @@ def run_cycle():
         if mid in wspec and weather_blocked(state, wspec[mid]):
             continue                       # skill météo live très négatif: on n'expose plus le livre principal (le labo continue)
         si = best_side(mk, finals[mid])
-        if si[3] < EDGE_MIN:
+        _edge_min = EDGE_MIN * (YES_EDGE_MULT if si[0] == "YES" else 1.0)
+        if si[3] < _edge_min:
             fn["edge<%.2f" % EDGE_MIN] += 1
             continue
         if mid in wspec and si[2] < WEATHER_MIN_Q:
@@ -1962,7 +1964,7 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
                 continue
             si = best_side(mk, p)
             proven = next((t for t in (sim_proven_threshold(state, k) for k in keys) if t is not None), None)
-            thr = proven if proven is not None else EXPLORE_EDGE_MIN
+            thr = (proven if proven is not None else EXPLORE_EDGE_MIN) * (YES_EDGE_MULT if si[0] == "YES" else 1.0)
             wsig = sbr.is_weather_signal(keys, si[3], PROFILE)   # poche signal: météo L0/intraday à fort edge, mise <= 2 $
             edge_cap = PROFILE.weather_signal_max_edge if wsig else EXPLORE_EDGE_MAX
             if si[3] < thr:
