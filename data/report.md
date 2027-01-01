@@ -1,6 +1,6 @@
-## Polymarket paper — 2027-01-01 03:54 UTC
+## Polymarket paper — 2027-01-01 04:01 UTC
 
-Equity $943.81 (départ $1,000, -5.6%) | cash $929.47 | 8 paris ouverts | exposition $14.30
+Equity $943.82 (départ $1,000, -5.6%) | cash $929.47 | 8 paris ouverts | exposition $14.30
 Paris clos: 185 | taux de réussite 43% | ROI sur mises -11.7%
 
 **Poids appris:** stat 0%, ml 21%, gemini 0% (le prix garde 79%)
@@ -96,8 +96,8 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 |---|---|---|---|---|---|---|
 | Will the highest temperature in Tokyo be 16°C on January 1? | NO | $1.91 | 0.79 | $2.43 | 01-01 | exploration weather edge +0.081 |
 | US x Cuba effective ceasefire continues through January 5, 2027? | YES | $1.90 | 0.80 | $1.86 | 01-06 | exploration ml edge +0.051 |
-| Will the price of Ethereum be between $1,600 and $1,700 on January 3? | NO | $1.89 | 0.57 | $1.97 | 01-03 | exploration crypto edge +0.045 |
-| Will the price of Bitcoin be between $48,000 and $50,000 on January 3? | NO | $1.89 | 0.61 | $1.69 | 01-03 | exploration crypto edge +0.053 |
+| Will the price of Ethereum be between $1,600 and $1,700 on January 3? | NO | $1.89 | 0.57 | $2.01 | 01-03 | exploration crypto edge +0.045 |
+| Will the price of Bitcoin be between $48,000 and $50,000 on January 3? | NO | $1.89 | 0.61 | $1.66 | 01-03 | exploration crypto edge +0.053 |
 | Will the price of Bitcoin be above $48,000 on January 3? | NO | $1.89 | 0.28 | $1.44 | 01-03 | exploration crypto edge +0.050 |
 | Will FC Barcelona win on 2027-01-02? | YES | $1.89 | 0.85 | $1.86 | 01-02 | exploration ml edge +0.050 |
 | Will Bitcoin dip to $35,000 by December 31, 2026? | NO | $1.47 | 0.84 | $1.74 | 01-01 | exploration gemini edge +0.105 |
@@ -107,7 +107,7 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2027-01-01 03:54 UTC
+Généré: 2027-01-01 04:01 UTC
 
 Bot: bot2_multifamily | version stratégie: 2026-12-08-learn1
 
@@ -127,8 +127,8 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Vetos d'exploration suivis en contrefactuel (veto_results[].explore=True) [-]
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
-Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'ml', 'crypto', 'equity', 'gemini', 'weather'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2027-01-01 03:54 UTC): marchés scorés 393/404, génériques 28/28, nouveaux paris principal 0 + exploration 0
+Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'equity', 'gemini', 'weather', 'ml', 'crypto'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
+Dernier cycle (2027-01-01 04:01 UTC): marchés scorés 394/405, génériques 28/28, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-17; aujourd'hui {'postmortem:OK': 1}; hier {'audit:APPROVE': 13, 'audit:REJECT': 1, 'postmortem:OK': 18}
 Vetos d'exploration en attente de résolution: 3
 Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=65 grappes=33 ROI/grappe -6% IC95 unilat [-35%, +23%]) [PROBATION]; explore_equity: keep (n=23 grappes=23 ROI/grappe +15% IC95 unilat [-41%, +72%]); explore_gemini: keep (n=3, grappes=3<10); explore_ml: keep (n=2, grappes=2<10); explore_weather: cut (n=79 grappes=79 ROI/grappe -26% IC95 unilat [-53%, -0%]) [PROBATION]
