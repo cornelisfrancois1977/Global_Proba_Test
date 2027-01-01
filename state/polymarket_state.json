@@ -24286,6 +24286,64 @@
    "spread": 0.009999999999999995,
    "dl": 1.1244676402542326,
    "ev": "1616618"
+  },
+  "8134663": {
+   "ts": 1798805039.197943,
+   "p_mkt": 0.18,
+   "weather": 0.3284583258536531,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.17999999999999997,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2027-01-01",
+    "lo": 19,
+    "hi": 19,
+    "mu_c": 17.96666666666667,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 18.0
+   },
+   "ask": 0.21,
+   "bid": 0.15,
+   "liq": 474.5828,
+   "spread": 0.06,
+   "dl": -0.0029150310186324296,
+   "ev": "1639882"
+  },
+  "8134667": {
+   "ts": 1798805039.197943,
+   "p_mkt": 0.0025,
+   "weather": 0.005,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.002499999999999999,
+   "x": null,
+   "wspec": {
+    "city": "tel aviv",
+    "icao": "LLBG",
+    "unit": "C",
+    "date": "2027-01-01",
+    "lo": 21,
+    "hi": 21,
+    "mu_c": 17.96666666666667,
+    "lead": 0,
+    "sigma_c": 0.5,
+    "intraday": true,
+    "obs_max_c": 18.0
+   },
+   "ask": 0.004,
+   "bid": 0.001,
+   "liq": 1025.09009,
+   "spread": 0.003,
+   "dl": -0.00291503158432466,
+   "ev": "1639882"
   }
  },
  "cooldown": {
@@ -27643,6 +27701,12 @@
   {
    "date": "2027-01-01",
    "equity": 942.82,
+   "cash": 931.21,
+   "open": 7
+  },
+  {
+   "date": "2027-01-01",
+   "equity": 942.9,
    "cash": 931.21,
    "open": 7
   },
@@ -61962,11 +62026,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 567,
-  "pool": 600,
+  "scored_total": 464,
+  "pool": 601,
   "gen_items": 26,
   "gen_scored": 26,
-  "ts": "2027-01-01 12:03 UTC",
+  "ts": "2027-01-01 12:06 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {

@@ -1,4 +1,4 @@
-## Polymarket paper — 2027-01-01 12:03 UTC
+## Polymarket paper — 2027-01-01 12:06 UTC
 
 Equity $942.90 (départ $1,000, -5.7%) | cash $931.21 | 7 paris ouverts | exposition $12.83
 Paris clos: 186 | taux de réussite 43% | ROI sur mises -11.6%
@@ -107,7 +107,7 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2027-01-01 12:03 UTC
+Généré: 2027-01-01 12:06 UTC
 
 Bot: bot2_multifamily | version stratégie: 2026-12-08-learn1
 
@@ -127,8 +127,8 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Vetos d'exploration suivis en contrefactuel (veto_results[].explore=True) [-]
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
-Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'weather', 'ml', 'crypto', 'equity', 'gemini'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2027-01-01 12:03 UTC): marchés scorés 567/600, génériques 26/26, nouveaux paris principal 0 + exploration 0
+Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'crypto', 'ml', 'equity', 'weather', 'gemini'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
+Dernier cycle (2027-01-01 12:06 UTC): marchés scorés 464/601, génériques 26/26, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-17; aujourd'hui {'postmortem:OK': 2}; hier {'audit:APPROVE': 13, 'audit:REJECT': 1, 'postmortem:OK': 18}
 Vetos d'exploration en attente de résolution: 1
 Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=65 grappes=33 ROI/grappe -6% IC95 unilat [-35%, +23%]) [PROBATION]; explore_equity: keep (n=23 grappes=23 ROI/grappe +15% IC95 unilat [-41%, +72%]); explore_gemini: keep (n=4, grappes=4<10); explore_ml: keep (n=2, grappes=2<10); explore_weather: cut (n=79 grappes=79 ROI/grappe -26% IC95 unilat [-53%, -0%]) [PROBATION]
