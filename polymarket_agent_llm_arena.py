@@ -89,7 +89,7 @@ CLOB = "https://clob.polymarket.com"
 
 DRY_RUN = _flag("DRY_RUN", "0")
 BANKROLL0 = float(os.environ.get("PAPER_BANKROLL", "1000"))
-STRATEGY_VERSION = os.environ.get("STRATEGY_VERSION", "2026-12-08-learn1")   # étiquette portée par chaque pari: permet de comparer avant/après un changement
+STRATEGY_VERSION = os.environ.get("STRATEGY_VERSION", "2027-01-01-opt1")   # étiquette portée par chaque pari: permet de comparer avant/après un changement
 # Exploration = collecte de données: par défaut RIEN n'y est retiré (zones « à éviter » et quarantaine ne s'appliquent qu'au livre principal). 1 pour les activer.
 REAL_MONEY = os.environ.get("REAL_MONEY", "0") == "1"      # passer à 1 en argent réel: active les filtres d'exploration ci-dessous
 EXPLORE_ANTI_NICHE = _flag("EXPLORE_ANTI_NICHE", "1")
@@ -142,7 +142,7 @@ EXPLORE_ENABLED = _flag("EXPLORE_BETS", "1")
 EXPLORE_FRAC = float(os.environ.get("EXPLORE_FRAC", "0.002"))   # mise = 0.2% de l'equity (min EXPLORE_MIN_BET)
 EXPLORE_MIN_BET = float(os.environ.get("EXPLORE_MIN_BET", "1.0"))   # plancher propre à l'exploration: on veut du NOMBRE de paris, pas de la taille
 EXPLORE_LIQ_FRAC = 0.04       # mise max = 4% de la liquidité du marché (papier)
-EXPLORE_EDGE_MIN = 0.04        # seuil tant que la cellule (source, seuil) n'est pas prouvée par SIM
+EXPLORE_EDGE_MIN = float(os.environ.get("EXPLORE_EDGE_MIN", "0.08"))  # relevé 0.04->0.08: évite la zone bruitée <8 pts
 EXPLORE_EDGE_MAX = 0.25        # au-delà: probable erreur de données, pas un edge
 EXPLORE_MAX_OPEN = 30
 EXPLORE_MAX_NEW = 8            # par cycle
@@ -168,7 +168,7 @@ GEMINI_PROBS = _flag("GEMINI_PROBS", "0")   # 0 = plus d'appels de probabilité 
 GEMINI_N, GEMINI_EXPLORE, GEMINI_TTL_DAYS = 12, 4, 3
 EXPLORE_AUDIT = _flag("EXPLORE_AUDIT", "1")            # veto Gemini aussi sur certaines familles d'exploration
 EXPLORE_AUDIT_SRCS = set(os.environ.get("EXPLORE_AUDIT_SRCS", "weather,equity,crypto,gemini,ml").split(","))
-EXPLORE_AUDIT_MAX = int(os.environ.get("EXPLORE_AUDIT_MAX", "3"))          # audits d'exploration max par cycle
+EXPLORE_AUDIT_MAX = int(os.environ.get("EXPLORE_AUDIT_MAX", "8"))          # aligné sur EXPLORE_MAX_NEW (veto très rentable)
 GEMINI_HARM_SKILL = float(os.environ.get("GEMINI_HARM_SKILL", "-0.30"))     # skill live sous ce seuil (n >= GEMINI_HARM_N): plus d'appels de probabilité
 GEMINI_HARM_N = int(os.environ.get("GEMINI_HARM_N", "30"))
 WEATHER_BLOCK_SKILL = float(os.environ.get("WEATHER_BLOCK_SKILL", "-0.15"))   # skill météo live sous ce seuil (n >= 100): pas de pari météo au livre principal (aligné Bot 1)
@@ -2008,6 +2008,9 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             fx["evenement_deja_pris"] += 1
             continue
         _w = scored[mid].get("wspec")
+        if src == "weather" and weather_blocked(state, _w):
+            fx["weather_skill_block"] += 1
+            continue
         anti = sbr.in_anti_niche(state, src, _w, sbr.candidate_features(src, si, mk, _w), niche_found) if EXPLORE_ANTI_NICHE else None
         if anti:
             fx["zone_a_eviter"] += 1
@@ -2024,6 +2027,7 @@ def explore_cycle(state, pool, scored, wspec, g, entry_ids, today, equity):
             print(f"[SKIP-FAMILLE] explore_{src} coupée: {g_info}")
             continue
         stake = sbr.explore_stake(PROFILE, equity, EXPLORE_MIN_BET, EXPLORE_FRAC, proven, wsig)
+        stake = sbr.high_px_cap(si[1], stake, equity)
         stake = min(stake, q_cap) if q_cap else stake
         if g_mult > 1.0:
             stake = min(stake * g_mult, max(stake, PROFILE.max_explore_stake))
