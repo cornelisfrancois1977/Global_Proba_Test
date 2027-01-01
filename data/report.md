@@ -1,12 +1,12 @@
-## Polymarket paper — 2027-01-01 21:02 UTC
+## Polymarket paper — 2027-01-01 22:02 UTC
 
-Equity $943.23 (départ $1,000, -5.7%) | cash $933.64 | 6 paris ouverts | exposition $10.92
+Equity $946.86 (départ $1,000, -5.3%) | cash $933.64 | 6 paris ouverts | exposition $10.92
 Paris clos: 187 | taux de réussite 43% | ROI sur mises -11.5%
 
 **Poids appris:** stat 0%, ml 42%, gemini 0% (le prix garde 58%)
 **Skill backtest vs prix (Brier):** {'platt': -0.0053, 'logit': 0.0254, 'hgb': -0.049} sur 295 marchés
-**Skill LIVE vs prix (résolutions réelles):** stat: +8.9% (n=45) | ml: +7.5% (n=45) | gemini: -60.4% (n=20) | groq: n=0, trop tôt | openrouter: n=0, trop tôt | weather: -190.6% (n=500) | crypto: -50.9% (n=500) | equity: -37.7% (n=176) | final: +1.3% (n=500) | weather_raw: -58.2% (n=500) | weather_ml: -0.2% (n=500) | crypto_raw: -3.9% (n=500) | crypto_ml: -82.6% (n=500) | equity_raw: +7.1% (n=11) | equity_ml: +5.4% (n=11)
-**Météo:** poids 0% | 974 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.2/x0.69, ZSQD -0.0/x0.95, EHAM +0.1/x0.62, EFHK +0.0/x0.66, KDAL +0.4/x0.79, RJTT +0.3/x0.83, EPWA +0.6/x0.76, WSSS +0.7/x0.80, WMKK +0.5/x0.78, NZWN +1.6/x0.96, VILK -0.3/x0.86, LTAC +0.5/x0.95, MPMG +0.3/x0.76, KORD +0.2/x0.77, LLBG +0.3/x0.86, RCSS +0.8/x0.94, KSFO -0.2/x0.78, KHOU +0.5/x0.78, ZGSZ -0.2/x0.90, ZSPD +0.4/x0.92, KAUS +0.2/x0.78, KMIA +0.4/x0.84, KDEN +0.2/x0.90, EGLC +0.3/x0.70, OEJN +0.7/x0.69, ZUUU +0.3/x0.96, ZUCK -0.1/x0.71, SAEZ +0.2/x0.92, ZGGG -0.0/x1.20, ZHHH +0.0/x0.91, RKPK +0.2/x1.05, VHHH +0.2/x0.88, KSEA +0.3/x0.72, LFPB +0.2/x0.94, OPKC +0.4/x0.80, SBGR +0.2/x0.85, RKSI +0.2/x0.78, ZBAA +0.8/x0.82, EDDM -0.4/x1.21, LTFM +0.3/x0.69, CYYZ +0.5/x0.67, KLGA +0.2/x0.81, UUWW +0.1/x0.71, FACT +0.0/x0.83, MMMX -0.1/x0.79, LIMC +0.6/x0.76, KATL +0.2/x0.78, LEMD +0.3/x1.11, RPLL +0.2/x1.02
+**Skill LIVE vs prix (résolutions réelles):** stat: +8.9% (n=45) | ml: +7.5% (n=45) | gemini: -60.4% (n=20) | groq: n=0, trop tôt | openrouter: n=0, trop tôt | weather: -217.4% (n=500) | crypto: -50.9% (n=500) | equity: -37.7% (n=176) | final: +1.5% (n=500) | weather_raw: -58.2% (n=500) | weather_ml: -0.2% (n=500) | crypto_raw: -3.9% (n=500) | crypto_ml: -82.6% (n=500) | equity_raw: +7.1% (n=11) | equity_ml: +5.4% (n=11)
+**Météo:** poids 0% | 978 événements résolus (preuve requise: 25) | biais °C / échelle sigma: KLAX +0.2/x0.69, ZSQD -0.0/x0.95, EHAM +0.1/x0.62, EFHK +0.0/x0.66, KDAL +0.4/x0.79, RJTT +0.3/x0.83, EPWA +0.6/x0.76, WSSS +0.7/x0.80, WMKK +0.5/x0.78, NZWN +1.6/x0.96, VILK -0.3/x0.86, LTAC +0.5/x0.94, MPMG +0.3/x0.76, KORD +0.2/x0.77, LLBG +0.3/x0.86, RCSS +0.8/x0.94, KSFO -0.2/x0.78, KHOU +0.5/x0.78, ZGSZ -0.2/x0.90, ZSPD +0.4/x0.92, KAUS +0.2/x0.78, KMIA +0.4/x0.84, KDEN +0.2/x0.90, EGLC +0.3/x0.70, OEJN +0.7/x0.68, ZUUU +0.3/x0.96, ZUCK -0.1/x0.71, SAEZ +0.2/x0.92, ZGGG -0.0/x1.20, ZHHH +0.0/x0.91, RKPK +0.2/x1.05, VHHH +0.2/x0.88, KSEA +0.3/x0.72, LFPB +0.2/x0.94, OPKC +0.4/x0.80, SBGR +0.2/x0.85, RKSI +0.2/x0.78, ZBAA +0.8/x0.82, EDDM -0.4/x1.21, LTFM +0.3/x0.69, CYYZ +0.5/x0.67, KLGA +0.2/x0.81, UUWW +0.1/x0.71, FACT +0.0/x0.83, MMMX -0.1/x0.79, LIMC +0.6/x0.76, KATL +0.2/x0.78, LEMD +0.3/x1.11, RPLL +0.2/x1.02
 **Crypto:** poids 0% | 32 jours d'échéance résolus (preuve requise: 25)
 **Actions/indices:** poids 0% | 10 jours d'échéance résolus (preuve requise: 25)
 
@@ -49,22 +49,22 @@ Exploration ouverte: 6 paris, $10.92 exposés
 | stat | 0.02 | 16 | 100% | +16.3% | 6.4 |  |
 | stat | 0.03 | 5 | 100% | +25.3% | 5.9 |  |
 | stat | 0.05 | 1 | 100% | +30.2% | n/a |  |
-| weather_L0 | 0.02 | 265 | 40% | -22.4% | -2.7 |  |
-| weather_L0 | 0.03 | 230 | 39% | -23.7% | -2.8 |  |
-| weather_L0 | 0.05 | 173 | 36% | -27.0% | -2.7 |  |
-| weather_L0 | 0.08 | 122 | 36% | -31.4% | -3.0 |  |
-| weather_L0 | 0.12 | 93 | 29% | -37.3% | -2.9 |  |
+| weather_L0 | 0.02 | 267 | 41% | -21.8% | -2.6 |  |
+| weather_L0 | 0.03 | 231 | 39% | -23.0% | -2.7 |  |
+| weather_L0 | 0.05 | 174 | 37% | -26.2% | -2.7 |  |
+| weather_L0 | 0.08 | 123 | 37% | -30.1% | -2.9 |  |
+| weather_L0 | 0.12 | 94 | 30% | -35.6% | -2.8 |  |
 | weather_L0 | 0.25 | 34 | 24% | -16.5% | -0.6 |  |
 | weather_L1 | 0.02 | 7 | 43% | -49.2% | -2.1 |  |
 | weather_L1 | 0.03 | 6 | 33% | -59.8% | -2.3 |  |
 | weather_L1 | 0.05 | 4 | 50% | -39.7% | -1.1 |  |
 | weather_L1 | 0.08 | 2 | 50% | -42.2% | -0.7 |  |
 | weather_L1 | 0.12 | 1 | 0% | -100.0% | n/a |  |
-| weather | 0.02 | 272 | 40% | -23.1% | -2.9 |  |
-| weather | 0.03 | 236 | 39% | -24.6% | -2.9 |  |
-| weather | 0.05 | 177 | 37% | -27.3% | -2.8 |  |
-| weather | 0.08 | 124 | 36% | -31.5% | -3.1 |  |
-| weather | 0.12 | 94 | 29% | -37.9% | -3.0 |  |
+| weather | 0.02 | 274 | 41% | -22.5% | -2.8 |  |
+| weather | 0.03 | 237 | 39% | -24.0% | -2.9 |  |
+| weather | 0.05 | 178 | 37% | -26.5% | -2.7 |  |
+| weather | 0.08 | 125 | 37% | -30.3% | -3.0 |  |
+| weather | 0.12 | 95 | 29% | -36.3% | -2.9 |  |
 | weather | 0.25 | 34 | 24% | -16.5% | -0.6 |  |
 
 **Quarantaine:** famille/poche exclue après des pertes (le labo contrefactuel continue de tourner)
@@ -84,8 +84,8 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 |---|---|---|---|
 | weather_L0|liq<2k | 40 | -59.9% | À ÉVITER |
 | weather|liq<2k | 42 | -59.1% | À ÉVITER |
-| weather|e.12-.25 | 44 | -52.9% | À ÉVITER |
-| weather_L0|e.12-.25 | 43 | -51.8% | À ÉVITER |
+| weather|e.12-.25 | 45 | -49.1% | À ÉVITER |
+| weather_L0|e.12-.25 | 44 | -47.9% | À ÉVITER |
 
 **Edge prédit vs ROI réalisé** (paris réels; ratio < 0 = le modèle voit un avantage qui n'existe pas):
 
@@ -98,18 +98,18 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| US x Cuba effective ceasefire continues through January 5, 2027? | YES | $1.90 | 0.80 | $2.13 | 01-06 | exploration ml edge +0.051 |
-| Will the price of Ethereum be between $1,600 and $1,700 on January 3? | NO | $1.89 | 0.57 | $1.67 | 01-03 | exploration crypto edge +0.045 |
-| Will the price of Bitcoin be between $48,000 and $50,000 on January 3? | NO | $1.89 | 0.61 | $1.26 | 01-03 | exploration crypto edge +0.053 |
-| Will the price of Bitcoin be above $48,000 on January 3? | NO | $1.89 | 0.28 | $1.51 | 01-03 | exploration crypto edge +0.050 |
+| US x Cuba effective ceasefire continues through January 5, 2027? | YES | $1.90 | 0.80 | $1.84 | 01-06 | exploration ml edge +0.051 |
+| Will the price of Ethereum be between $1,600 and $1,700 on January 3? | NO | $1.89 | 0.57 | $2.48 | 01-03 | exploration crypto edge +0.045 |
+| Will the price of Bitcoin be between $48,000 and $50,000 on January 3? | NO | $1.89 | 0.61 | $2.00 | 01-03 | exploration crypto edge +0.053 |
+| Will the price of Bitcoin be above $48,000 on January 3? | NO | $1.89 | 0.28 | $3.99 | 01-03 | exploration crypto edge +0.050 |
 | Will FC Barcelona win on 2027-01-02? | YES | $1.89 | 0.85 | $1.86 | 01-02 | exploration ml edge +0.050 |
-| Will Texas Longhorns win the 2027 CFP National Championship? | YES | $1.46 | 0.11 | $1.15 | 01-26 | exploration gemini edge +0.145 |
+| Will Texas Longhorns win the 2027 CFP National Championship? | YES | $1.46 | 0.11 | $1.06 | 01-26 | exploration gemini edge +0.145 |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2027-01-01 21:02 UTC
+Généré: 2027-01-01 22:02 UTC
 
 Bot: bot2_multifamily | version stratégie: 2027-01-01-opt1
 
@@ -128,8 +128,8 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Vetos d'exploration suivis en contrefactuel (veto_results[].explore=True) [-]
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
-Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'crypto', 'equity', 'weather', 'gemini', 'ml'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2027-01-01-opt1
-Dernier cycle (2027-01-01 21:02 UTC): marchés scorés 367/510, génériques 26/26, nouveaux paris principal 0 + exploration 0
+Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'gemini', 'equity', 'crypto', 'weather', 'ml'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2027-01-01-opt1
+Dernier cycle (2027-01-01 22:02 UTC): marchés scorés 367/468, génériques 24/24, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-17; aujourd'hui {'postmortem:OK': 3}; hier {'audit:APPROVE': 13, 'audit:REJECT': 1, 'postmortem:OK': 18}
 Vetos d'exploration en attente de résolution: 1
 Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=65 grappes=33 ROI/grappe -6% IC95 unilat [-35%, +23%]) [PROBATION]; explore_equity: keep (n=23 grappes=23 ROI/grappe +15% IC95 unilat [-41%, +72%]); explore_gemini: keep (n=4, grappes=4<10); explore_ml: keep (n=2, grappes=2<10); explore_weather: keep (n=80 grappes=80 ROI/grappe -26% IC95 unilat [-52%, +0%]) [PROBATION]
