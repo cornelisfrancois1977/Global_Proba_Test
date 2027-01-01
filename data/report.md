@@ -1,6 +1,6 @@
-## Polymarket paper — 2027-01-01 19:03 UTC
+## Polymarket paper — 2027-01-01 20:03 UTC
 
-Equity $942.84 (départ $1,000, -5.7%) | cash $933.64 | 6 paris ouverts | exposition $10.92
+Equity $942.67 (départ $1,000, -5.7%) | cash $933.64 | 6 paris ouverts | exposition $10.92
 Paris clos: 187 | taux de réussite 43% | ROI sur mises -11.5%
 
 **Poids appris:** stat 0%, ml 42%, gemini 0% (le prix garde 58%)
@@ -98,18 +98,18 @@ Aucune niche ne passe encore les seuils (normal tant que n est faible: il faut �
 
 | Pari | Côté | Mise | Entrée | Valeur | Fin | Commentaire Gemini |
 |---|---|---|---|---|---|---|
-| US x Cuba effective ceasefire continues through January 5, 2027? | YES | $1.90 | 0.80 | $2.15 | 01-06 | exploration ml edge +0.051 |
-| Will the price of Ethereum be between $1,600 and $1,700 on January 3? | NO | $1.89 | 0.57 | $1.47 | 01-03 | exploration crypto edge +0.045 |
-| Will the price of Bitcoin be between $48,000 and $50,000 on January 3? | NO | $1.89 | 0.61 | $1.29 | 01-03 | exploration crypto edge +0.053 |
-| Will the price of Bitcoin be above $48,000 on January 3? | NO | $1.89 | 0.28 | $1.37 | 01-03 | exploration crypto edge +0.050 |
+| US x Cuba effective ceasefire continues through January 5, 2027? | YES | $1.90 | 0.80 | $2.13 | 01-06 | exploration ml edge +0.051 |
+| Will the price of Ethereum be between $1,600 and $1,700 on January 3? | NO | $1.89 | 0.57 | $1.51 | 01-03 | exploration crypto edge +0.045 |
+| Will the price of Bitcoin be between $48,000 and $50,000 on January 3? | NO | $1.89 | 0.61 | $1.23 | 01-03 | exploration crypto edge +0.053 |
+| Will the price of Bitcoin be above $48,000 on January 3? | NO | $1.89 | 0.28 | $1.17 | 01-03 | exploration crypto edge +0.050 |
 | Will FC Barcelona win on 2027-01-02? | YES | $1.89 | 0.85 | $1.86 | 01-02 | exploration ml edge +0.050 |
-| Will Texas Longhorns win the 2027 CFP National Championship? | YES | $1.46 | 0.11 | $1.06 | 01-26 | exploration gemini edge +0.145 |
+| Will Texas Longhorns win the 2027 CFP National Championship? | YES | $1.46 | 0.11 | $1.14 | 01-26 | exploration gemini edge +0.145 |
 
 ## Contexte d'analyse (à coller avec le rapport dans Claude)
 
 Consigne: Tu analyses un rapport de paper trading Polymarket (3 bots comparés ou un seul). Règles: (1) échantillons petits: ne conclus rien sur n<30 grappes; (2) les paris d'une même grappe (même sous-jacent, même jour) comptent pour un seul résultat; (3) sépare ce que les changements listés ci-dessous ont pu modifier de ce qui est antérieur; (4) traite les « Alertes automatiques » en premier; (5) ne propose aucun réglage automatique de seuil: suggestions à valider par un humain. Termine par 3 actions priorisées et ce qu'il faudra regarder dans le prochain rapport.
 
-Généré: 2027-01-01 19:03 UTC
+Généré: 2027-01-01 20:03 UTC
 
 Bot: bot2_multifamily | version stratégie: 2026-12-08-learn1
 
@@ -129,7 +129,7 @@ Changements livrés (dates de livraison, pas forcément de déploiement):
 - 2026-12-12 — Skill gate: mise plafonnée à la probation si skill live de la source < -15 % (n>=30, fenêtre 100); ne bloque pas, se libère seul [SKILL_GATE=0]
 
 Réglages actifs: GEMINI_MODE=shadow, GEMINI_PROBS=False, GEMINI_AUDIT=True, GEMINI_HARM_SKILL=-0.3, EXPLORE_BANDIT=True, EXPLORE_ANTI_NICHE=True, EXPLORE_QUARANTINE=True, EXPLORE_BREAKER=True, EXPLORE_AUDIT=True, EXPLORE_AUDIT_SRCS={'ml', 'weather', 'gemini', 'equity', 'crypto'}, WEATHER_BLOCK_SKILL=-0.15, HIST_MAX=25, GENERIC_ENABLED=True, STRATEGY_VERSION=2026-12-08-learn1
-Dernier cycle (2027-01-01 19:03 UTC): marchés scorés 419/497, génériques 26/26, nouveaux paris principal 0 + exploration 0
+Dernier cycle (2027-01-01 20:03 UTC): marchés scorés 443/489, génériques 26/26, nouveaux paris principal 0 + exploration 0
 Gemini (usage brut): dernier jour avec appels de probabilités 2026-12-17; aujourd'hui {'postmortem:OK': 3}; hier {'audit:APPROVE': 13, 'audit:REJECT': 1, 'postmortem:OK': 18}
 Vetos d'exploration en attente de résolution: 1
 Familles d'exploration (grappes, 45 j): explore_crypto: keep (n=65 grappes=33 ROI/grappe -6% IC95 unilat [-35%, +23%]) [PROBATION]; explore_equity: keep (n=23 grappes=23 ROI/grappe +15% IC95 unilat [-41%, +72%]); explore_gemini: keep (n=4, grappes=4<10); explore_ml: keep (n=2, grappes=2<10); explore_weather: keep (n=80 grappes=80 ROI/grappe -26% IC95 unilat [-52%, +0%]) [PROBATION]
