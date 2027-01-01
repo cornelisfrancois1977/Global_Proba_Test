@@ -13,7 +13,7 @@
    "opened": "2026-12-17",
    "p_final": 0.05,
    "edge": 0.10499999999999998,
-   "mark": 0.998,
+   "mark": 0.999,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -84,7 +84,7 @@
    "opened": "2026-12-31",
    "p_final": 0.8456337554708716,
    "edge": 0.050633755470871566,
-   "mark": 0.78,
+   "mark": 0.76,
    "ver": "2026-12-08-learn1",
    "family": "explore_ml",
    "explore": true,
@@ -126,7 +126,7 @@
    "opened": "2026-12-31",
    "p_final": 0.33240452610316984,
    "edge": 0.05259547389683017,
-   "mark": 0.54,
+   "mark": 0.55,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -147,7 +147,7 @@
    "opened": "2026-12-31",
    "p_final": 0.6754095629607382,
    "edge": 0.0495904370392618,
-   "mark": 0.20999999999999996,
+   "mark": 0.24,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -22512,6 +22512,12 @@
    "equity": 943.82,
    "cash": 929.47,
    "open": 8
+  },
+  {
+   "date": "2027-01-01",
+   "equity": 944.01,
+   "cash": 929.47,
+   "open": 8
   }
  ],
  "eval": {
@@ -42022,7 +42028,7 @@
    }
   },
   "2027-01-01": {
-   "equity": 943.82,
+   "equity": 944.01,
    "skill": {
     "stat": 0.0928,
     "ml": 0.1075,
@@ -56417,11 +56423,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 394,
-  "pool": 405,
+  "scored_total": 342,
+  "pool": 403,
   "gen_items": 28,
   "gen_scored": 28,
-  "ts": "2027-01-01 04:01 UTC",
+  "ts": "2027-01-01 05:02 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
