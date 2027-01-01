@@ -13,7 +13,7 @@
    "opened": "2026-12-17",
    "p_final": 0.25,
    "edge": 0.145,
-   "mark": 0.082,
+   "mark": 0.085,
    "ver": "2026-12-08-learn1",
    "family": "explore_gemini",
    "explore": true,
@@ -59,7 +59,7 @@
    "opened": "2026-12-31",
    "p_final": 0.3895863699918024,
    "edge": 0.045413630008197536,
-   "mark": 0.44999999999999996,
+   "mark": 0.43999999999999995,
    "ver": "2026-12-08-learn1",
    "family": "explore_crypto",
    "explore": true,
@@ -21303,6 +21303,37 @@
    "spread": -0.009000000000000001,
    "dl": -0.3340266197119598,
    "ev": "1639953"
+  },
+  "8157624": {
+   "ts": 1798834441.860976,
+   "p_mkt": 0.91,
+   "equity": 0.8247987668121597,
+   "gemini": null,
+   "groq": null,
+   "openrouter": null,
+   "final": 0.9100000000000001,
+   "x": null,
+   "wspec": {
+    "kind": "equity",
+    "asset": "OIL",
+    "atype": "commodity",
+    "mode": "above",
+    "lo": 78.0,
+    "hi": null,
+    "end_ts": 1799100000.0,
+    "date": "2027-01-04",
+    "src": "cme",
+    "spot": 80.64,
+    "n_days": 1.854,
+    "sigma_d": 0.02888,
+    "px_source": "yahoo"
+   },
+   "ask": 0.96,
+   "bid": 0.86,
+   "liq": 7245.2217,
+   "spread": 0.09999999999999998,
+   "dl": 3.0734844275453574,
+   "ev": "1646433"
   }
  },
  "cooldown": {
@@ -24720,6 +24751,12 @@
   {
    "date": "2027-01-01",
    "equity": 942.67,
+   "cash": 933.64,
+   "open": 6
+  },
+  {
+   "date": "2027-01-01",
+   "equity": 942.68,
    "cash": 933.64,
    "open": 6
   }
@@ -44452,7 +44489,7 @@
    }
   },
   "2027-01-01": {
-   "equity": 942.67,
+   "equity": 942.68,
    "skill": {
     "stat": 0.0888,
     "ml": 0.075,
@@ -59257,11 +59294,11 @@
   "2026-12-08-learn1": "2026-12-08"
  },
  "diag": {
-  "scored_total": 443,
+  "scored_total": 376,
   "pool": 489,
-  "gen_items": 26,
-  "gen_scored": 26,
-  "ts": "2027-01-01 20:03 UTC",
+  "gen_items": 25,
+  "gen_scored": 25,
+  "ts": "2027-01-01 20:15 UTC",
   "opened": 0,
   "explored": 0,
   "flags": {
